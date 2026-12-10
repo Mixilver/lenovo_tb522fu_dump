@@ -1,0 +1,23 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.bootimage.brand=Lenovo
+ro.product.bootimage.device=TB522FU
+ro.product.bootimage.manufacturer=LENOVO
+ro.product.bootimage.model=TB522FU
+ro.product.model_for_attestation=TB522FU
+ro.product.brand_for_attestation=Lenovo
+ro.product.name_for_attestation=TB522FU
+ro.product.device_for_attestation=TB522FU
+ro.product.manufacturer_for_attestation=LENOVO
+ro.bootimage.build.date=Sun May 24 01:53:03 CST 2026
+ro.bootimage.build.date.utc=1779558783
+ro.bootimage.build.id=AQ3A.250604.001
+ro.bootimage.build.tags=release-keys
+ro.bootimage.build.type=user
+ro.bootimage.build.version.incremental=15
+ro.bootimage.build.version.release=15
+ro.bootimage.build.version.release_or_codename=15
+ro.bootimage.build.version.sdk=35
+# end of file
