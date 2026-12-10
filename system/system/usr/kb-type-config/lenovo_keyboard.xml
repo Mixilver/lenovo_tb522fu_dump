@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Please configure according to the supporting keyboard
+     of the actual project.  -->
+
+<keyboard>
+    <describe_info
+        name="Lenovo Keyboard For LSSI"
+        vendor_id="17ef"
+        product_id="62da"
+        marketing_name_prc_consumer=""
+        marketing_name_prc_commerical=""
+        marketing_name_row=""
+        support_marketname_as_config_kbname="true"
+    >
+    </describe_info>
+
+    <function_key
+        support_fnlock="true"
+        support_volume_mute="true"
+        support_volume_up="true"
+        support_volume_down="true"
+        support_mic_mute="true"
+        support_brightness_up="true"
+        support_brightness_down="true"
+        support_touchpad_toggle="true"
+        support_global_search="true"
+        support_screenshot="true"
+        support_full_screen="true"
+        support_split_screen="true"
+        support_pc_mode="true"
+        support_supper_connect="true"
+        support_diy_app1="true"
+        support_diy_app2="true"
+        support_diy_ai="true"
+        support_fn_q="true"
+        >
+    </function_key>
+
+    <function_key_default
+        support_diy_ai_default_prc="ai_global_input"
+        support_diy_ai_default_row="ai_global_input"
+    >
+    </function_key_default>
+    <led
+        support_fnlock_led="true"
+        support_volume_mute_led="true"
+        support_mic_mute_led="true"
+        support_rgb_backlight = "true"
+        support_backlight="true">
+    </led>
+    <sn_info
+        sn_file_path="/dev/ttyHS1"
+        support_hid="false">
+    </sn_info>
+    <!-- More attributes will be added later... -->
+</keyboard>
