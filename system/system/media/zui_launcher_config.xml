@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+<item name="current_layout_config_key" value="8x6"/>
+<item name="cloud_folder_feature_enable" value="true"/>
+<item name="animation_wallpaper_zoom" value="true"/>
+<item name="enable_app_open_interrupt" value="true"/>
+<item name="show_dock_blur" value="true"/>
+<item name="show_taskbar_blur" value="true"/>
+<item name="show_desktop_blur" value="false"/>
+<item name="show_desktop_blur_static" value="true"/>
+<item name="show_folder_blur_dynamic" value="true"/>
+<item name="show_folder_blur_static" value="false"/> 
+</config>
