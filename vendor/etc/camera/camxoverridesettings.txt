@@ -1,0 +1,7 @@
+;;enableMonoPipeline=true
+exportSecureCamera=true
+forceHWMFFixedNumOfFrames=8
+numPCRsBeforeStreamOn=1
+logCoreCfgMask=0x80
+chiLogCoreCfgMask=0
+disableFocusIndication=1

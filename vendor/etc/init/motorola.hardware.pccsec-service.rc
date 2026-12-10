@@ -1,0 +1,10 @@
+service vendor.lenovo.pccsec-hal /vendor/bin/hw/motorola.hardware.pccsec-service
+    interface aidl motorola.hardware.pccsec.IPccSec/default
+    class hal
+    user system
+    group system
+
+# create pccsec key path
+on fs
+    mkdir /mnt/vendor/persist/security 0700 system system
+    mkdir /mnt/vendor/persist/security/slab 0700 system system
