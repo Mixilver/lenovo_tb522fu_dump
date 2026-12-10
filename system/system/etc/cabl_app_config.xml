@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+level: 0 -> close , 1 -> low , 2 -> medium , 3 -> high  , default medium .
+priority: component > package
+-->
+
+<cabl-app-level-config>
+    <package packageName="com.zui.gallery" level="0" />
+    <package packageName="com.google.android.apps.photos" level="0" />
+</cabl-app-level-config>

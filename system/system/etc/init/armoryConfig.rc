@@ -1,0 +1,4 @@
+on post-fs-data
+    mkdir  /data/armory/ 0777  cameraserver cameraserver
+    restorecon_recursive /data/armory/
+    mkdir  /data/armory/dump 0777  camera cameraserver

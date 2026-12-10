@@ -1,0 +1,1696 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Morpho HDSR Parameters Configuration -->
+<!-- Copyright(c) 2020 Morpho China,Inc.  -->
+
+<hdsr>
+    <version   type="string" length="1">v1.0.4_general_20260423</version>
+    <camera_id type="int"    length="1">1</camera_id>
+    
+    <params>
+        <zoom_ratio value="2.1">
+            
+            <iso value="120">		<!-- 20260417 -->
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">1.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">78.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">78.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.1</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">0.6</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">8.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">300</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1000</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-48</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">48</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="260">		<!-- 20260417 -->  
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">1.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">78.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">78.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.1</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">0.8</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">8.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">300</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1000</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-48</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">48</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="500">		<!-- 20260417 --> 
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.5</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.5</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">2.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.5</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">300</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">0</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.5</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.5</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1000</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-48</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">48</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="1000">		<!-- 20260417 --> 
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.5</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.5</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">100</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.7</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">0</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1000</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="2000">		<!-- 20260417 -->
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">1.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.5</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">2.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">200</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.8</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1000</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="3600">		<!-- 20260423-->
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">1.5</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.5</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">2.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">200</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.8</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.5</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.5</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">400</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.5</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">64</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-48</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">48</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+			
+
+            <iso value="6400">		<!-- 20260417 -->
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">4.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">2.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.3</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.3</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">3.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">600</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.8</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">1.0</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">600</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso> 
+
+            <iso value="8000">		<!-- 20260417 -->
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">4.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">2.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">3.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">3.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">100</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.8</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.0</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">600</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>  
+
+            <iso value="12800">		<!-- 20260407 -->
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">3.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">2.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">2.0</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">4.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">2.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0.8</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">900</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.3</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">1</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">0</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">64</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">10.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">512</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>      
+
+            <iso value="99999">		<!-- 20260407 -->
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">3.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">2.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">2.0</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">4.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">2.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0.8</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">900</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.3</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">1</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">0</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">64</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">10.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">512</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+        </zoom_ratio>
+
+        <zoom_ratio value="4.1">
+            
+            <iso value="120">		<!-- 20260423 -->
+                <super_resolution_array>
+                    <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.1</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">0.4</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">400</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">800</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.2</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="260">		<!-- 20260417 -->  
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">1.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.1</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">0.8</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">300</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4-</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">800</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-48</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">48</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="500">		<!-- 20260407 -->  
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">1.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.1</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.5</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">300</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.5</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.5</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1000</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.5</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-48</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">48</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">0.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="1000">		<!-- 20260417 -->  
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.7</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.3</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.5</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">200</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.7</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">0</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1100</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="2000">		<!-- 20260423 -->  
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">2.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.5</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.5</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">300</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.8</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.0</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1200</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="3600">		<!-- 20260407 -->  
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">1.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.5</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">2.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">800</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.6</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">1.0</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1200</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.5</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">16</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+
+            <iso value="6400">		<!-- 20260407 -->  
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">4.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">2.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">3.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">600</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.8</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">1.0</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">600</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>   
+
+            <iso value="8000">		<!-- 20260407 -->  
+            	<super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">2.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.5</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">3.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">2.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">500</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">1.0</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">600</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>  
+
+            <iso value="12800">		<!-- 20260407 -->  
+            	<super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">3.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">2.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">2.0</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">4.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">2.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0.8</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">900</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.3</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">1</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">0</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">64</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">10.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">512</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>    
+
+            <iso value="99999">		<!-- 20260407 -->  
+            	<super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">3.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">2.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">2.0</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">4.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">2.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0.8</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">900</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.3</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">1</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">0</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">64</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">10.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">512</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+        </zoom_ratio>
+
+        <zoom_ratio value="999">
+            
+            <iso value="120">		<!-- 20260423 -->
+                <super_resolution_array>
+                    <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.1</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">0.4</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">400</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">800</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-32</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">48</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="260">		<!-- 20260417 -->  
+                <super_resolution_array>
+                    <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.5</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">200</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.0</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1000</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-32</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                    </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="500">		<!-- 20260423 --> 
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.25</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.1</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">300</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.8</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">1.0</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1000</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">1.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.3</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-48</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">48</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="1000">		<!-- 20260407 --> 
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">0.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.5</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">1000</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.5</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">0</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">1.0</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">800</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.2</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">0.5</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+			
+			<iso value="2000">		<!-- 20260417 -->  
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">1.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.3</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.5</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">2.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">300</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.8</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">1.0</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1200</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.3</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>            
+
+            <iso value="3600">		<!-- 20260407 --> 
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">64.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">1.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.5</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.5</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">2.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">800</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">0.6</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.7</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">1.0</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">1200</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.3</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">16</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">8.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+
+            <iso value="6400">		<!-- 20260407 --> 
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">98.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">98.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">2.5</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">3.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.0</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.3</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">2.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">2.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0.5</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">1.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">800</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.3</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.8</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">0</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">72</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">12.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">1</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">512</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>  
+
+            <iso value="8000">		<!-- 20260417 --> 
+               <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">2.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">1.5</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">3.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.5</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">2.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">4.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">800</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.2</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">3</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">600</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">76</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">500</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">10.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">2</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">772</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>  
+
+            <iso value="12800">		<!-- 20260407 --> 
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">2.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">3.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">2.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">2.0</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">4.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">2.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0.8</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">2.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">900</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.3</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">1</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">0</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">64</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">10.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">0</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">512</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>      
+
+            <iso value="99999">		<!-- 20260407 --> 
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">4.0</merge_darkspike_nr_level>
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">1</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">128.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">3.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>                    
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">3.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">2.0</y_hf_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">3.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,4.0]"   default="1.0"   length="1">1.0</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,1.0]"   default="0.5"   length="1">0.3</round_nr_radius>
+
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">3.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">6.0</y_edge_ghost_nr_level>
+                        <y_edge_nr_smooth_level   type="double"  rang="[0.0,2.0]"   default="0"     length="1">0.5</y_edge_nr_smooth_level>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">1.0</c_nr_level>
+                        <c_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</c_nr_mode>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"   length="1">800</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.7</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.3</unsharp_range_high>
+                        <unsharp_mode             type="int"     rang="[0,3]"       default="3"     length="1">1</unsharp_mode>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.6</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.8</black_edge_level>
+                        <highlight_thr            type="int"     rang="[128,255]"   default="255"   length="1">255</highlight_thr> 
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">0</structure_level>
+                        <deblur_level             type="double"  rang="[0.0,3.0]"   default="0"     length="1">0.0</deblur_level>
+                        <deblur_scale             type="double"  rang="[0.0,3.0]"   default="1.0"   length="1">1.0</deblur_scale>                     
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"    length="1">72</hfe_level>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"   length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"    length="1">64</hfe_white_level>
+                        <lce_level                type="int"     rang="[0,1000]"    default="0"     length="1">0</lce_level>
+                        <lce_lf                   type="int"     rang="[0,1000]"    default="500"   length="1">500</lce_lf>
+                        <lce_hf                   type="int"     rang="[0,100]"     default="0"     length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">12.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,3]"       default="0"     length="1">1</cross_enable>
+                        <grain_adder_thr          type="int"     rang="[0,1000]"    default="512"   length="1">512</grain_adder_thr>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+        </zoom_ratio>     
+		
+        <super_zoom_ratio value="999">
+		
+            <iso value="99999">
+                <super_resolution_array>
+                   <super_resolution id="0">
+                        <merge_darkspike_nr_level type="double"  rang="[0.0,4.0]"   default="0.0"   length="1">0</merge_darkspike_nr_level>
+
+                        <fast_enable              type="int"     rang="[0,1]"       default="0"     length="1">0</fast_enable>
+						
+                        <ghost_ratio_thres        type="double"  rang="[0.0,128.0]" default="18"    length="1">48.0</ghost_ratio_thres>
+                        <ghost_ratio_thres_face   type="double"  rang="[0.0,128.0]" default="18"    length="1">38.0</ghost_ratio_thres_face>
+                        
+                        <y_nr_level               type="double"  rang="[0.0,50.0]"  default="0"     length="1">1.0</y_nr_level>
+                        <y_nr_mode                type="int"     rang="[0,3]"       default="0"     length="1">0</y_nr_mode>
+                        
+                        <y_lf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_lf_nr_level>
+                        <y_hf_nr_level            type="double"  rang="[0,-]"       default="0"     length="1">0.0</y_hf_nr_level>
+                        <y_edge_nr_level          type="double"  rang="[0.0,10.0]"  default="1.0"     length="1">1.0</y_edge_nr_level>
+                        <y_edge_ghost_nr_level    type="double"  rang="[0.0,10.0]"  default="1.5"   length="1">1.5</y_edge_ghost_nr_level>
+                        
+						<ghost_nr_level           type="double"  rang="[0.0,5.0]"   default="1.5"   length="1">1.5</ghost_nr_level>
+                        <dark_nr_level            type="double"  rang="[0.0,16.0]"  default="1.0"   length="1">1.0</dark_nr_level>
+                        <face_nr_level            type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_nr_level>
+                        <round_nr_level           type="double"  rang="[0.0,16.0]"   default="1.0"   length="1">1.0</round_nr_level>
+                        <round_nr_radius          type="double"  rang="[0.0,5.0]"   default="0.5"   length="1">0.5</round_nr_radius>
+
+                        <c_nr_level               type="double"  rang="[0.0,16.0]"  default="0"     length="1">0.0</c_nr_level>
+                        
+                        <unsharp_level            type="int"     rang="[0,-]"       default="800"     length="1">800</unsharp_level>
+                        <face_unsharp_level       type="double"  rang="[0.0,2.0]"   default="1.0"   length="1">1.0</face_unsharp_level>
+                        <unsharp_range_low        type="double"  rang="[0.0,10.0]"  default="0.6"   length="1">0.6</unsharp_range_low>
+                        <unsharp_range_high       type="double"  rang="[0.0,10.0]"  default="1.0"   length="1">1.0</unsharp_range_high>
+                        <unsharp_nr_level         type="double"  rang="[0.0,16.0]"  default="0"     length="1">0</unsharp_nr_level>
+                        <white_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</white_edge_level>
+                        <black_edge_level         type="double"  rang="[0.3,1.0]"   default="0.4"   length="1">0.4</black_edge_level>
+
+                        <structure_level          type="int"     rang="[0, 3000]"   default="0"     length="1">0</structure_level>
+                        
+                        <hfe_level                type="int"     rang="[0,128]"     default="64"     length="1">64</hfe_level>
+                        <hfe_thr                  type="int"     rang="[0,128]"     default="128"    length="1">128</hfe_thr>
+                        <hfe_black_level          type="int"     rang="[-64,0]"     default="-64"    length="1">-64</hfe_black_level>
+                        <hfe_white_level          type="int"     rang="[0,64]"      default="48"     length="1">48</hfe_white_level>
+
+                        <lce_level                type="int"     rang="[0,1000]"     default="0"      length="1">0</lce_level>
+                        <lce_lf                  type="int"     rang="[0,1000]"      default="500"      length="1">500</lce_lf>
+                        <lce_hf                  type="int"     rang="[0,100]"       default="0"       length="1">0</lce_hf>
+                        
+                        <grain_adder              type="double"  rang="[0.0,20.0]"  default="0"     length="1">0.0</grain_adder>
+                        <cross_enable             type="int"     rang="[0,1]"       default="0"     length="1">0</cross_enable>
+                   </super_resolution>
+                </super_resolution_array>
+            </iso>
+        </super_zoom_ratio>
+    </params>
+</hdsr>

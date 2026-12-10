@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<exceptions>
+  <exception
+    package="com.tblenovo.center" cert="6F:A8:CE:C6:AD:4C:46:B9:57:43:78:7F:B1:81:99:7A:69:E6:8F:79:A8:A4:A5:AA:85:88:D7:E2:28:C5:1B:36">
+    <!-- post notification -->
+    <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
+  </exception>
+</exceptions>

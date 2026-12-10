@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config>
+    <Package name="com.tencent.tmgp.sgame">
+        <adj value="650" />
+        <time value="7" />
+    </Package>
+    <Package name="com.tencent.tmgp.pubgmhd">
+        <adj value="650" />
+        <time value="7" />
+    </Package>
+    <Package name="com.miHoYo.Yuanshen">
+        <adj value="650" />
+        <time value="7" />
+    </Package>
+    <Package name="com.tencent.lolm">
+        <adj value="650" />
+        <time value="5" />
+    </Package>
+    <Package name="com.netease.part">
+        <adj value="650" />
+        <time value="5" />
+    </Package>
+    <Package name="com.tencent.jkchess">
+        <adj value="650" />
+        <time value="5" />
+    </Package>
+    <Package name="com.tencent.tmgp.supercell.clashofclans">
+        <adj value="650" />
+        <time value="5" />
+    </Package>
+    <Package name="com.tencent.tmgp.dfm">
+        <adj value="650" />
+        <time value="5" />
+    </Package>
+    <Package name="com.netease.yyslscn">
+        <adj value="650" />
+        <time value="5" />
+    </Package>
+    <Package name="com.hypergryph.endfield">
+        <adj value="650" />
+        <time value="3" />
+    </Package>
+</Config>

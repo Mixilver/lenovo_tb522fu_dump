@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config>
+    <!-- 安全中心 -->
+    <package name="com.zui.safecenter"/>
+    <!-- 便签 -->
+    <package name="com.zui.notes"/>
+    <!-- 超级互联 -->
+    <package name="com.motorola.mobiledesktop"/>
+    <!-- 超级文件 -->
+    <package name="com.zui.filemanager"/>
+    <!-- 潮汐 -->
+    <package name="io.moreless.tide"/>
+    <!-- canva -->
+    <package name="cn.canva.editor"/>
+    <!-- Edraw Max -->
+    <package name="com.lenovo.continuity"/>
+    <!-- 服务于反馈 -->
+    <package name="com.tblenovo.center"/>
+    <!-- 画世界 -->
+    <package name="net.huanci.hsjpro"/>
+    <!-- 计算器 -->
+    <package name=" com.zui.calculator"/>
+    <!-- 联想 -->
+    <package name="com.lenovo.club.app"/>
+    <!-- 浏览器 -->
+    <package name="com.zui.browser"/>
+    <!-- 录音机 -->
+    <package name="com.zui.recorder"/>
+    <!-- 一笔记 -->
+    <package name="com.orion.notein"/>
+    <!-- 日历 -->
+    <package name="com.zui.calendar"/>
+    <!-- 设置 -->
+    <package name="com.android.settings"/>
+    <!-- 时钟 -->
+    <package name="com.zui.deskclock"/>
+    <!-- 天气 -->
+    <package name="com.zui.weather"/>
+    <!-- 通讯录 -->
+    <package name="com.zui.contacts"/>
+    <!-- 图库 -->
+    <package name="com.zui.gallery"/>
+    <!-- 相机 -->
+    <package name="com.zui.camera"/>
+    <!-- 享做笔记 -->
+    <package name="com.newskyer.draw"/>
+    <!-- 应用厂商 -->
+    <package name="com.lenovo.leos.appstore"/>
+
+    <!-- 微信 -->
+    <package name="com.tencent.mm"/>
+    <!-- 抖音短视频 -->
+    <package name="com.ss.android.ugc.aweme"/>
+    <!-- QQ -->
+    <package name="com.tencent.mobileqq"/>
+    <!-- 腾讯视频 -->
+    <package name="com.tencent.qqlive"/>
+    <!-- 快手 -->
+    <package name="com.smile.gifmaker"/>
+    <!-- 百度 -->
+    <package name="com.baidu.searchbox"/>
+    <!-- 爱奇艺pad -->
+    <package name="com.qiyi.video.pad"/>
+    <!-- 哔哩哔哩 -->
+    <package name="tv.danmaku.bili"/>
+    <!-- 淘宝 -->
+    <package name="com.taobao.taobao"/>
+    <!-- 拼多多 -->
+    <package name="com.xunmeng.pinduoduo"/>
+    <!-- 小红书 -->
+    <package name="com.xingin.xhs"/>
+    <!-- 微博 -->
+    <package name="com.sina.weibo"/>
+    <!-- QQ浏览器 -->
+    <package name="com.tencent.mtt"/>
+    <!-- 酷狗音乐 -->
+    <package name="com.kugou.android"/>
+    <!-- 优酷视频 -->
+    <package name="com.youku.phone"/>
+    <!-- 夸克 -->
+    <package name="com.quark.browser"/>
+    <!-- 百度网盘 -->
+    <package name="com.baidu.netdisk"/>
+    <!-- 网易云音乐 -->
+    <package name="com.netease.cloudmusic"/>
+    <!-- WPS Office -->
+    <package name="cn.wps.moffice_eng"/>
+    <!-- 快手极速版 -->
+    <package name="com.kuaishou.nebula"/>
+    <!-- 哔哩哔哩HD -->
+    <package name="tv.danmaku.bilibilihd"/>
+    <!-- 抖音极速版 -->
+    <package name="com.ss.android.ugc.aweme.lite"/>
+    <!-- 作业帮 -->
+    <package name="com.baidu.homework"/>
+    <!-- QQ音乐 -->
+    <package name="com.tencent.qqmusic"/>
+    <!-- DingTalk（钉钉） -->
+    <package name="com.alibaba.android.rimet"/>
+    <!-- 芒果TV -->
+    <package name="com.hunantv.imgo.activity"/>
+    <!-- 番茄免费小说 -->
+    <package name="com.dragon.read"/>
+    <!-- 西瓜视频 -->
+    <package name="com.ss.android.article.video"/>
+    <!-- 快对作业 -->
+    <package name="com.kuaiduizuoye.scan"/>
+    <!-- 爱奇艺 -->
+    <package name="com.qiyi.video"/>
+    <!-- UC浏览器 -->
+    <package name="com.UCMobile"/>
+    <!-- 京东 -->
+    <package name="com.jingdong.app.mall"/>
+    <!-- 腾讯会议 -->
+    <package name="com.tencent.wemeet.app"/>
+    <!-- 影视大全 -->
+    <package name="com.le123.ysdq"/>
+    <!-- 今日头条 -->
+    <package name="com.ss.android.article.news"/>
+    <!-- 喜马拉雅 -->
+    <package name="com.ximalaya.ting.android"/>
+    <!-- 酷我音乐 -->
+    <package name="cn.kuwo.player"/>
+    <!-- 洪恩识字 -->
+    <package name="com.hongen.app.word"/>
+    <!-- 百度极速版 -->
+    <package name="com.baidu.searchbox.lite"/>
+    <!-- 剪映 -->
+    <package name="com.lemon.lv"/>
+    <!-- 虎牙直播 -->
+    <package name="com.duowan.kiwi"/>
+    <!-- 云记 -->
+    <package name="com.jideos.jnotes"/>
+    <!-- 学习通 -->
+    <package name="com.chaoxing.mobile"/>
+    <!-- WiFi万能钥匙 -->
+    <package name="com.snda.wifilocating"/>
+    <!-- 快影 -->
+    <package name="com.kwai.videoeditor"/>
+    <!-- 享做笔记 -->
+    <package name="com.newskyer.draw"/>
+    <!-- 叫叫 -->
+    <package name="com.shusheng.JoJoRead"/>
+    <!-- 企业微信 -->
+    <package name="com.tencent.wework"/>
+    <!-- QQ音乐HD -->
+    <package name="com.tencent.qqmusicpad"/>
+    <!-- 斗鱼 -->
+    <package name="air.tv.douyu.android"/>
+    <!-- 小猿口算 -->
+    <package name="com.fenbi.android.leo"/>
+    <!-- 咪咕视频 -->
+    <package name="com.cmcc.cmvideo"/>
+    <!-- 迅雷 -->
+    <package name="com.xunlei.downloadprovider"/>
+    <!-- biubiu加速器 -->
+    <package name="com.njh.biubiu"/>
+    <!-- 醒图 -->
+    <package name="com.xt.retouch"/>
+    <!-- 美团 -->
+    <package name="com.sankuai.meituan"/>
+    <!-- 知乎 -->
+    <package name="com.zhihu.android"/>
+    <!-- 番茄畅听 -->
+    <package name="com.xs.fm"/>
+    <!-- 百度地图 -->
+    <package name="com.baidu.map.location"/>
+    <!-- 高德地图 -->
+    <package name="com.autonavi.minimap"/>
+    <!-- 全民K歌 -->
+    <package name="com.tencent.karaoke"/>
+    <!-- 不背单词 -->
+    <package name="cn.com.langeasy.LangEasyLexis"/>
+    <!-- 央视频 -->
+    <package name="com.cctv.yangshipin.app.androidp"/>
+    <!-- 头条搜索极速版 -->
+    <package name="com.ss.android.article.lite"/>
+    <!-- 小猿搜题 -->
+    <package name="com.fenbi.android.solar"/>
+    <!-- 网易有道词典 -->
+    <package name="com.youdao.dict"/>
+    <!-- 七猫免费小说 -->
+    <package name="com.kmxs.reader"/>
+    <!-- 粉笔 -->
+    <package name="com.fenbi.android.servant"/>
+    <!-- 得物(毒) -->
+    <package name="com.shizhuang.duapp"/>
+    <!-- ABC Reading -->
+    <package name="com.tal.abctimelibrary"/>
+    <!-- 闲鱼 -->
+    <package name="com.taobao.idlefish"/>
+    <!-- 咔哒阅读 -->
+    <package name="com.hhdd.kadahd"/>
+    <!-- 微信读书 -->
+    <package name="com.tencent.weread"/>
+    <!-- 洪恩拼音 -->
+    <package name="com.ihuman.pinyin"/>
+    <!-- 抖音火山版 -->
+    <package name="com.ss.android.ugc.live"/>
+    <!-- 天天跳绳 -->
+    <package name="com.gkid.crazyrope"/>
+    <!-- 百词斩 -->
+    <package name="com.jiongji.andriod.card"/>
+    <!-- 儿歌多多 -->
+    <package name="com.duoduo.child.story"/>
+    <!-- 墨迹天气 -->
+    <package name="com.moji.pad"/>
+    <!-- 学习强国 -->
+    <package name="cn.xuexi.android"/>
+    <!-- 酷我音乐HD -->
+    <package name="cn.kuwo.kwmusichd"/>
+    <!-- 美图秀秀 -->
+    <package name="com.mt.mtxx.mtxx"/>
+    <!-- 人人视频 -->
+    <package name="com.zhongduomei.rrmj.society"/>
+
+    <!-- 和平精英 -->
+    <package name="com.tencent.tmgp.pubgmhd" type="game"/>
+    <!-- 王者荣耀 -->
+    <package name="com.tencent.tmgp.sgame" type="game"/>
+    <!-- 我的世界 -->
+    <package name="com.netease.x19" type="game"/>
+    <package name="com.tencent.tmgp.wdsj666" type="game"/>
+    <!-- 使命召唤手游 -->
+    <package name="com.tencent.tmgp.cod" type="game"/>
+    <!-- 崩坏: 星穹铁道 -->
+    <package name="com.miHoYo.hkrpg" type="game"/>
+    <package name="com.miHoYo.hkrpg:PushService" type="game"/>
+    <!-- 王牌战士 -->
+    <package name="com.tencent.af" type="game" />
+</Config>
+

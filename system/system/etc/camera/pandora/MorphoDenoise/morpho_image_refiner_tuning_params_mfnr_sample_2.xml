@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Morpho Image Refiner Parameters Configuration -->
+<!-- Copyright(c) 2021 Morpho China,Inc.  -->
+
+<image_refiner>
+	<version   type="string" length="1">Param_V4.1.1_sample_sfnr_20260107</version>
+	<camera_id type="int"    length="1">2</camera_id>
+	
+	<params>
+		<iso value="10000">						
+	        <high_freq_level_0                     type="int"        rang="[0,1]"           default="0"      length="1">0</high_freq_level_0>
+            
+			<y_nr_level       			           type="double"     rang="[0.0,100.0]"     default="0.0"    length="1">0.0</y_nr_level>
+			<y_nr_radius                           type="int"        rang="[3,99]"          default="21"     length="1">21</y_nr_radius>
+
+			<face_nr_level                         type="double"     rang="[0,16.0]"        default="1.0"    length="1">1.0</face_nr_level>			
+			<dark_nr_level                         type="double"     rang="[1.0,16.0]"      default="1.0"    length="1">1.0</dark_nr_level>
+			<round_nr_level                        type="double"     rang="[0.0,16.0]"      default="1.0"    length="1">1.0</round_nr_level>
+			<round_nr_radius                       type="double"     rang="[0.2,10.0]"      default="0.2"    length="1">0.0</round_nr_radius>
+
+            <c_nr_level   		                   type="double"     rang="[0.0,10.0]"      default="1.0"    length="3">1.0</c_nr_level>
+			
+			<darkspike_nr_level                    type="double"     rang="[0.0,3.5]"       default="0.0"    length="1">0.0</darkspike_nr_level>
+
+            <unsharp_method       		           type="int"     	 rang="[0.0,1.0]"       default="0"      length="1">0.0</unsharp_method>
+			<unsharp_level       		           type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</unsharp_level> 
+			<face_unsharp_level                    type="double"     rang="[0.0,2.0]"       default="1.0"    length="1">1.0</face_unsharp_level>
+			<unsharp_range_low   	               type="double"     rang="[0.0,5.0]"       default="0.5"    length="1">0.5</unsharp_range_low>
+			<unsharp_range_high    	               type="double"     rang="[0.0,5.0]"       default="1.0"    length="1">1.0</unsharp_range_high>
+            <unsharp_black_level   	               type="double"     rang="[0.0,1.0]"       default="0.2"    length="1">0.2</unsharp_black_level>
+			<unsharp_white_level   	               type="double"     rang="[0.0,1.0]"       default="0.2"    length="1">0.2</unsharp_white_level>
+			<unsharp_noise_level 			       type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</unsharp_noise_level>
+
+			<low_freq_level                        type="double"     rang="[0.0,32]"        default="0.0"    length="1">0.0</low_freq_level>
+            <high_freq_level                       type="double"     rang="[0.0,32]"        default="0.0"    length="1">0.0</high_freq_level>
+			<hfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</hfe_level>
+			<lfe_level                             type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.0</lfe_level>
+
+			<lce_level       		  			   type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">0.5</lce_level>
+			<lce_face_level       		  		   type="double"     rang="[0.0,1.0]"       default="0.5"    length="1">0.0</lce_face_level>
+			<lce_eps                               type="double"     rang="[0.0,1.0]"       default="0.5"    length="1">0.5</lce_eps>
+			<high_freq_lce                         type="double"     rang="[0.0,1.0]"       default="0.0"    length="1">1.0</high_freq_lce>
+
+			<y_gain_adder                          type="double"     rang="[0.0,32.0]"      default="0.0"    length="1">0.0</y_gain_adder>
+			<face_gain_adder                       type="double"     rang="[0.0,4.0]"       default="0.0"    length="1">0.0</face_gain_adder>
+            <noise_mode                            type="int"        rang="[0,1]"           default="0"      length="1">0</noise_mode>
+		</iso>
+    </params>
+
+</image_refiner>

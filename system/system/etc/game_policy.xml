@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppPolicy version="20260509">
+    <!--<NameDefine>  Attribute define, do not modify
+    <AttributeName name="RefreshRate">
+        应用/游戏的特殊刷新率要求，在设置中选择智能刷新率后生效
+    </AttributeName>
+    <AttributeName name="PowerSaveRefreshRate">
+        应用/游戏的特殊省电模式刷新率要求，在游戏下拉栏中选择节能模式后生效
+    </AttributeName>
+    </NameDefine>-->
+
+    <AppList type="game">
+        <!-- 名单内游戏config必须包含RefreshRateConfig,PowerSaveRefreshRateConfig。名单外游戏走default配置-->
+        <App name="default" pkg="default">
+            <Attribute name="SpecialBoostConfig">NoBoost NoBoost SavageBoost</Attribute>
+            <!-- 默认游戏改用探针-->
+            <!--            <Attribute name="RefreshRateConfig">4</Attribute>-->
+            <Attribute name="ThermalConfig">0 100 300</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="原神" pkg="com.miHoYo.Yuanshen">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="原神" pkg="com.miHoYo.GenshinImpact">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="原神" pkg="com.miHoYo.ys.bilibili">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="崩坏：星穹铁道" pkg="com.miHoYo.hkrpg">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="王者荣耀" pkg="com.tencent.tmgp.sgame">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="王者荣耀体验服" pkg="com.tencent.tmgp.sgamece">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="英雄联盟" pkg="com.tencent.lolm">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="和平精英" pkg="com.tencent.tmgp.pubgmhd">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="和平精英" pkg="com.tencent.tmgp.projectg">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="三角洲行动" pkg="com.tencent.tmgp.dfm">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="金铲铲之战" pkg="com.tencent.jkchess">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="穿越火线：枪战王者" pkg="com.tencent.tmgp.cf">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="QQ飞车" pkg="com.tencent.tmgp.speedmobile">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="暗区突围" pkg="com.tencent.mf.uam">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="使命召唤" pkg="com.tencent.tmgp.cod">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="火影忍者" pkg="com.tencent.KiHan">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.lenovo">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.bilibili">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.huawei">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.xiaomi">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.oppo">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.vivo">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.tencent">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.9game">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.4399">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.360">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.guopan">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.baidu">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.meizu">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.samsung">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.wandoujia">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.anzhi">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.music">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.yiwan">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.yixin">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="第五人格" pkg="com.netease.dwrg.sogou">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="燕云十六声" pkg="com.netease.yyslscn">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="永劫无间" pkg="com.netease.l22">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="高能英雄" pkg="com.tencent.tmgp.gnyx">
+            <Attribute name="RefreshRateConfig">90</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="极品飞车：集结" pkg="com.tencent.nfsonline">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="阴阳师" pkg="com.netease.onmyoji">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="萤火突击" pkg="com.netease.yhtj">
+            <Attribute name="RefreshRateConfig">120</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="无畏契约" pkg="com.tencent.tmgp.codev">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="鸣潮" pkg="com.kurogame.mingchao">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="鸣潮" pkg="com.kurogame.mingchao.bilibili">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="鸣潮" pkg="com.kurogame.mingchao.bytedance.gamecenter">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="跑跑卡丁车" pkg="com.tencent.tmgp.WePop">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="逆水寒" pkg="com.netease.nshm">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="地下城与勇士" pkg="com.tencent.tmgp.dnf">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="炉石传说" pkg="com.blizzard.wtcg.hearthstone">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="开心消消乐" pkg="com.happyelements.AndroidAnimal">
+            <Attribute name="RefreshRateConfig">120</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="荒野乱斗" pkg="‌com.tencent.tmgp.supercell.brawlstars">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="幻塔" pkg="com.pwrd.hotta.laohu">
+            <Attribute name="RefreshRateConfig">90</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="幻塔" pkg="com.hottagames.hotta.aligames">
+            <Attribute name="RefreshRateConfig">90</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="王牌战士" pkg="com.tencent.af">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="天谕" pkg="com.netease.pm02">
+            <Attribute name="RefreshRateConfig">144</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="绝区零" pkg="com.miHoYo.Nap">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="PUBG MOBILE" pkg="com.tencent.ig">
+            <Attribute name="RefreshRateConfig">120</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="无尽冬日" pkg="com.gof.china">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="无限暖暖" pkg="com.papegames.infinitynikki">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="洛克王国：世界" pkg="com.tencent.nrc">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="少女前线" pkg="com.Sunborn.SnqxExilium">
+            <Attribute name="RefreshRateConfig">120</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="元梦之星" pkg="com.tencent.letsgo">
+            <Attribute name="RefreshRateConfig">120</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="异环" pkg="com.hottagames.yh.laohu">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="波斯王子" pkg="com.ubisoft.princeofpersia.thelostcrown.mobile.action.adventure.platform.china">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="明日方舟" pkg="com.hypergryph.endfield">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+    </AppList>
+</AppPolicy>

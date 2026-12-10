@@ -1,0 +1,6 @@
+# BEGIN Lenovo, zhijundong1, 2025/09/22,  LSSIBPRO-150, for Face AIDL
+on property:persist.sys.lgsi.face_mask_detect.enabled=*
+    setprop persist.vendor.lgsi.face_mask_detect.enabled ${persist.sys.lgsi.face_mask_detect.enabled}
+# END LSSIBPRO-150
+
+

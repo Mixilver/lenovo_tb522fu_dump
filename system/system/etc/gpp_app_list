@@ -1,0 +1,72 @@
+#!
+# @file gpp_app_list
+#
+# @cr
+# Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+# All rights reserved.
+# Confidential and Proprietary - Qualcomm Technologies, Inc.
+# @services
+#
+# game package name, there must be no extra spaces at the end of each line
+com.tencent.tmgp.pubgmhd
+com.levelinfinite.sgameGlobal
+com.tencent.tmgp.sgame
+com.tencent.tmgp.dfm
+com.netease.party.lenovo
+com.netease.party
+com.netease.party.mi
+com.netease.party.kuaishou
+com.tencent.jkchess
+com.miHoYo.Yuanshen
+com.miHoYo.ys.bilibili
+com.miHoYo.GenshinImpact
+com.tencent.mf.uam
+com.miHoYo.hkrpg
+com.tencent.lolm
+com.tencent.KiHan
+com.tencent.tmgp.cf
+com.tencent.tmgp.speedmobile
+com.sofunny.Sausage
+com.netease.nshm
+com.tencent.tmgp.WePop
+com.tencent.tmgp.dnf
+com.kurogame.mingchao
+com.kurogame.mingchao.bilibili
+com.kurogame.wutheringwaves.global
+com.kurogame.mingchao.bytedance.gamecenter
+com.tencent.letsgo
+com.miHoYo.Nap
+com.netease.l22
+com.netease.dwrg
+com.netease.dwrg.lenovo
+com.netease.dwrg.huawei
+com.netease.dwrg.aligames
+com.netease.dwrg.yixin
+com.netease.dwrg.baidu
+com.hypergryph.arknights
+com.hypergryph.arknights.bilibili
+com.YoStarKR.Arknights
+com.netease.sky
+com.tencent.tmgp.eyou.eygy
+com.miHoYo.enterprise.NGHSoD
+com.netease.yyslscn
+com.netease.yyslscn.huawei
+com.tencent.ig
+com.pubg.krmobile
+com.rekoo.pubgm
+com.tencent.iglite
+com.tencent.tmgp.djsy
+com.tencent.tmgp.supercell.clashofclans
+com.papegames.lysk.cn
+com.papegames.lysk.tw
+com.proximabeta.mf.uamo
+com.miHoYo.ys.bilibili
+com.qqgame.hlddz
+com.tencent.fifamobile
+com.tencent.tmgp.projectg
+com.tencent.tmgp.supercell.boombeach
+com.dragonli.projectsnow.lhm
+cn.jj
+com.tencent.tmgp.luobo4
+com.Sunborn.SnqxExilium
+com.tencent.nrc

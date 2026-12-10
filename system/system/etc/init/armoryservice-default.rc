@@ -1,0 +1,11 @@
+service armoryserver /system/bin/armoryserver
+    interface aidl ArmoryService
+    class main
+    user cameraserver
+    group camera drmrpc mediadrm audio
+    ioprio rt 4
+    writepid /dev/cpuset/foreground/tasks
+on post-fs-data
+    mkdir /data/camera/ 0777 cameraserver cameraserver
+    restorecon_recursive /data/camera/
+    mkdir /data/camera/dump/ 0777 cameraserver cameraserver
