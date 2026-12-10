@@ -1,0 +1,10 @@
+<!--
+    Input:
+        lenovo/lgsi/frameworks/av/services/armoryService/armory-service.xml
+-->
+<manifest version="9.0" type="framework">
+    <hal format="aidl">
+        <name>ArmoryService</name>
+        <fqname>IArmoryService/default</fqname>
+    </hal>
+</manifest>

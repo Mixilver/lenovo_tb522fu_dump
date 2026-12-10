@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AppScoringConfig version="1.0">
+    <!-- 
+    Rule Description:
+    Comprehensive Score =
+        (Is it a popular app ? 30 : 0) +
+        (Average daily usage duration in hours over the last 7 days × usage_time_weight) +
+        (Average daily launch count × launch_count_weight)
+    -->
+
+    <!-- Maximum number of apps supported for retention -->
+    <max_app_count>5</max_app_count>
+
+    <!-- Popular app scoring rules, up to 10 top apps can be configured -->
+    <hot_app_score>
+        <max_hot_app_count>10</max_hot_app_count>
+        <weight>30</weight>
+        <applist>
+            <package>com.tencent.mm</package>
+            <package>com.tencent.mobileqq</package>
+        </applist>
+    </hot_app_score>
+
+    <!-- Usage duration scoring rules -->
+    <usage_time_score>
+        <weight>5</weight> <!-- Score = a * 5 -->
+        <period>7</period> <!-- Last 7 days -->
+    </usage_time_score>
+
+    <!-- Launch count scoring rules -->
+    <open_count_score>
+        <weight>1</weight> <!-- Score = b * 1 -->
+    </open_count_score>
+</AppScoringConfig>

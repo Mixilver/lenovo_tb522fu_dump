@@ -1,0 +1,2 @@
+libArmoryCamMetaData.armory.so
+libArmoryCamAssistantMetaData.armory.so

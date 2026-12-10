@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <signature-permissions package="org.slab.asqa.ats.dut.server">
+        <permission name="android.permission.CAPTURE_SECURE_VIDEO_OUTPUT" />
+        <permission name="android.permission.FILTER_EVENTS" />
+        <permission name="android.permission.INJECT_EVENTS" />
+        <permission name="android.permission.MONITOR_INPUT" />
+    </signature-permissions>
+</permissions>

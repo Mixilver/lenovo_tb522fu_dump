@@ -1,0 +1,6 @@
+{
+  "AdjDowngrade": {
+    "Enable": true,
+    "PackageList": ["com.sina.weibo","com.kugou.android","com.baidu.netdisk"]
+  }
+}

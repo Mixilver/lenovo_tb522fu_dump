@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PerformanceConfig model="LSSIB" version="20260116">
+    <!-- 需要监控的状态节点定义。
+         状态节点文件目录不固定，需要通过扫描指定目录，根据标记文件内容，找到节点所在目录
+         name : 节点名称
+         rootpath : 节点搜索的根目录
+         statefilename : 状态节点文件名
+         typefilename : 标记类型的文件名
+         typevalue : 标记字符串
+         maxdeepth : 最大搜索子目录深度 -->
+    <StateFile name = "thermal.backthermal_zone"
+        rootpath = "/sys/class/thermal"
+        statefilename = "temp"
+        typefilename="type"
+        typevalue="user_front_temp"
+        maxdeepth="1">
+    </StateFile>
+    <StateFile name = "thermal.thermal_zone"
+        rootpath = "/sys/class/thermal"
+        statefilename = "temp"
+        typefilename="type"
+        typevalue="user_front_temp"
+        maxdeepth="1">
+    </StateFile>
+
+    <!--需要设置策略的节点定义。
+        default表示设备默认值，
+        optimize表示需要策略生效时写入的值-->
+    <NodeFile type = "mpctl"
+        name = "mpctl"
+        rootpath = "/sys/devices/system/cpu/cpu0/rq-stats"
+        default = "0">
+    </NodeFile>
+    <NodeFile type = "schctl"
+        name = "schctl"
+        rootpath = "/sys/devices/system/cpu/cpu0/rq-stats"
+        default = "000">
+    </NodeFile>
+    <NodeFile type = "governor"
+        name = "cpu0freq_governor"
+        rootpath = "/sys/devices/system/cpu/cpufreq/policy0/scaling_governor"
+        default = "walt"
+        optimize = "performance">
+    </NodeFile>
+    <NodeFile type = "governor"
+        name = "cpu6freq_governor"
+        rootpath = "/sys/devices/system/cpu/cpufreq/policy6/scaling_governor"
+        default = "walt"
+        optimize = "performance">
+    </NodeFile>
+
+    <AvailableRefreshRateListForSettings>
+        <!-- old project, please contact zhaozh9 for patch -->
+                <!--RefreshRate value = "144" str = "144"/--><!-- 固定144Hz, 显示144Hz-->
+                <!--RefreshRate value = "120" str = "120"/--><!-- 固定120Hz, 显示120Hz-->
+                <!--RefreshRate value = "90" str = "90"/--><!-- 固定90Hz, 显示90Hz-->
+                <!--RefreshRate value = "60" str = "60"/--><!-- 固定60Hz, 显示60Hz-->
+                <!--RefreshRate value = "-1" str = "auto"/--><!-- 旧版智能刷新率, 显示智能刷新率-->
+
+        <!-- new project, no fixed refeshrate-->
+        <RefreshRate value = "144" str = "high" show = "144"/><!-- 普通情况下 top 144, 显示极致高刷-->
+        <RefreshRate value = "120" str = "medium" show = "144"/><!-- 普通情况下 top 120, 显示智能高刷-->
+        <RefreshRate value = "60" str = "low" show = "60"/><!-- 普通情况下 top 60，显示普通刷新率-->
+    </AvailableRefreshRateListForSettings>
+
+    <!-- 表示仅开发者选项入口显示 -->
+    <AvailableHighRefreshRateForSettings>"dev"</AvailableHighRefreshRateForSettings>
+
+    <!-- settings below this rate, does not support high refresh -->
+    <SupportHighRefreshLowestRate>120</SupportHighRefreshLowestRate>
+    <!-- high refresh apps apply this refresh rate -->
+    <HighRefreshRateForUserSettingWhiteList>144</HighRefreshRateForUserSettingWhiteList>
+
+    <!-- when user set this for settings rate, some competitive games apply high refresh rate -->
+    <SupportHighRefreshGameSettingsRate>144</SupportHighRefreshGameSettingsRate>
+    <!-- some competitive games apply this rate when supportHignRefreshGameSettingsRate is on -->
+    <HighRefreshRateForCompetitiveGames>144</HighRefreshRateForCompetitiveGames>
+    <!-- white list of competitive games which apply high refresh rate -->
+    <CompetitiveGameList>
+        <Game pkg = "com.tencent.tmgp.pubgmhd"/>
+    </CompetitiveGameList>
+
+    <AvailableRefreshRateList>
+        <RefreshRate value = "144"/>
+        <RefreshRate value = "120"/>
+        <RefreshRate value = "90"/>
+        <RefreshRate value = "60"/>
+        <RefreshRate value = "30"/>
+    </AvailableRefreshRateList>
+    <PowerSaveLowRefreshRate>30</PowerSaveLowRefreshRate>
+
+    <PerformanceTypeList>
+        <Item name = "Full">
+            <PerfLockConfig code = "0x40800000" param = "3532800"/><!--minBigCore-->
+            <PerfLockConfig code = "0x40800200" param = "4320000"/><!--minMegaCore-->
+            <PerfLockConfig code = "0x4280C000" param = "900"/><!--minGPUFreq-->
+            <PerfLockConfig code = "0x42804000" param = "17"/><!--minPowerLevel-->
+            <PerfLockConfig code = "0x41844000" param = "1211000"/><!--qcom_LLCC-->
+            <PerfLockConfig code = "0x4303C000" param = "4761000"/><!--qcom_DDR-->
+            <PerfLockConfig code = "0x43458000" param = "1651200"/><!--qcom_L3PRIME-->
+            <PerfLockConfig code = "0x4345C000" param = "1211000"/><!--qcom_LLCCSILVER-->
+            <PerfLockConfig code = "0x43460000" param = "4761000"/><!--qcom_DDRSILVER-->
+            <PerfLockConfig code = "0x40CFC000" param = "0"/><!--qcom_PERFMODE1-->
+            <PerfLockConfig code = "0x40CA4000" param = "2"/><!--qcom_PERFMODE2-->
+            <PerfLockConfig code = "0x40C74000" param = "255"/><!--qcom_PERFMODE3-->
+            <PerfLockConfig code = "0x40408000" param = "99"/><!--qcom_PERFMODE4-->
+            <PerfLockConfig code = "0x42C1C000" param = "1"/><!--qcom_PERFMODE5-->
+            <PerfLockConfig code = "0x40C00000" param = "3"/><!--qcom_SCHEDBOOST-->
+            <PerfLockConfig code = "0x40CAC000" param = "100"/><!--schedboost-->
+        </Item>
+        <Item name = "LowPower">
+            <PerfLockConfig code = "0x40804000" param = "1363200"/><!--maxBigCore-->
+            <PerfLockConfig code = "0x40804200" param = "1401600"/><!--maxMegaCore-->
+        </Item>
+        <Item name = "GPUTest">
+            <PerfLockConfig code = "0x4280C000" param = "1100"/><!--minGPUFreq-->
+            <PerfLockConfig code = "0x42804000" param = "0"/><!--minPowerLevel-->
+
+            <PerfLockConfig code = "0x40C00000" param = "0"/><!--SCHEDBOOST(cgroup boost)-->
+        </Item>
+    </PerformanceTypeList>
+
+    <PerformanceSpecialList>
+        <Item name = "SavageBoost">
+            <PerfLockConfig code = "0x40CAC000" param = "100"/><!--schedboost-->
+        </Item>
+        <Item name = "SavageBoostV1">
+            <PerfLockConfig code = "0x40CAC000" param = "100"/><!--schedboost-->
+        </Item>
+        <Item name = "SavageBoostV2">
+            <PerfLockConfig code = "0x40CAC000" param = "100"/><!--schedboost-->
+        </Item>
+        <Item name = "GameBoost">
+            <PerfLockConfig code = "0x40CAC000" param = "50"/><!--schedboost-->
+        </Item>
+        <Item name = "GameBoostV1">
+            <PerfLockConfig code = "0x40CAC000" param = "50"/><!--schedboost-->
+        </Item>
+        <Item name = "GameBoostV2">
+            <PerfLockConfig code = "0x40CAC000" param = "50"/><!--schedboost-->
+        </Item>
+    </PerformanceSpecialList>
+
+    <ThermalConfigMode>4</ThermalConfigMode> <!--1 for perflock, 2 for mpctl former devices, 3 for thermal engine, 4 for HIDL-->
+    <ThermalPerfLockCode>0x03000000</ThermalPerfLockCode><!-- if ThermalConfigMode == 1, ensure this is initialized-->
+
+    <RefreshRateDefault>120</RefreshRateDefault>
+
+    <LowRefreshRate>60</LowRefreshRate>
+
+    <HighRefreshRate>120</HighRefreshRate>
+
+    <InnerRefreshRateEnabled>True</InnerRefreshRateEnabled>
+
+    <RefreshRateSettingsDefault>120</RefreshRateSettingsDefault>
+
+    <LowRefreshApps>
+    </LowRefreshApps>
+
+    <TargetGameApps>
+    </TargetGameApps>
+
+    <AppConfig>
+        <BindCoreItem name = "LuDaShi">
+            <pCommValue>shi.benchmark2</pCommValue>
+            <tCommValue>benchmark2,Render Thread</tCommValue>
+            <delayMillis>300</delayMillis>
+            <mask>0f</mask>
+            <loopFrameCount>0</loopFrameCount>
+        </BindCoreItem>
+        <BindCoreItem name = "HuYa">
+            <pCommValue>duawan kiwi</pCommValue>
+            <tCommValue>[HY] HYMedia,KT RxComputa</tCommValue>
+            <delayMillis>10000</delayMillis>
+            <mask>0f</mask>
+            <loopFrameCount>1000</loopFrameCount>
+        </BindCoreItem>
+        <BindCoreItem name = "DouYin">
+            <pCommValue>ugc.aweme</pCommValue>
+            <tCommValue>pop view thread,Render Thread</tCommValue>
+            <delayMillis>10000</delayMillis>
+            <mask>0f</mask>
+            <loopFrameCount>1000</loopFrameCount>
+        </BindCoreItem>
+        <BindCoreItem name = "ScreenshotAnimation">
+            <pCommValue>screenshot</pCommValue>
+            <tCommValue>AsyncTask,Render Thread</tCommValue>
+            <delayMillis>300</delayMillis>
+            <mask>3f</mask>
+            <loopFrameCount>0</loopFrameCount>
+        </BindCoreItem> 
+    </AppConfig>
+</PerformanceConfig>
