@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <privapp-permissions package="com.zuxos.pcengine">
+    <permission name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <permission name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
+    </privapp-permissions>
+</permissions>
