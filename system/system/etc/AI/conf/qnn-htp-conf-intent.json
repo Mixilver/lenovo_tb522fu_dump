@@ -1,0 +1,65 @@
+{
+  "dialog" : {
+    "version" : 1,
+    "type" : "basic",
+    "context" : {
+      "version" : 1,
+      "size": 2048,
+      "n-vocab": 151936,
+      "bos-token": 151643,
+      "eos-token": 151645
+    },
+    "sampler" : {
+      "version" : 1,
+      "seed" : 42,
+      "temp" : 0.0,
+      "top-k" : 0,
+      "top-p" : 1.0,
+      "penalty_repeat": 1.0,
+      "penalty_last_n": 0,
+      "greedy" : true
+    },
+    "tokenizer" : {
+      "version" : 1,
+      "path" : "/system/etc/AI/models/intent/tokenizer.json"
+    },
+    "engine" : {
+      "version" : 1,
+      "n-threads" : 3,
+      "backend" : {
+        "version" : 1,
+        "type" : "QnnHtp",
+        "QnnHtp" : {
+          "version" : 1,
+          "spill-fill-bufsize" : 0,
+          "rope-theta": 1000000,
+          "use-mmap" : true,
+          "mmap-budget" : 0,
+          "poll" : false,
+          "pos-id-dim" : 32,
+          "cpu-mask" : "0xe0",
+          "kv-dim" : 64,
+          "enable-graph-switching": false
+        },
+        "extensions" : "/system/etc/AI/models/intent/data/htp_backend_ext_config.json"
+      },
+      "model" : {
+        "version" : 1,
+        "type" : "binary",
+        "binary" : {
+          "version" : 1,
+	  "model-version": "Qwen2-7B_2k_qnn2.34_genie_250812_encrypted",
+	  "model-encrypt": false,
+	  "lora-enable": false,
+          "ctx-bins" : [
+              "/system/etc/AI/models/intent/weight_sharing_model_1_of_5.serialized.bin",
+              "/system/etc/AI/models/intent/weight_sharing_model_2_of_5.serialized.bin",
+              "/system/etc/AI/models/intent/weight_sharing_model_3_of_5.serialized.bin",
+              "/system/etc/AI/models/intent/weight_sharing_model_4_of_5.serialized.bin",
+              "/system/etc/AI/models/intent/weight_sharing_model_5_of_5.serialized.bin"
+          ]
+        }
+      }
+    }
+  }
+}
