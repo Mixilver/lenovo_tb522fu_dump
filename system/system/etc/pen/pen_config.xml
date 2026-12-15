@@ -63,6 +63,7 @@
         <settings_default_value name="pen_dynamic_palm_rejection">1</settings_default_value>
         <!-- Pen Mode Disable UTouch  -->
         <settings_default_value name="key_pen_mode_disable_utouch">1</settings_default_value>
+        <settings_default_value name="parker_quick_note">0</settings_default_value>
     </settings_default_values>
     <features>
         <!-- Easy Jot -->
@@ -75,8 +76,7 @@
         <feature name="pen_dynamic_palm_rejection">1</feature>
         <!-- Open free write by pen(Cap:Clicked, Bt:Paired(Firstly) -->
         <feature name="pen_activate_freewrite_on">1</feature>
-        <!-- Omas click twice tail -->
-        <feature name="pen_click_twice_tail_action">1</feature>
+        <feature name="parker_quick_note">1</feature>
     </features>
     <dfus>
         <![CDATA[

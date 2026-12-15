@@ -10,4 +10,5 @@
 <item name="show_desktop_blur_static" value="true"/>
 <item name="show_folder_blur_dynamic" value="true"/>
 <item name="show_folder_blur_static" value="false"/> 
+<item name="animation_wallpaper_zoom" value="true"/>
 </config>

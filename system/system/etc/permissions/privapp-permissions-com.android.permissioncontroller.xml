@@ -22,6 +22,9 @@
         <permission name="android.permission.READ_SYSTEM_GRAMMATICAL_GENDER" />
         <permission name="android.permission.WATCH_APPOPS" />
         <permission name="android.permission.MANAGE_CLIPBOARD_ACCESS_NOTIFICATION" />
+        <permission name="android.permission.MANAGE_SAFETY_CENTER" />
+        <permission name="android.permission.OBSERVE_ROLE_HOLDERS" />
+        <permission name="android.permission.READ_LOCATION_BYPASS_ALLOWLIST" />
     </privapp-permissions>
 
 </permissions>

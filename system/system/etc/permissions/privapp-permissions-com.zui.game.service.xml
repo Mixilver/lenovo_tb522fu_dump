@@ -16,5 +16,6 @@
         <permission name="android.permission.MANAGE_MEDIA_PROJECTION"/>
         <permission name="android.permission.READ_SEARCH_INDEXABLES"/>
         <permission name="android.permission.FORCE_STOP_PACKAGES"/>
+        <permission name="zui.permission.OVFREEFORM_CLIENT"/>
     </privapp-permissions>
 </permissions>

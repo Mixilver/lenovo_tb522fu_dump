@@ -8,5 +8,6 @@
         <permission name="android.permission.GET_TOP_ACTIVITY_INFO"/>
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
         <permission name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+        <permission name="android.permission.CONTROL_INCALL_EXPERIENCE" />
     </privapp-permissions>
 </permissions>

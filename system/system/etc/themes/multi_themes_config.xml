@@ -65,5 +65,7 @@
 	<theme name="magiccolortimemirror" shape="magiccolortimemirror"/>
         <theme name="softlighttransparency" shape="softlighttransparency"/>
 	<theme name="interstellartravel" shape="interstellartravel"/>
+	<theme name="pandaer" shape="pandaer_shape"/>
+	<theme name="dnf" shape="dnf"/>
     </mask-shapes>
 </themes-config>

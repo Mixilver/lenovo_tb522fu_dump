@@ -1,0 +1,34 @@
+{
+  "Enable": true,
+  "VideoApps": {
+    "PackageList": ["tv.danmaku.bili", "com.duowan.kiwi", "com.ss.android.ugc.aweme", "com.smile.gifmaker", "com.tencent.qqlive", "com.qiyi.video.pad", "com.youku.phone", "com.kuaishou.nebula", "com.ss.android.ugc.aweme.lite", "tv.danmaku.bilibilihd"]
+  },
+  "IMApps": {
+    "PackageList": ["com.tencent.mm", "com.tencent.mobileqq"]
+  },
+  "GameApps": {
+    "PackageList": ["com.miHoYo.hkrpg"]
+  },
+  "KillCost": {
+    "Game": 40,
+    "Video": 20,
+    "IM": 15,
+    "Other": 10
+  },
+  "ActivityRatioInitial": {
+    "Game": 7,
+    "Other": 5
+  },
+  "SurvivalCost": {
+    "Items": [
+      { "Size": 4,  "MPICoef": 10, "RSSToleranceKB": 307200 },
+      { "Size": 8,  "MPICoef": 10, "RSSToleranceKB": 512000 },
+      { "Size": 12, "MPICoef": 10, "RSSToleranceKB": 716800 }
+    ]
+  },
+  "MPIThresholds": {
+    "MPIForMemoryAccounting": 0.75,
+    "MPIForPriorityKilling": 0.75,
+    "MPIForForegroundKilling": 0.9
+  }
+}

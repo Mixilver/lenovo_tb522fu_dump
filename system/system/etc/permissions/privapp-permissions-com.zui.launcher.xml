@@ -51,6 +51,8 @@ applications that come with the platform
         <permission name="android.permission.READ_WALLPAPER_INTERNAL"/> 
         <permission name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
         <permission name="android.permission.READ_SEARCH_INDEXABLES"/>
+        <permission name="android.permission.REQUEST_TASK_HANDOFF"/>
+	<permission name="android.permission.READ_REMOTE_TASKS"/>
     </privapp-permissions>
 
 </permissions>

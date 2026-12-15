@@ -17,7 +17,6 @@
         <weight>30</weight>
         <applist>
             <package>com.tencent.mm</package>
-            <package>com.tencent.mobileqq</package>
         </applist>
     </hot_app_score>
 
