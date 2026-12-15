@@ -22,5 +22,5 @@ PRODUCT_MANUFACTURER := qualcomm
 PRODUCT_GMS_CLIENTID_BASE := android-lenovo
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="TB522FU-user 16 BQ2A.250831.001 15 release-keys" \
-    BuildFingerprint=qti/TB522FU/TB522FU:16/BQ2A.250831.001/12.015.260523C:user/release-keys
+    BuildDesc="TB522FU-user 17 CQ2A.260712.001 76 release-keys" \
+    BuildFingerprint=qti/TB522FU/TB522FU:17/CQ2A.260712.001/76:user/release-keys

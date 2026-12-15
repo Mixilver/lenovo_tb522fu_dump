@@ -422,7 +422,7 @@ prebuilt_etc {
 
 // fstab
 prebuilt_etc {
-    name: "fstab.qcom",
-    src: "etc/fstab.qcom",
+    name: "fstab.zram_wb",
+    src: "etc/fstab.zram_wb",
     vendor: true,
 }

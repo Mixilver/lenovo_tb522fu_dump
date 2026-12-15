@@ -4,7 +4,7 @@
     package="com.google.android.apps.restore"
     sha256-cert-digest="56:BE:13:2B:78:06:56:FE:24:44:CD:34:32:6E:B5:D7:AA:C9:1D:20:96:AB:F0:FE:67:3A:99:27:06:22:EC:87">
     <!-- External storage -->
-    <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="true"/>
+    <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="false"/>
     <permission name="android.permission.WRITE_EXTERNAL_STORAGE" fixed="false"/>
     <!-- Contacts -->
     <permission name="android.permission.READ_CONTACTS" fixed="false"/>
@@ -14,6 +14,8 @@
     <permission name="android.permission.WRITE_CALL_LOG" fixed="false"/>
     <permission name="android.permission.NEARBY_WIFI_DEVICES" fixed="false"/>
     <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
+    <!--Calendar-->
+    <permission name="android.permission.READ_CALENDAR" fixed="false"/>
   </exception>
 
   <exception
@@ -66,5 +68,18 @@
     <permission name="android.permission.ACCESS_MEDIA_LOCATION" fixed="false"/>
     <permission name="android.permission.READ_MEDIA_IMAGES" fixed="false"/>
     <permission name="android.permission.READ_MEDIA_VIDEO" fixed="false"/>
+  </exception>
+
+  <exception
+    package="com.google.android.printservice.recommendation"
+    sha256-cert-digest="7E:F3:EE:DB:4F:48:EC:F1:1E:31:70:CE:2F:F4:2D:FC:0D:E4:7C:DC:02:45:76:13:32:75:AD:EF:34:AF:AD:E2">
+    <!-- Printer discovery/connection on the local network -->
+    <permission name="android.permission.ACCESS_LOCAL_NETWORK" fixed="false"/>
+  </exception>
+
+   <exception
+    package="com.google.android.verifier"
+    sha256-cert-digest="05:0F:40:2B:FA:8B:C4:73:F2:81:04:1A:03:73:CE:4B:56:55:65:35:C2:CC:40:5E:2E:DE:17:97:5E:C0:46:E7">
+    <permission name="android.permission.POST_NOTIFICATIONS" fixed="false"/>
   </exception>
 </exceptions>

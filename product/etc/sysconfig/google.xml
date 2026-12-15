@@ -23,9 +23,6 @@
     <allow-implicit-broadcast action="com.google.gservices.intent.action.GSERVICES_CHANGED" />
     <allow-implicit-broadcast action="com.google.gservices.intent.action.GSERVICES_OVERRIDE" />
     <allow-implicit-broadcast action="com.google.android.c2dm.intent.RECEIVE" />
-    <!-- TODO: This is a temporary workaround for allowing GmsCore to receive this broadcast.
-         This can be removed once OneTimeInitializer functionality is moved to GmsCore. -->
-    <allow-implicit-broadcast action="com.google.android.onetimeinitializer.ONE_TIME_INITIALIZED" />
 
     <!-- Play Store likewise must have network access to support other applications. -->
     <allow-in-power-save-except-idle package="com.android.vending" />
@@ -81,8 +78,9 @@
     <!-- AI services can bind to its open-source network component. -->
     <allow-association target="com.google.android.as" allowed="com.google.android.as.oss" />
 
+    <!-- [MOJITOX-1662] The allow-association configuration for PCS is not required in Android 17. -->
     <!-- AI services open-source network component can only bind back to the core package. -->
-    <allow-association target="com.google.android.as.oss" allowed="com.google.android.as" />
+    <!-- <allow-association target="com.google.android.as.oss" allowed="com.google.android.as" /> -->
 
     <!-- Specify the explicit set of other applications whose app data directories are
         accessible by other applications. -->
@@ -93,13 +91,22 @@
 
     <!-- Specify the installer eligiable for updating the given GMS package. -->
     <update-ownership package="com.google.android.gms" installer="com.android.vending" />
+    <update-ownership package="com.google.android.verifier" installer="com.android.vending" />
 
     <!-- Denylist of packages that are not eligible for automatic rollback -->
     <automatic-rollback-denylisted-app package="com.android.vending" />
 
+    <!-- Preinstalled allowlist -->
+    <install-in-user-type package="com.google.android.verifier">
+        <install-in user-type="FULL" />
+        <install-in user-type="android.os.usertype.profile.MANAGED" />
+        <install-in user-type="android.os.usertype.profile.PRIVATE" />
+    </install-in-user-type>
+
     <!-- Gpps -->
     <feature name="com.google.android.feature.GPP_SERVICE_COMPATIBLE" />
-    <allow-association target="com.google.android.as.oss" allowed="com.google.android.odad" />
+    <!-- [MOJITOX-1662] The allow-association configuration for PCS is not required in Android 17. -->
+    <!-- <allow-association target="com.google.android.as.oss" allowed="com.google.android.odad" /> -->
     <allow-association target="com.google.android.odad" allowed="com.google.android.as.oss" />
     <allow-association target="com.google.android.odad" allowed="com.android.providers.telephony" />
 </config>

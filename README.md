@@ -1,20 +1,20 @@
-## TB522FU-user 16 BQ2A.250831.001 15 release-keys
+## TB522FU-user 17 CQ2A.260712.001 76 release-keys
 - Manufacturer: lenovo
 - Platform: sun
 - Codename: TB522FU
 - Brand: Lenovo
-- Flavor: qssi_64-user
-- Release Version: 16
-- Kernel Version: 6.6.82
-- Id: BQ2A.250831.001
-- Incremental: TB522FU_CN_OPEN_USER_Q00012.0_A16_ZUXOS_2.0.12.015_ST_260523
+- Flavor: TB522FU-user
+- Release Version: 17
+- Kernel Version: 6.6.139 
+- Id: CQ2A.260712.001
+- Incremental: TB522FU_CN_OPEN_USER_Q32800.1_A17_ZUXOS_2.5.10.076_ST_261103
 - Tags: release-keys
 - CPU Abilist: arm64-v8a
 - A/B Device: true
 - Treble Device: true
 - Locale: en-US
 - Screen Density: 400
-- Fingerprint: qti/TB522FU/TB522FU:16/BQ2A.250831.001/12.015.260523C:user/release-keys
+- Fingerprint: qti/TB522FU/TB522FU:17/CQ2A.260712.001/76:user/release-keys
 - OTA version: 
-- Branch: TB522FU-user-16-BQ2A.250831.001-15-release-keys
+- Branch: TB522FU-user-17-CQ2A.260712.001-76-release-keys
 - Repo: lenovo_tb522fu_dump

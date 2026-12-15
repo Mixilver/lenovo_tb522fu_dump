@@ -13,21 +13,13 @@ audio.sys.routing.latency=0
 audio.timecheck.timeout_duration_ms=8000
 
 # Bluetooth
-bluetooth.device_id.vendor_id=0x001D
-bluetooth.profile.a2dp.source.enabled=true
-bluetooth.profile.avrcp.controller.enabled=true
-bluetooth.profile.avrcp.target.enabled=true
-bluetooth.profile.bas.client.enabled=true
-bluetooth.profile.gatt.enabled=true
-bluetooth.profile.hfp.ag.enabled=true
 bluetooth.profile.hid.device.enabled=false
-bluetooth.profile.hid.host.enabled=true
-bluetooth.profile.map.server.enabled=true
-bluetooth.profile.opp.enabled=true
-bluetooth.profile.pbap.server.enabled=true
 
 # Media
 media.stagefright.audio.deep=false
+
+# Wi-Fi
+ro.wifi.channels=
 
 # Miscellaneous
 persist.wm.extensions.activity_embedding_guard_with_android_15=false
@@ -37,26 +29,29 @@ remote_provisioning.hostname=remoteprovisioning.googleapis.com
 remote_provisioning.strongbox.rkp_only=true
 remote_provisioning.tee.rkp_only=true
 ro.af.client_heap_size_kbyte=7168
-ro.appsearch.feature.enable_isolated_storage=
-ro.com.google.gmsversion=16_202507
+ro.build.uuid=4St3sxWXbsZ37OXt03QI_6-9LLD8EtZpVyie2xP6GM8
+ro.build.version.display.security=2026-09-05
+ro.build.version.sdk_full=37.0
+ro.com.google.gmsversion=17_202606
 ro.config.alarm_alert=EtherealMallets.ogg
 ro.config.lgsi.code.base=qcom
-ro.config.lgsi.code.version_date=260326
-ro.config.lgsi.code.version_fp=Lssi:16:36/AOSP/BP2A.250605.031.A3/aosp_18.0_dev/20260326_377
-ro.config.lgsi.code.version_id=377
+ro.config.lgsi.code.version_date=260831
+ro.config.lgsi.code.version_fp=Lssi:17:37/QCOM/CQ2A.260712.001/qssi_dev/20260831_162
+ro.config.lgsi.code.version_id=162
 ro.config.lgsi.os.name=ZUXOS
-ro.config.lgsi.os.version=2.0
+ro.config.lgsi.os.version=2.5
 ro.config.lgsi.region=prc
 ro.config.lgsi.signoff=true
 ro.config.lgsi.sys.project=mojito
 ro.config.lgsi.ui.type=ZUI
-ro.config.lgsi.ui.version=18.0
+ro.config.lgsi.ui.version=18.5
 ro.config.notification_sound=StereoTwinkling.ogg
 ro.config.ringtone=StereoTime.ogg
-ro.product.build.16k_page.enabled=false
 ro.product.build.no_bionic_page_size_macro=true
-ro.product.build.version.sdk_full=36.0
+ro.product.build.uuid=4St3sxWXbsZ37OXt03QI_6-9LLD8EtZpVyie2xP6GM8
+ro.product.build.version.sdk_full=37.0
 ro.product.cpu.pagesize.max=16384
 ro.product.page_size=4096
 ro.sys.wechat.embedding.version=0
+traced.relay_producer_port=vsock://-1:2010
 
