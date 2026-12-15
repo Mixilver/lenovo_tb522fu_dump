@@ -226,7 +226,5 @@
     <!-- 崩坏: 星穹铁道 -->
     <package name="com.miHoYo.hkrpg" type="game"/>
     <package name="com.miHoYo.hkrpg:PushService" type="game"/>
-    <!-- 王牌战士 -->
-    <package name="com.tencent.af" type="game" />
 </Config>
 

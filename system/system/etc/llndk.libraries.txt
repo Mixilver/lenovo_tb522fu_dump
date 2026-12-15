@@ -8,6 +8,7 @@ libapexsupport.so
 libavf.so
 libbinder_ndk.so
 libc.so
+libcamera_metadata.so
 libcgrouprc.so
 libclang_rt.asan-aarch64-android.so
 libclang_rt.hwasan-aarch64-android.so
@@ -19,8 +20,10 @@ libm.so
 libmediandk.so
 libnativewindow.so
 libneuralnetworks.so
+libnpumanager.so
 libselinux.so
 libsync.so
 libvendorsupport.so
 libvndksupport.so
 libvulkan.so
+libwrapfd.so

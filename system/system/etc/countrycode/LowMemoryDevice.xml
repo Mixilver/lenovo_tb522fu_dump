@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<list>
+    <!-- ZuiAILens/ZuiAIStylus requires at least 4GB advertised RAM. -->
+    <config
+        name="remove_apk_below_4gb"
+        value="ZuiAILens;ZuiAIStylus"/>
+</list>

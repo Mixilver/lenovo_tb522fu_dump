@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rootConfig configVersion="10000">
+    <!-- RN-ResourceName CD-ContentDescription CN-ClassName CDML-ContentDescriptionMultiLang -->
+        <!-- B站 -->
+        <appConfig packageName="tv.danmaku.bili">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="RN" idValue="like_icon"/>
+                <identifyItem idName="LIVE" idType="RN" idValue="player_biz_container"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- B站HD -->
+        <appConfig packageName="tv.danmaku.bilibilihd">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="RN" idValue="like_icon"/>
+                <identifyItem idName="LIVE" idType="RN" idValue="player_biz_container"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- Teams -->
+        <appConfig packageName="com.microsoft.teams">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="RN" idValue="icon_like"/>
+                <identifyItem idName="SAVE" idType="RN" idValue="icon_heart"/>
+                <identifyItem idName="MORE" idType="RN" idValue="call_control_reactions_button#call_more_options"/>
+                <identifyItem idName="CHAT" idType="RN" idValue="message_area_edit_text"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- WhatsApp -->
+        <appConfig packageName="com.whatsapp">
+            <identifyList>
+                <identifyItem idName="CHAT" idType="RN" idValue="entry"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- Google Meet -->
+        <appConfig packageName="com.google.android.apps.tachyon">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="CD" idValue="👍"/>
+                <identifyItem idName="SAVE" idType="CD" idValue="💖"/>
+                <identifyItem idName="MORE" idType="RN" idValue="quick_action_reactions_button"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 抖音 -->
+        <appConfig packageName="com.ss.android.ugc.aweme">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="CD" idValue="点赞，喜欢"/>
+                <identifyItem idName="SAVE" idType="CD" idValue="选中，收藏"/>
+                <identifyItem idName="LIVE" idType="CN" idValue="LivePlayerView"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 抖音极速版 -->
+        <appConfig packageName="com.ss.android.ugc.aweme.lite">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="CD" idValue="点赞，喜欢"/>
+                <identifyItem idName="SAVE" idType="CD" idValue="选中，收藏"/>
+                <identifyItem idName="LIVE" idType="CN" idValue="LivePlayerView"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 抖音火山版 -->
+        <appConfig packageName="com.ss.android.ugc.live">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="CD" idValue="点赞，喜欢"/>
+                <identifyItem idName="SAVE" idType="CD" idValue="选中，收藏"/>
+                <identifyItem idName="LIVE" idType="CN" idValue="LivePlayerView"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 抖音精选 -->
+        <appConfig packageName="com.ss.android.yumme.video">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="CD" idValue="点赞，喜欢"/>
+                <identifyItem idName="SAVE" idType="CD" idValue="选中，收藏"/>
+                <identifyItem idName="LIVE" idType="CN" idValue="LivePlayerView"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 微信 -->
+        <appConfig packageName="com.tencent.mm">
+            <identifyList>
+                <identifyItem idName="CHAT" idType="CN" idValue="MMEditText"/>
+                <identifyItem idName="CONTENT" idType="CN" idValue="SnsUploadV2EditText"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- QQ -->
+        <appConfig packageName="com.tencent.mobileqq">
+            <identifyList>
+                <identifyItem idName="CHAT" idType="RN" idValue="input"/>
+                <identifyItem idName="CONTENT" idType="CN" idValue="UrlExtendEditText"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 钉钉 -->
+        <appConfig packageName="com.alibaba.android.rimet">
+            <identifyList>
+                <identifyItem idName="CHAT" idType="RN" idValue="tv_text_content"/>
+                <identifyItem idName="CONTENT" idType="RN" idValue="rich_input_edit_view"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 腾讯会议 -->
+        <appConfig packageName="com.tencent.wemeet.app">
+            <identifyList>
+                <identifyItem idName="CHAT" idType="RN" idValue="inputText"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 快手 -->
+        <appConfig packageName="com.smile.gifmaker">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="RN" idValue="like_button"/>
+                <identifyItem idName="SAVE" idType="RN" idValue="collect_button#collect_button_more"/>
+                <identifyItem idName="LIVE" idType="RN" idValue="live_play_root_container"/>
+            </identifyList>
+        </appConfig>
+
+        <!-- 快手极速版 -->
+        <appConfig packageName="com.kuaishou.nebula">
+            <identifyList>
+                <identifyItem idName="LIKE" idType="RN" idValue="like_button"/>
+                <identifyItem idName="SAVE" idType="RN" idValue="collect_button#collect_button_more"/>
+                <identifyItem idName="LIVE" idType="RN" idValue="live_play_root_container"/>
+            </identifyList>
+        </appConfig>
+        <!-- YouTube &quot;-" -->
+        <appConfig packageName="com.google.android.youtube">
+            <identifyList>
+			    <!-- for youtube normal and short like -->
+                <identifyItem idName="LIKE" idType="CDML">
+					<lang langCode="zh" langStr="顶此视频#赞一下此视频#對此影片點讚#喜歡這部影片"/>
+					<lang langCode="en" langStr="ike this video"/>
+					<lang langCode="ar" langStr="إبداء الإعجاب بهذا الف"/>
+					<lang langCode="bg" langStr="харесват на този видеоклип заедно с още#харесват този видеоклип#Харесване на този видеоклип"/>
+					<lang langCode="hr" langStr="pozitivno ocijeni video#Pozitivno ocjenjivanje videozapisa"/>
+					<lang langCode="cs" langStr="dát videu lajk#Označit video jako Líbí se mi"/>
+					<lang langCode="da" langStr="giv et like til denne video#Kan lide denne video"/>
+					<lang langCode="nl" langStr="Deze video delen met#Deze video liken"/>
+					<lang langCode="et" langStr="märgi see video meeldivaks koos veel#märgi video meeldivaks#Märgi video meeldivaks"/>
+					<lang langCode="fi" langStr="muuta henkilöä tykkäävät tästä videosta#ykkää tästä videosta"/>
+					<lang langCode="fr" langStr="J'aime cette vidéo"/>
+					<lang langCode="de" langStr="Dieses Video liken#Dieses Video mit „Mag ich“ bewerten"/>
+					<lang langCode="el" langStr="επισήμανση αυτού του βίντεο με την ένδειξη &quot;μου αρέσει&quot;#Σας αρέσει αυτό το βίντεο"/>
+					<lang langCode="he" langStr="סימון לייק לסרטון הזה"/>
+					<lang langCode="hi" langStr="इस वीडियो को पसंद करें#यह वीडियो पसंद करें"/>
+					<lang langCode="hu" langStr="ideó lájkolása"/>
+					<lang langCode="id" langStr="suka video ini bersama#Sukai video ini"/>
+					<lang langCode="it" langStr="fai clic su Mi piace su questo video#Pulsante Mi piace di questo video"/>
+					<lang langCode="ja" langStr="この動画を高く評価"/>
+					<lang langCode="ko" langStr="동영상에 좋아요 표시"/>
+					<lang langCode="lv" langStr="atzīmēt šo videoklipu ar Patīk#Patīk šis videoklips"/>
+					<lang langCode="lt" langStr="kad vaizdo įrašas patinka#kad patinka"/>
+					<lang langCode="ms" langStr="suka video ini dengan#Suka video ini#suka video ini"/>
+					<lang langCode="nb" langStr="ik denne videoen"/>
+					<lang langCode="pl" langStr="ten film podoba się mnie i jeszcze#en film mi się podoba"/>
+					<lang langCode="pt" langStr="este vídeo como &quot;Gostei&quot;#ostar deste vídeo"/>
+					<lang langCode="ro" langStr="preciază videoclipul"/>
+					<lang langCode="ru" langStr="оставить отметку &quot;Нравится&quot;"/>
+					<lang langCode="sr" langStr="lajkuju ovaj video#Sviđa mi se ovaj video#lajkuje ovaj video"/>
+					<lang langCode="sk" langStr="že sa mi toto video páči#tomuto videu označenie páči sa mi#Toto video sa mi páči"/>
+					<lang langCode="sl" langStr="všečkaj ta videoposnetek#Video označi z »Všeč mi je«"/>
+					<lang langCode="es" langStr="poner Me gusta en este video#Marcar “me gusta” en este video"/>
+					<lang langCode="sv" langStr="illa videon"/>
+					<lang langCode="tl" langStr="-like ang video na ito"/>
+					<lang langCode="fil" langStr="-like ang video na ito"/>
+					<lang langCode="th" langStr="ชอบวิดีโอนี้"/>
+					<lang langCode="tr" langStr="kişiyle birlikte bu videoyu beğen#Bu videoyu beğen"/>
+					<lang langCode="uk" langStr="це відео подобається ще#Подобається#поставити оцінку &quot;подобається&quot;"/>
+					<lang langCode="ur" langStr="گوں کے ساتھ پسند کریں#اس ویڈیو کو پسند کریں#یہ ویڈیو پسند کریں"/>
+					<lang langCode="vi" langStr="hích video này"/>
+                </identifyItem>
+				<!-- for youtube dislike -->
+                <identifyItem idName="DISLIKE" idType="CDML">
+					<lang langCode="en" langStr="Dislike this video"/>
+					<lang langCode="fi" langStr="En tykkää tästä videosta"/>
+					<lang langCode="pt" langStr="Não gostar deste vídeo"/>
+					<lang langCode="sv" langStr="Ogilla videon"/>
+                </identifyItem>
+				<!-- for youtube shorts like clicked, MOJITOX-318 add -->
+                <identifyItem idName="LIKED" idType="CDML">
+					<lang langCode="zh" langStr="人赞过#人表示喜歡#人喜歡"/>
+					<lang langCode="en" langStr="likes#like"/>
+					<lang langCode="ar" langStr="معجبًا#معجب و"/>
+					<lang langCode="bg" langStr="харесвания#харесване"/>
+					<lang langCode="hr" langStr="pozitivne ocjene#pozitivnih ocjena"/>
+					<lang langCode="cs" langStr="lajků#lajk"/>
+					<lang langCode="da" langStr="likes#like"/>
+					<lang langCode="nl" langStr="likes#like"/>
+					<lang langCode="et" langStr="meeldimist#meeldimine"/>
+					<lang langCode="fi" langStr="tykkäystä#tykkäävät tästä videosta#tykkäys"/>
+					<lang langCode="fr" langStr="clics sur &quot;J'aime&quot;"/>
+					<lang langCode="de" langStr="Likes#Like"/>
+					<lang langCode="el" langStr="επισημάνσεις &quot;μου αρέσει&quot;#επισήμανση &quot;Μου αρέσει&quot;"/>
+					<lang langCode="he" langStr="לייקים"/>
+					<lang langCode="hi" langStr="पसंद किया"/>
+					<lang langCode="hu" langStr="lájk"/>
+					<lang langCode="id" langStr=" suka"/>
+					<lang langCode="it" langStr="Mi piace"/>
+					<lang langCode="ja" langStr="件"/>
+					<lang langCode="ko" langStr="개"/>
+					<lang langCode="lv" langStr="atzīmes Patīk#atzīme Patīk#atzīmju Patīk"/>
+					<lang langCode="lt" langStr="mygtuko „Patinka“ paspaudimai#mygtuko „Patinka“ paspaudimas"/>
+					<lang langCode="ms" langStr=" suka#pengguna lain"/>
+					<lang langCode="nb" langStr="liker"/>
+					<lang langCode="pl" langStr="polubień#polubienia#polubienie"/>
+					<lang langCode="pt" langStr="marcações &quot;Gostei&quot;#marcação &quot;Gostei&quot;#gostos#gosto"/>
+					<lang langCode="ro" langStr="aprecieri#apreciere"/>
+					<lang langCode="ru" langStr="отметки &quot;Нравится&quot;#отметок &quot;Нравится&quot;#отметка &quot;Нравится&quot;"/>
+					<lang langCode="sr" langStr="sviđanja#sviđanje"/>
+					<lang langCode="sk" langStr="označení páči sa mi"/>
+					<lang langCode="sl" langStr="všečkov#všeček"/>
+					<lang langCode="es" langStr="“Me gusta”"/>
+					<lang langCode="sv" langStr="gilla-markeringar#gilla-markering"/>
+					<lang langCode="tl" langStr="na like"/>
+					<lang langCode="fil" langStr="na like"/>
+					<lang langCode="th" langStr="ครั้ง"/>
+					<lang langCode="tr" langStr="beğeni"/>
+					<lang langCode="uk" langStr="позначки &quot;подобається&quot;#позначка &quot;подобається&quot;#позначок &quot;подобається&quot;"/>
+					<lang langCode="ur" langStr="پسندیدگیاں#پسندیدگی"/>
+					<lang langCode="vi" langStr="lượt thích"/>
+                </identifyItem>
+				<!-- for youtube normal save -->
+                <identifyItem idName="SAVE" idType="CDML">
+					<lang langCode="zh" langStr="保存到播放列表#儲存至播放清單"/>
+					<lang langCode="en" langStr="Save to playlist"/>
+					<lang langCode="ar" langStr="حفظ في قائمة تشغيل"/>
+					<lang langCode="bg" langStr="Запазване в плейлист"/>
+					<lang langCode="hr" langStr="Spremi na playlistu"/>
+					<lang langCode="cs" langStr="Uložit do playlistu"/>
+					<lang langCode="da" langStr="Gem på playliste"/>
+					<lang langCode="nl" langStr="Opslaan in playlist"/>
+					<lang langCode="et" langStr="Salvesta esitusloendisse"/>
+					<lang langCode="fi" langStr="Tallenna soittolistalle"/>
+					<lang langCode="fr" langStr="Enregistrer dans une playlist"/>
+					<lang langCode="de" langStr="Zu Playlist hinzufügen"/>
+					<lang langCode="el" langStr="Αποθήκευση στη λίστα αναπαραγωγής"/>
+					<lang langCode="he" langStr="שמירה בפלייליסט"/>
+					<lang langCode="hi" langStr="प्लेलिस्ट में सेव करें"/>
+					<lang langCode="hu" langStr="Mentés lejátszási listára"/>
+					<lang langCode="id" langStr="Simpan ke playlist"/>
+					<lang langCode="it" langStr="Salva in una playlist"/>
+					<lang langCode="ja" langStr="再生リストに保存"/>
+					<lang langCode="ko" langStr="재생목록에 저장"/>
+					<lang langCode="lv" langStr="Saglabāt atskaņošanas sarakstā"/>
+					<lang langCode="lt" langStr="Išsaugoti grojaraštyje"/>
+					<lang langCode="ms" langStr="Simpan pada senarai main"/>
+					<lang langCode="nb" langStr="Lagre i en spilleliste"/>
+					<lang langCode="pl" langStr="Zapisz na playliście"/>
+					<lang langCode="pt" langStr="Salvar na playlist#Guardar na playlist"/>
+					<lang langCode="ro" langStr="Salvează în playlist"/>
+					<lang langCode="ru" langStr="Добавить в плейлист"/>
+					<lang langCode="sr" langStr="Sačuvaj kao plejlistu"/>
+					<lang langCode="sk" langStr="Uložiť do zoznamu"/>
+					<lang langCode="sl" langStr="Shrani na seznam predvajanja"/>
+					<lang langCode="es" langStr="Guardar en una playlist"/>
+					<lang langCode="sv" langStr="Spara i spellista"/>
+					<lang langCode="tl" langStr="I-save sa playlist"/>
+					<lang langCode="fil" langStr="I-save sa playlist"/>
+					<lang langCode="th" langStr="บันทึกไปยังเพลย์ลิสต์"/>
+					<lang langCode="tr" langStr="Oynatma listesine kaydet"/>
+					<lang langCode="uk" langStr="Зберегти в списку відтворення"/>
+					<lang langCode="ur" langStr="پلے لسٹ میں محفوظ کریں"/>
+					<lang langCode="vi" langStr="Lưu vào danh sách phát"/>
+                </identifyItem>
+				<!-- for youtube normal saved add -->
+                <identifyItem idName="SAVED" idType="CDML">
+					<lang langCode="zh" langStr="已保存#已儲存"/>
+					<lang langCode="en" langStr="Saved"/>
+					<lang langCode="ar" langStr="تمّ حفظ الفيديو."/>
+					<lang langCode="bg" langStr="Запазен"/>
+					<lang langCode="hr" langStr="Spremljeno"/>
+					<lang langCode="cs" langStr="Uloženo"/>
+					<lang langCode="da" langStr="Gemt"/>
+					<lang langCode="nl" langStr="Opgeslagen"/>
+					<lang langCode="et" langStr="Salvestatud"/>
+					<lang langCode="fi" langStr="Tallennettu"/>
+					<lang langCode="fr" langStr="Enregistrée"/>
+					<lang langCode="de" langStr="Gespeichert"/>
+					<lang langCode="el" langStr="Αποθηκευμένα"/>
+					<lang langCode="he" langStr="נשמר"/>
+					<lang langCode="hi" langStr="सेव हो गया"/>
+					<lang langCode="hu" langStr="Mentve"/>
+					<lang langCode="id" langStr="Disimpan"/>
+					<lang langCode="it" langStr="Salvato"/>
+					<lang langCode="ja" langStr="保存済み"/>
+					<lang langCode="ko" langStr="저장됨"/>
+					<lang langCode="lv" langStr="Saglabātās"/>
+					<lang langCode="lt" langStr="Išsaugota"/>
+					<lang langCode="ms" langStr="Disimpan"/>
+					<lang langCode="nb" langStr="Lagret"/>
+					<lang langCode="pl" langStr="Zapisane"/>
+					<lang langCode="pt" langStr="Salvo#Guardado"/>
+					<lang langCode="ro" langStr="Salvat"/>
+					<lang langCode="ru" langStr="Добавлено в плейлист"/>
+					<lang langCode="sr" langStr="Sačuvano"/>
+					<lang langCode="sk" langStr="Uložené"/>
+					<lang langCode="sl" langStr="Shranjeno"/>
+					<lang langCode="es" langStr="Guardado"/>
+					<lang langCode="sv" langStr="Sparad"/>
+					<lang langCode="tl" langStr="Naka-save"/>
+					<lang langCode="fil" langStr="Naka-save"/>
+					<lang langCode="th" langStr="บันทึกแล้ว"/>
+					<lang langCode="tr" langStr="Kaydedildi"/>
+					<lang langCode="uk" langStr="Збережено"/>
+					<lang langCode="ur" langStr="محفوظ کردہ"/>
+					<lang langCode="vi" langStr="Đã lưu"/>
+                </identifyItem>
+            </identifyList>
+        </appConfig>
+</rootConfig>

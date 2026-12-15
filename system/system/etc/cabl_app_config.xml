@@ -7,4 +7,6 @@ priority: component > package
 <cabl-app-level-config>
     <package packageName="com.zui.gallery" level="0" />
     <package packageName="com.google.android.apps.photos" level="0" />
+    <package packageName="com.netease.yhtj" level="3" />
+    <package packageName="com.tencent.jkchess" level="3" />
 </cabl-app-level-config>

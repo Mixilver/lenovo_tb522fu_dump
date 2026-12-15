@@ -4,13 +4,13 @@
 #
 /system/framework/framework.jar
 0
-(/system/framework/framework-graphics.jar36
+(/system/framework/framework-graphics.jar37
 0
-(/system/framework/framework-graphics.jar36
+(/system/framework/framework-graphics.jar37
 0
-(/system/framework/framework-location.jar36
+(/system/framework/framework-location.jar37
 0
-(/system/framework/framework-location.jar36
+(/system/framework/framework-location.jar37
 
 /system/framework/ext.jar
 
@@ -28,9 +28,13 @@ $
 $
  /system/framework/ims-common.jar
 E
-=/system/framework/framework-ondeviceintelligence-platform.jar36
+=/system/framework/framework-ondeviceintelligence-platform.jar37
 E
-=/system/framework/framework-ondeviceintelligence-platform.jar36
+=/system/framework/framework-ondeviceintelligence-platform.jar37
+/
+'/system/framework/framework-telecom.jar37
+/
+'/system/framework/framework-telecom.jar37
 "
 /system/framework/tcmiface.jar
 "

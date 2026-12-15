@@ -13,6 +13,10 @@ import /system/etc/init/hw/init.${ro.zygote}.rc
 
 # Cgroups are mounted right before early-init using list from /etc/cgroups.json
 on early-init
+    # Allow bootchart to capture from the beginning of second-stage init.
+    mkdir /dev/bootchart 0755 root root
+    bootchart start
+
     # Disable sysrq from keyboard
     write /proc/sys/kernel/sysrq 0
 
@@ -46,8 +50,8 @@ on early-init
     # set RLIMIT_NICE to allow priorities from 19 to -20
     setrlimit nice 40 40
 
-    # Allow up to 32K FDs per process
-    setrlimit nofile 32768 32768
+    # Allow up to 32Ki FDs per process by default, expandable to 512Ki.
+    setrlimit nofile 32768 524288
 
     # set RLIMIT_MEMLOCK to 64KB
     setrlimit memlock 65536 65536
@@ -79,11 +83,17 @@ on early-init
     # Mount tracefs (with GID=AID_READTRACEFS)
     mount tracefs tracefs /sys/kernel/tracing gid=3012
 
+    # Run the init_dev_config service to configure the device.
+    exec_start init_dev_config
+
+    # Fix permissions before apexd reads /metadata
+    restorecon /metadata
+
     # Run apexd-bootstrap so that APEXes that provide critical libraries
     # become available. Note that this is executed as exec_start to ensure that
     # the libraries are available to the processes started after this statement.
     exec_start apexd-bootstrap
-    perform_apex_config --bootstrap
+    perform_apex_config
 
     # These must already exist by the time boringssl_self_test32 / boringssl_self_test64 run.
     mkdir /dev/boringssl 0755 root root
@@ -104,6 +114,9 @@ on early-init
     chown shell shell /tmp
     chmod 0771 /tmp
 
+on early-init && property:ro.boot.bootchart.enabled=""
+    rmdir /dev/bootchart
+
 on init
     sysclktz 0
 
@@ -120,13 +133,14 @@ on init
 
     # cpuctl hierarchy for devices using utilclamp
     mkdir /dev/cpuctl/foreground
-    mkdir /dev/cpuctl/foreground_window
     mkdir /dev/cpuctl/background
     mkdir /dev/cpuctl/top-app
     mkdir /dev/cpuctl/rt
     mkdir /dev/cpuctl/system
     mkdir /dev/cpuctl/system-background
     mkdir /dev/cpuctl/dex2oat
+    # move foreground_window to the bottom to preserve the original order
+    mkdir /dev/cpuctl/foreground_window
     chown system system /dev/cpuctl
     chown system system /dev/cpuctl/foreground
     chown system system /dev/cpuctl/foreground_window
@@ -287,6 +301,7 @@ on init
     write /proc/sys/kernel/sched_child_runs_first 0
 
     write /proc/sys/kernel/randomize_va_space 2
+    write /proc/sys/kernel/kptr_restrict 2
     write /proc/sys/vm/mmap_min_addr 32768
     write /proc/sys/net/ipv4/ping_group_range "0 2147483647"
     write /proc/sys/net/unix/max_dgram_qlen 2400
@@ -317,9 +332,6 @@ on init
     mkdir /dev/cpuset/foreground
     copy /dev/cpuset/cpus /dev/cpuset/foreground/cpus
     copy /dev/cpuset/mems /dev/cpuset/foreground/mems
-    mkdir /dev/cpuset/foreground_window
-    copy /dev/cpuset/cpus /dev/cpuset/foreground_window/cpus
-    copy /dev/cpuset/mems /dev/cpuset/foreground_window/mems
     mkdir /dev/cpuset/background
     copy /dev/cpuset/cpus /dev/cpuset/background/cpus
     copy /dev/cpuset/mems /dev/cpuset/background/mems
@@ -339,6 +351,11 @@ on init
     mkdir /dev/cpuset/top-app
     copy /dev/cpuset/cpus /dev/cpuset/top-app/cpus
     copy /dev/cpuset/mems /dev/cpuset/top-app/mems
+
+    # move foreground_window to the bottom to preserve the original order
+    mkdir /dev/cpuset/foreground_window
+    copy /dev/cpuset/cpus /dev/cpuset/foreground_window/cpus
+    copy /dev/cpuset/mems /dev/cpuset/foreground_window/mems
 
     # create a cpuset for camera daemon processes
     mkdir /dev/cpuset/camera-daemon
@@ -400,15 +417,20 @@ on init
 
     # make the PSI monitor accessible to others
     chown system system /proc/pressure/memory
-    chmod 0664 /proc/pressure/memory
+    chmod 0666 /proc/pressure/memory
 
     mount bpf bpf /sys/fs/bpf nodev noexec nosuid
 
     # pstore/ramoops previous console log
     mount pstore pstore /sys/fs/pstore nodev noexec nosuid
     chown system log /sys/fs/pstore
-    chmod 0554 /sys/fs/pstore
-
+    chmod 0550 /sys/fs/pstore
+    chown system log /sys/fs/pstore/console-ramoops
+    chmod 0440 /sys/fs/pstore/console-ramoops
+    chown system log /sys/fs/pstore/console-ramoops-0
+    chmod 0440 /sys/fs/pstore/console-ramoops-0
+    chown system log /sys/fs/pstore/pmsg-ramoops-0
+    chmod 0440 /sys/fs/pstore/pmsg-ramoops-0
 
     # enable armv8_deprecated instruction hooks
     write /proc/sys/abi/swp 1
@@ -447,7 +469,7 @@ on init
     chmod 0664 /sys/module/lowmemorykiller/parameters/adj
     chown root system /sys/module/lowmemorykiller/parameters/minfree
     chmod 0664 /sys/module/lowmemorykiller/parameters/minfree
-    # BEGIN Lenovo, 2024/4/10, LGSIU-14251, delay the starting of lmkd until the persistent prop is loaded
+    # BEGIN Lenovo, 2024/4/10, liullan2, LGSIU-14251, delay the starting of lmkd until the persistent prop is loaded
     #start lmkd
     # END LGSIU-14251
 
@@ -456,7 +478,7 @@ on init
     start hwservicemanager
     start vndservicemanager
 
-# BEGIN Lenovo, 2024/4/10, LGSIU-14251, start lmkd after the persistent prop is loaded
+# BEGIN Lenovo, 2024/4/10, liulan2, LGSIU-14251, start lmkd after the persistent prop is loaded
 on property:ro.persistent_properties.ready=true
     start lmkd
 # END LGSIU-14251
@@ -535,7 +557,6 @@ on late-init
 
     # Should be before netd, but after apex, properties and logging is available.
     trigger load-bpf-programs
-    trigger bpf-progs-loaded
 
     # Now we can start zygote.
     trigger zygote-start
@@ -620,6 +641,8 @@ on post-fs
 
     mkdir /metadata/apex 0700 root system
     mkdir /metadata/apex/sessions 0700 root system
+    mkdir /metadata/apex/images 0700 root system
+    mkdir /metadata/apex/config 0700 root system
     # On some devices we see a weird behaviour in which /metadata/apex doesn't
     # have a correct label. To workaround this bug, explicitly call restorecon
     # on /metadata/apex. For most of the boot sequences /metadata/apex will
@@ -713,7 +736,6 @@ on post-fs-data
     mkdir /data/property 0700 root root encryption=Require
     load_persist_props
 
-    start logd
     start logd-reinit
 
     # Some existing vendor rc files use 'on load_persist_props_action' to know
@@ -737,6 +759,7 @@ on post-fs-data
     mkdir /data/apex/active 0755 root system
     mkdir /data/apex/backup 0700 root system
     mkdir /data/apex/decompressed 0755 root system encryption=Require
+    mkdir /data/apex/images 0755 root system
     mkdir /data/app-staging 0751 system system encryption=DeleteIfNecessary
     mkdir /data/apex/ota_reserved 0700 root system encryption=Require
     setprop apexd.status ""
@@ -798,7 +821,6 @@ on post-fs-data
     mkdir /data/misc/boottrace 0771 system shell
     mkdir /data/misc/update_engine 0700 root root
     mkdir /data/misc/update_engine_log 02750 root update_engine_log
-    chown root update_engine_log /data/misc/update_engine_log
     mkdir /data/misc/trace 0700 root root
     # create location to store surface and window trace files
     mkdir /data/misc/wmtrace 0700 system system
@@ -826,6 +848,10 @@ on post-fs-data
     mkdir /data/misc/odsign/metrics 0770 root system
     # directory used for connectivity blob store.
     mkdir /data/misc/connectivityblobdb 0770 system system
+
+    # Setup SurfaceFlinger shader caching
+    mkdir /data/misc/surfaceflinger 0700 system system
+    setprop service.sf.cache_dir_available 1
 
     # Directory for VirtualizationService temporary image files.
     # Delete any stale files owned by the old virtualizationservice uid (b/230056726).
@@ -872,7 +898,7 @@ on post-fs-data
     mkdir /data/ota 0771 root root encryption=Require
 
     # create the OTA package directory. It will be accessed by GmsCore (cache
-    # group), update_engine and update_verifier.
+    # group), update_engine
     mkdir /data/ota_package 0770 system cache encryption=Require
 
     # create resource-cache and double-check the perms
@@ -904,6 +930,7 @@ on post-fs-data
     mkdir /data/ss 0700 system system encryption=Require
 
     mkdir /data/system 0775 system system encryption=Require
+    mkdir /data/system/aiseal 0700 system system
     mkdir /data/system/environ 0700 system system
     # b/183861600 attempt to fix selinux label before running derive_classpath service
     restorecon /data/system/environ
@@ -945,7 +972,9 @@ on post-fs-data
     # Set the casefold flag on /data/media.  For upgrades, a restorecon can be
     # needed first to relabel the directory from media_rw_data_file.
     restorecon /data/media
-    exec - media_rw media_rw -- /system/bin/chattr +F /data/media
+    start casefolding_remover
+    wait_for_prop ro.casefolding.adjusted 1
+
 
     # A tmpfs directory, which will contain all apps and sdk sandbox CE and DE
     # data directory that bind mount from the original source.
@@ -999,24 +1028,24 @@ on post-fs-data
 
     # Create directories for statsd
     mkdir /data/misc/stats-active-metric/ 0770 statsd system
+    mkdir /data/misc/stats-atoms/ 0775 statsd system
     mkdir /data/misc/stats-data/ 0770 statsd system
     mkdir /data/misc/stats-data/restricted-data 0770 statsd system
     mkdir /data/misc/stats-metadata/ 0770 statsd system
     mkdir /data/misc/stats-service/ 0770 statsd system
     mkdir /data/misc/train-info/ 0770 statsd system
 
-    # TODO(b/400439023): Remove once attest modules flagging is removed.
+    # System server uses securityfs to manage the safesetid policy (b/414893665).
+    mount securityfs securityfs /sys/kernel/security rw
+    chown system /sys/kernel/security/safesetid/uid_allowlist_policy
+
     wait_for_prop apexd.status activated
     # Wait for KeyMints to receive APEX module info before starting code from updateable APEXes.
     # This is to prevent APEX modules from interfering in module measurement.
     wait_for_prop keystore.module_hash.sent true
     perform_apex_config
 
-    exec_start system_aconfigd_mainline_init
     start system_aconfigd_socket_service
-
-    # start mainline aconfigd init, after transition, the above system_aconfigd_mainline_init
-    # will be deprecated
     exec_start mainline_aconfigd_init
     start mainline_aconfigd_socket_service
 
@@ -1059,11 +1088,6 @@ on post-fs-data
     # completed and apexd.status becomes "ready".
     exec_start apexd-snapshotde
 
-    # sys.memfd_use set to false by default, which keeps it disabled
-    # until it is confirmed that apps and vendor processes don't make
-    # IOCTLs on ashmem fds any more.
-    setprop sys.use_memfd false
-
     # Set fscklog permission
     chown root system /dev/fscklogs/log
     chmod 0770 /dev/fscklogs/log
@@ -1077,28 +1101,10 @@ on post-fs-data
 on property:vold.checkpoint_committed=1
     trigger post-fs-data-checkpointed
 
-# It is important that we start bpfloader after:
-#   - /sys/fs/bpf is already mounted,
-#   - apex (incl. rollback) is initialized (so that we can load bpf
-#     programs shipped as part of apex mainline modules)
-#   - logd is ready for us to log stuff
-#
-# At the same time we want to be as early as possible to reduce races and thus
-# failures (before memory is fragmented, and cpu is busy running tons of other
-# stuff) and we absolutely want to be before netd and the system boot slot is
-# considered to have booted successfully.
-on load-bpf-programs
-    exec_start bpfloader
-
-on bpf-progs-loaded
-    start netd
-
 # It is recommended to put unnecessary data/ initialization from post-fs-data
 # to start-zygote in device's init.rc to unblock zygote start.
 on zygote-start
     wait_for_prop odsign.verification.done 1
-    # A/B update verifier that marks a successful boot.
-    exec_start update_verifier
     start statsd
     start zygote
     start zygote_secondary
@@ -1108,7 +1114,14 @@ on boot && property:ro.config.low_ram=true
     write /proc/sys/vm/dirty_expire_centisecs 200
     write /proc/sys/vm/dirty_background_ratio  5
 
-on boot
+on property:sys.boot_completed=1 && property:ro.config.batteryless=true
+    # Flush data and checkpoint more aggressively to prepare sudden power cuts
+    write /proc/sys/vm/dirty_expire_centisecs 200
+    write /proc/sys/vm/dirty_writeback_centisecs 200
+    write /proc/sys/vm/dirty_background_ratio  5
+    write /dev/sys/fs/by-name/userdata/cp_interval 2
+
+on boot && property:suspend.disable_sync_on_suspend=true
     write /sys/power/sync_on_suspend 0
 
 on boot
@@ -1139,17 +1152,15 @@ on boot
     # dev.mnt.dev.data=dm-N, dev.mnt.blk.data=sdaN/mmcblk0pN, dev.mnt.rootdisk.data=sda/mmcblk0, or
     # dev.mnt.dev.data=sdaN/mmcblk0pN, dev.mnt.blk.data=sdaN/mmcblk0pN, dev.mnt.rootdisk.data=sda/mmcblk0
     mkdir /dev/sys/block/by-name 0755 system system
-    symlink /sys/class/block/${dev.mnt.dev.data} /dev/sys/block/by-name/userdata
-    symlink /sys/class/block/${dev.mnt.rootdisk.data} /dev/sys/block/by-name/rootdisk
+    symlink /sys/block/${dev.mnt.dev.data} /dev/sys/block/by-name/userdata
+    symlink /sys/block/${dev.mnt.rootdisk.data} /dev/sys/block/by-name/rootdisk
 
     # F2FS tuning. Set cp_interval larger than dirty_expire_centisecs, 30 secs,
     # to avoid power consumption when system becomes mostly idle. Be careful
     # to make it too large, since it may bring userdata loss, if they
     # are not aware of using fsync()/sync() to prepare sudden power-cut.
-    write /dev/sys/fs/by-name/userdata/cp_interval 200
+    write /dev/sys/fs/by-name/userdata/cp_interval 30
     write /dev/sys/fs/by-name/userdata/gc_urgent_sleep_time 50
-    write /dev/sys/fs/by-name/userdata/iostat_period_ms 1000
-    write /dev/sys/fs/by-name/userdata/iostat_enable 1
 
     # set readahead multiplier for POSIX_FADV_SEQUENTIAL files
     write /dev/sys/fs/by-name/userdata/seq_file_ra_mul 128
@@ -1224,6 +1235,10 @@ on boot
 
     class_start core
 
+on boot && property:ro.debuggable=1
+    write /dev/sys/fs/by-name/userdata/iostat_period_ms 1000
+    write /dev/sys/fs/by-name/userdata/iostat_enable 1
+
 on nonencrypted
     class_start main
     class_start late_start
@@ -1238,12 +1253,8 @@ on property:sys.boot_completed=1
     bootchart stop
     # Setup per_boot directory so other .rc could start to use it on boot_completed
     exec - system system -- /bin/rm -rf /data/per_boot
-    mkdir /data/per_boot 0700 system system encryption=Require key=per_boot_ref
+    mkdir /data/per_boot 0710 system system encryption=Require key=per_boot_ref
     setprop ro.vendor.qti.per_boot_created 1
-    #Set the permissions for the RGB node
-    chmod 0666 /sys/class/leds/aw22xxx_led/cfg
-    chmod 0666 /sys/class/leds/aw22xxx_led/effect
-    chmod 0666 /sys/class/leds/aw22xxx_led/rgb
 
 # system server cannot write to /proc/sys files,
 # and chown/chmod does not work for /proc/sys/ entries.
@@ -1260,41 +1271,7 @@ on property:perf.drop_caches=3
 on property:net.tcp_def_init_rwnd=*
     write /proc/sys/net/ipv4/tcp_default_init_rwnd ${net.tcp_def_init_rwnd}
 
-# perf_event_open syscall security:
-# Newer kernels have the ability to control the use of the syscall via SELinux
-# hooks. init tests for this, and sets sys_init.perf_lsm_hooks to 1 if the
-# kernel has the hooks. In this case, the system-wide perf_event_paranoid
-# sysctl is set to -1 (unrestricted use), and the SELinux policy is used for
-# controlling access. On older kernels, the paranoid value is the only means of
-# controlling access. It is normally 3 (allow only root), but the shell user
-# can lower it to 1 (allowing thread-scoped pofiling) via security.perf_harden.
-on load-bpf-programs && property:sys.init.perf_lsm_hooks=1
-    write /proc/sys/kernel/perf_event_paranoid -1
-on property:security.perf_harden=0 && property:sys.init.perf_lsm_hooks=""
-    write /proc/sys/kernel/perf_event_paranoid 1
-on property:security.perf_harden=1 && property:sys.init.perf_lsm_hooks=""
-    write /proc/sys/kernel/perf_event_paranoid 3
-
-# Additionally, simpleperf profiler uses debug.* and security.perf_harden
-# sysprops to be able to indirectly set these sysctls.
-on property:security.perf_harden=0
-    write /proc/sys/kernel/perf_event_max_sample_rate ${debug.perf_event_max_sample_rate:-100000}
-    write /proc/sys/kernel/perf_cpu_time_max_percent ${debug.perf_cpu_time_max_percent:-25}
-    write /proc/sys/kernel/perf_event_mlock_kb ${debug.perf_event_mlock_kb:-516}
-# Default values.
-on property:security.perf_harden=1
-    write /proc/sys/kernel/perf_event_max_sample_rate 100000
-    write /proc/sys/kernel/perf_cpu_time_max_percent 25
-    write /proc/sys/kernel/perf_event_mlock_kb 516
-
-# This property can be set only on userdebug/eng. See neverallow rule in
-# /system/sepolicy/private/property.te .
-on property:security.lower_kptr_restrict=1
-    write /proc/sys/kernel/kptr_restrict 0
-
-on property:security.lower_kptr_restrict=0
-    write /proc/sys/kernel/kptr_restrict 2
-
+import /system/etc/init/init-perfetto.rc
 
 # on shutdown
 # In device's init.rc, this trigger can be used to do device-specific actions
@@ -1309,6 +1286,18 @@ service ueventd /system/bin/ueventd
     user root
     shutdown critical
 
+# This service takes care of early initialization of device configuration at
+# runtime, like per-SKU settings or sysprops. The service runs before apexd
+# bootstrap, which means it can also be used to perform conditional APEX
+# activation via selection sysprops (e.g. setting ro.boot.vendor.apex.*).
+# The 'ro.vendor.init_dev_config.path' sysprop should be configured at build
+# time via PRODUCT_VENDOR_PROPERTIES, and must point to a binary built with
+# bootstrap bionic and labeled as 'init_dev_config_exec'.
+service init_dev_config ${ro.vendor.init_dev_config.path}
+    oneshot
+    user system
+    seclabel u:r:init_dev_config:s0
+
 service console /system/bin/sh
     class core
     console
@@ -1318,20 +1307,6 @@ service console /system/bin/sh
     seclabel u:r:shell:s0
     setenv HOSTNAME console
     shutdown critical
-
-on property:ro.debuggable=1
-    # Give writes to the same group for the trace folder on debug builds,
-    # it's further protected by selinux policy.
-    # The folder is used to store method traces.
-    chmod 0773 /data/misc/trace
-    # Give writes and reads to anyone for the window trace folder on debug builds,
-    # it's further protected by selinux policy.
-    chmod 0777 /data/misc/wmtrace
-    # Give reads to anyone for the accessibility trace folder on debug builds.
-    chmod 0775 /data/misc/a11ytrace
-
-on init && property:ro.debuggable=1
-    start console
 
 # LAPISW-1936 by huangjin10 20250730 modify ffbm mode start
 on property:ro.bootmode=ffbm-00
@@ -1350,17 +1325,19 @@ on property:init.svc.fastmmi=running && property:ro.bootmode=ffbm-01
    setprop sys.usb.configfs 1
 # LAPISW-1936 by huangjin10 20250730 modify ffbm mode end
 
-# Multi-Gen LRU Experiment
-on property:persist.device_config.mglru_native.lru_gen_config=none
-  write /sys/kernel/mm/lru_gen/enabled 0
-on property:persist.device_config.mglru_native.lru_gen_config=core
-  write /sys/kernel/mm/lru_gen/enabled 1
-on property:persist.device_config.mglru_native.lru_gen_config=core_and_mm_walk
-  write /sys/kernel/mm/lru_gen/enabled 3
-on property:persist.device_config.mglru_native.lru_gen_config=core_and_nonleaf_young
-  write /sys/kernel/mm/lru_gen/enabled 5
-on property:persist.device_config.mglru_native.lru_gen_config=all
-  write /sys/kernel/mm/lru_gen/enabled 7
+on property:ro.debuggable=1
+    # Give writes to the same group for the trace folder on debug builds,
+    # it's further protected by selinux policy.
+    # The folder is used to store method traces.
+    chmod 0773 /data/misc/trace
+    # Give writes and reads to anyone for the window trace folder on debug builds,
+    # it's further protected by selinux policy.
+    chmod 0777 /data/misc/wmtrace
+    # Give reads to anyone for the accessibility trace folder on debug builds.
+    chmod 0775 /data/misc/a11ytrace
+
+on init && property:ro.debuggable=1
+    start console
 
 # Allow other processes to run `snapshotctl` through `init`. This requires
 # `set_prop` permission on `snapshotctl_prop`.
@@ -1374,3 +1351,6 @@ on property:sys.snapshotctl.map=requested
 on property:sys.snapshotctl.unmap=requested
     exec - root root system -- /system/bin/snapshotctl unmap
     setprop sys.snapshotctl.unmap "finished"
+
+on property:ro.vendor.config.lgsi.customize.usage="DEMO_UNIT"
+    setprop ro.config.lgsi.customize.usage "DEMO_UNIT"

@@ -310,34 +310,9 @@
         <integer name="navigationBarColorNight">0xFFFFFFFF</integer>
     </policy>
 
-    <!--    DEPLOYBPRO-6228-->
+    <!--DEPLOYBPRO-10253-->
     <policy>
-        <window name="name">cn.wps.moffice_eng/cn.wps.moffice.scan.archive.ScanMainActivity</window>
-        <bool name="adjustNavigationBar">true</bool>
-        <bool name="specialNavigationBarColor">true</bool>
-        <integer name="navigationBarColorLight">0xFFFFFFFF</integer>
-        <integer name="navigationBarColorNight">0xff000000</integer>
-    </policy>
-
-    <!--DEPLOYBPRO-7364-->
-    <policy>
-        <window name="name">cn.wps.moffice_eng/cn.wps.moffice.presentation.multiactivity.Presentation1</window>
-        <bool name="adjustNavigationBar">true</bool>
-        <bool name="specialNavigationBarColor">true</bool>
-        <integer name="navigationBarColorLight">0xff000000</integer>
-        <integer name="navigationBarColorNight">0xff000000</integer>
-    </policy>
-    <!--DEPLOYW-9890-->
-    <policy>
-        <app name="package">com.larus.nova</app>
-        <bool name="adjustNavigationBar">true</bool>
-        <bool name="specialNavigationBarColor">true</bool>
-        <integer name="navigationBarColorLight">0xFFFFFFFF</integer>
-        <integer name="navigationBarColorNight">0xFF000000</integer>
-    </policy>
-
-    <policy>
-        <app name="package">com.youdao.dict</app>
+        <window name="name">com.tencent.mm/com.tencent.mm.plugin.subapp.ui.gallery.GestureGalleryUI</window>
         <bool name="adjustNavigationBar">true</bool>
         <bool name="specialNavigationBarColor">true</bool>
         <integer name="navigationBarColorLight">0xFFFFFFFF</integer>

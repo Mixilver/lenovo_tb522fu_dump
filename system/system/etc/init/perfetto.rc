@@ -20,6 +20,7 @@ service traced /system/bin/traced
     user nobody
     group nobody
     task_profiles ProcessCapacityHigh
+    capabilities SYS_NICE
 
 # traced_relay relays its local producer's data to a central traced service
 # running in a different VM or in the host. traced and traced_relay are mutually
@@ -48,7 +49,7 @@ service traced_probes /system/bin/traced_probes
     # unexpectedly.
     onrestart exec_background - nobody shell -- /system/bin/traced_probes --cleanup-after-crash
     file /dev/kmsg w
-    capabilities DAC_READ_SEARCH
+    capabilities DAC_READ_SEARCH SYS_NICE
     shared_kallsyms
 
 on property:persist.device_config.global_settings.sys_traced=1
@@ -117,12 +118,12 @@ on post-fs-data
 # when setting the debug property. So we turn "ro.persistent_properties.ready"
 # into a trigger, and then check whether we should start tracing when the
 # trigger fires.
-on perfetto_maybe_trace_on_boot && property:persist.debug.perfetto.boottrace=1 && property:persist.traced.enable=1
+# sys.trace.traced_started is set by traced after listen()ing on the consumer
+# socket. Without this, perfetto could try to connect to traced before traced
+# is ready to listen. 
+on perfetto_maybe_trace_on_boot && property:persist.debug.perfetto.boottrace=1 && property:persist.traced.enable=1 && property:sys.trace.traced_started=1
     setprop persist.debug.perfetto.boottrace ""
     rm /data/misc/perfetto-traces/boottrace.perfetto-trace
-    # Set by traced after listen()ing on the consumer socket. Without this,
-    # perfetto could try to connect to traced before traced is ready to listen.
-    wait_for_prop sys.trace.traced_started 1
     start perfetto_trace_on_boot
 
 on property:ro.persistent_properties.ready=true
@@ -171,10 +172,10 @@ on init
 #  tracing session, for debugging purposes
 ##############################################################################
 
-on property:persist.debug.perfetto.persistent_sysui_tracing_for_bugreport=1 && property:persist.traced.enable=1 && property:ro.debuggable=1
-    # Set by traced after listen()ing on the consumer socket. Without this,
-    # perfetto could try to connect to traced before traced is ready to listen.
-    wait_for_prop sys.trace.traced_started 1
+# sys.trace.traced_started is set by traced after listen()ing on the consumer
+# socket. Without this, perfetto could try to connect to traced before traced
+# is ready to listen.
+on property:persist.debug.perfetto.persistent_sysui_tracing_for_bugreport=1 && property:persist.traced.enable=1 && property:ro.debuggable=1 && property:sys.trace.traced_started=1
     start perfetto_persistent_sysui_tracing_for_bugreport
 
 # If something disables traced, we don't want init to respawn the service (that will fail) continuously.

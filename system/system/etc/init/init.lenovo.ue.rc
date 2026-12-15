@@ -8,3 +8,14 @@ service ue_server /system/bin/ue_server
     socket uedata stream 660 system 1998
     socket ueappdata stream 660 system root
 
+on property:vendor.zuxos.pcengine.rootfs_ready=1
+    move /data/lrootfs/home/zuxos /data/vendor/lrootfs/home/zuxos
+    move /data/lrootfs/home/external_storage /data/vendor/lrootfs/home/external_storage
+    rm /data/lrootfs/var/cache/apt/pkgcache.bin
+    rm /data/lrootfs/var/cache/apt/srcpkgcache.bin
+    rm /data/lrootfs/cadimg
+    rm /data/lrootfs/cajimg
+    rm /data/lrootfs/edrawmaximg
+    rm /data/lrootfs/kingsoftimg
+    rm /data/lrootfs/zwcadimg
+

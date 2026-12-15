@@ -8,6 +8,9 @@ on property:sys.zuidebug.dump_meminfo=1
     start dumpmeminfo
     setprop sys.zuidebug.dump_meminfo 0
 
+on property:sys.boot_completed=1 && property:ro.config.lgsi.signoff=true
+    start dumpmeminfo
+
 # BEGIN, framework, leiyang11, 2023-07-25, LGSIU-147 convert lmkd count to persist.debug.killcnt property for UE used
 on property:sys.lmk.killcnt=*
   setprop persist.debug.killcnt ${sys.lmk.killcnt}

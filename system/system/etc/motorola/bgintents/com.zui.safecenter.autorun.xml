@@ -7,8 +7,9 @@
         <default_allow_auto_run package="com.google.android.webview" allowtype="hide" />
         <default_allow_auto_run package="com.sohu.inputmethod.sogou.oem" allowtype="hide" />
 
+        <!-- LSSIC-8227 -->
         <!-- Tecent app store, ZUIR-12616, ZUIR-12817 -->
-        <default_allow_auto_run package="com.tencent.android.qqdownloader" allowtype="hide" />
+        <!--<default_allow_auto_run package="com.tencent.android.qqdownloader" allowtype="hide" />-->
 
         <!-- not preloaded app but need whitelist -->
         <hide-fg-notify package="com.tencent.mm" />

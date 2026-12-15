@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ZuiMemoryPressureDetector>
+    <MemorySizeConfig>
+        <MemorySize size="4">
+            <Prop Name="mpi.kswapd_scan_speed_peak" Value="80000" />
+            <Prop Name="mpi.direct_scan_speed_peak" Value="20000" />
+            <Prop Name="mpi.pressure_level_low_threshold" Value="30" />
+            <Prop Name="mpi.pressure_level_medium_threshold" Value="60" />
+            <Prop Name="mpi.psi_low_stall_ms" Value="120" />
+            <Prop Name="mpi.amsr_weight" Value="50" />
+            <Prop Name="mpi.amsr_free_mem_weight" Value="60" />
+            <Prop Name="mpi.amsr_free_swap_weight" Value="40" />
+            <Prop Name="mpi.mrar_weight" Value="50" />
+            <Prop Name="mpi.mrar_kswapd_weight" Value="30" />
+            <Prop Name="mpi.mrar_direct_weight" Value="70" />
+        </MemorySize>
+
+        <MemorySize size="8">
+            <Prop Name="mpi.kswapd_scan_speed_peak" Value="90000" />
+            <Prop Name="mpi.direct_scan_speed_peak" Value="110000" />
+            <Prop Name="mpi.pressure_level_low_threshold" Value="30" />
+            <Prop Name="mpi.pressure_level_medium_threshold" Value="80" />
+            <Prop Name="mpi.psi_low_stall_ms" Value="120" />
+            <Prop Name="mpi.amsr_weight" Value="40" />
+            <Prop Name="mpi.amsr_free_mem_weight" Value="60" />
+            <Prop Name="mpi.amsr_free_swap_weight" Value="40" />
+            <Prop Name="mpi.mrar_weight" Value="60" />
+            <Prop Name="mpi.mrar_kswapd_weight" Value="30" />
+            <Prop Name="mpi.mrar_direct_weight" Value="70" />
+        </MemorySize>
+
+        <MemorySize size="12">
+            <Prop Name="mpi.kswapd_scan_speed_peak" Value="100000" />
+            <Prop Name="mpi.direct_scan_speed_peak" Value="20000" />
+            <Prop Name="mpi.pressure_level_low_threshold" Value="30" />
+            <Prop Name="mpi.pressure_level_medium_threshold" Value="80" />
+            <Prop Name="mpi.psi_low_stall_ms" Value="120" />
+            <Prop Name="mpi.amsr_weight" Value="40" />
+            <Prop Name="mpi.amsr_free_mem_weight" Value="60" />
+            <Prop Name="mpi.amsr_free_swap_weight" Value="40" />
+            <Prop Name="mpi.mrar_weight" Value="60" />
+            <Prop Name="mpi.mrar_kswapd_weight" Value="30" />
+            <Prop Name="mpi.mrar_direct_weight" Value="70" />
+        </MemorySize>
+
+        <MemorySize size="16">
+            <Prop Name="mpi.kswapd_scan_speed_peak" Value="400000" />
+            <Prop Name="mpi.direct_scan_speed_peak" Value="200000" />
+            <Prop Name="mpi.pressure_level_low_threshold" Value="20" />
+            <Prop Name="mpi.pressure_level_medium_threshold" Value="60" />
+            <Prop Name="mpi.psi_low_stall_ms" Value="120" />
+            <Prop Name="mpi.amsr_weight" Value="50" />
+            <Prop Name="mpi.amsr_free_mem_weight" Value="60" />
+            <Prop Name="mpi.amsr_free_swap_weight" Value="40" />
+            <Prop Name="mpi.mrar_weight" Value="50" />
+            <Prop Name="mpi.mrar_kswapd_weight" Value="30" />
+            <Prop Name="mpi.mrar_direct_weight" Value="70" />
+        </MemorySize>
+    </MemorySizeConfig>
+</ZuiMemoryPressureDetector>

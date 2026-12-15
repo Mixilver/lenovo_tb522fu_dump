@@ -89,6 +89,9 @@
     <AP region="HTK" group="Taiwan" country="Taiwan" code="TW" />
     <AP region="India" group="India Off-shore" country="Off-shore" code="IN" />
     <AP region="India" group="India On-shore" country="On-shore" code="IN" />
+    <AP region="India" group="Sri Lanka" country="Sri Lanka" code="LK" />
+    <AP region="India" group="Sri Lanka" country="Bangladesh" code="BD" />
+    <AP region="India" group="Sri Lanka" country="Nepal" code="NP" />
     <AP region="Asean" group="Indonesia" country="Indonesia" code="ID" />
     <AP region="Asean" group="Vietnam" country="Vietnam" code="VN" />
     <AP region="Asean" group="Malaysia" country="Malaysia" code="MY" />

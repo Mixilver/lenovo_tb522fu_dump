@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<AppPolicy version="20260509">
+<AppPolicy version="20261026">
     <!--<NameDefine>  Attribute define, do not modify
     <AttributeName name="RefreshRate">
         应用/游戏的特殊刷新率要求，在设置中选择智能刷新率后生效
@@ -285,6 +285,42 @@
         <App name="明日方舟" pkg="com.hypergryph.endfield">
             <Attribute name="RefreshRateConfig">60</Attribute>
             <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="王者荣耀世界" pkg="com.tencent.ngr">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="迷你枪战精英" pkg="com.miniworldroyale.sparkgame.lenovoappstore">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="欢乐麻将" pkg="com.qqgame.happymj">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">30</Attribute>
+        </App>
+        <App name="剑网三：无畏" pkg="com.seasun.jx3">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="Minecraft" pkg="com.mojang.minecraftpe">
+            <Attribute name="RefreshRateConfig">120</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="奥特曼传奇英雄2" pkg="com.joym.atmlegend2.lenovo">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="实况足球" pkg="com.netease.pes">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="胜利女神：新的希望" pkg="com.tencent.nikke">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
+        </App>
+        <App name="绿梦：时空之声" pkg="com.zhuziplay.lvmengnew.op">
+            <Attribute name="RefreshRateConfig">60</Attribute>
+            <Attribute name="PowerSaveRefreshRateConfig">60</Attribute>
         </App>
     </AppList>
 </AppPolicy>

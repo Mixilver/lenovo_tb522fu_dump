@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GameOptPolicy version = "20260520">
+<GameOptPolicy version = "20261030">
 
     <PreEnv>
         <CPU>
@@ -67,80 +67,70 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">6_3</item>
+                        <item type="freq" name="Gold">-1_-1</item>
+                        <item type="freq" name="Prime">-1_-1</item>
+                        <item type="freq" name="Gpu">-1_-1</item>
                     </TempLevel>
                     <TempLevel level="2" temp="40">
-                        <item type="freq" name="Gold">2_8</item>
+                        <item type="freq" name="Gold">0_8</item>
                         <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">7_3</item>
+                        <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
                     <TempLevel level="3" temp="42">
-                        <item type="freq" name="Gold">1_7</item>
+                        <item type="freq" name="Gold">0_7</item>
                         <item type="freq" name="Prime">0_6</item>
-                        <item type="freq" name="Gpu">7_4</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="44">
-                        <item type="freq" name="Gold">1_6</item>
-                        <item type="freq" name="Prime">0_6</item>
-                        <item type="freq" name="Gpu">8_4</item>
+                        <item type="freq" name="Gpu">13_4</item>
                     </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="PowerSave" id="4">
                 <ThermalSceneCode>100</ThermalSceneCode>
                 <PerfHint>
-                    <opcode id="0x40CAC000" time="0">50</opcode>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">1_8</item>
-                        <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">11_5</item>
+                        <item type="freq" name="Gold">-1_-1</item>
+                        <item type="freq" name="Prime">-1_-1</item>
+                        <item type="freq" name="Gpu">-1_-1</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">1_8</item>
+                        <item type="freq" name="Gold">0_8</item>
                         <item type="freq" name="Prime">0_6</item>
-                        <item type="freq" name="Gpu">11_5</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">1_8</item>
-                        <item type="freq" name="Prime">0_6</item>
-                        <item type="freq" name="Gpu">12_6</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="44">
                         <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">12_6</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
                 <PerfHint>
-                    <opcode id="0x40CAC000" time="0">50</opcode>
+                    <opcode id="0x40CAC000" time="0">100</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">4_15</item>
-                        <item type="freq" name="Prime">4_15</item>
-                        <item type="freq" name="Gpu">4_0</item>
+                        <item type="freq" name="Gold">-1_-1</item>
+                        <item type="freq" name="Prime">-1_-1</item>
+                        <item type="freq" name="Gpu">-1_-1</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
-                        <item type="freq" name="Gold">3_14</item>
-                        <item type="freq" name="Prime">3_14</item>
-                        <item type="freq" name="Gpu">4_0</item>
+                        <item type="freq" name="Gold">0_14</item>
+                        <item type="freq" name="Prime">0_14</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="3" temp="45">
-                        <item type="freq" name="Gold">2_13</item>
-                        <item type="freq" name="Prime">2_13</item>
-                        <item type="freq" name="Gpu">4_1</item>
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_13</item>
+                        <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
                     <TempLevel level="4" temp="47">
-                        <item type="freq" name="Gold">0_12</item>
-                        <item type="freq" name="Prime">0_12</item>
-                        <item type="freq" name="Gpu">8_2</item>
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_4</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -206,9 +196,9 @@
             <BindCore>
                 <tid name="Thread-">3c</tid>
                 <tid name="Job.worker">3c</tid>
-                <tid name="UnityChoreograp">3c</tid>
-                <tid name="NativeThread">0C</tid>
-                <tid name="com.netease.l22">3C</tid>
+                <tid name="UnityChoreograp">3e</tid>
+                <tid name="NativeThread">0c</tid>
+                <tid name="com.netease.l22">3e</tid>
                 <tid name="Background Job.">3c</tid>
                 <tid name="Loading.Preload">c0</tid>
             </BindCore>
@@ -219,18 +209,18 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">1_5</item>
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_6</item>
                         <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="2" temp="41">
-                        <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">1_3</item>
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                     <TempLevel level="3" temp="43">
                         <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Prime">0_4</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="4" temp="45">
@@ -247,8 +237,8 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">1_7</item>
-                        <item type="freq" name="Prime">1_4</item>
+                        <item type="freq" name="Gold">1_5</item>
+                        <item type="freq" name="Prime">1_5</item>
                         <item type="freq" name="Gpu">12_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="35">
@@ -275,17 +265,17 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">3_13</item>
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">3_12</item>
                         <item type="freq" name="Gpu">13_4</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">2_11</item>
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">2_12</item>
                         <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="3" temp="46">
-                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">2_11</item>
                         <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
@@ -341,19 +331,21 @@
         <Game name="使命召唤" pkg="com.tencent.tmgp.cod" param="0">
             <ThermalTempType>11</ThermalTempType>
             <Mode name="Balance" id="1">
-            <ThermalSceneCode>200</ThermalSceneCode>
+                <ThermalSceneCode>200</ThermalSceneCode>
+                <FpsAdjustLevel>2,4,2</FpsAdjustLevel>
+                <FpsAdjustTime>2000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">2_9</item>
-                        <item type="freq" name="Prime">2_8</item>
+                        <item type="freq" name="Prime">2_11</item>
                         <item type="freq" name="Gpu">12_7</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
                         <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">2_7</item>
+                        <item type="freq" name="Prime">2_9</item>
                         <item type="freq" name="Gpu">12_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
@@ -375,7 +367,7 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">12_7</item>
                     </TempLevel>
@@ -428,8 +420,11 @@
         <Game name="绝区零" pkg="com.miHoYo.Nap" param="0">
             <ThermalTempType>11</ThermalTempType>
             <BindCore>
-                <tid name="UnityMain">40</tid>
-                <tid name="UnityGfxDeviceW">80</tid>
+                <tid name="UnityMain">80</tid>
+                <tid name="UnityGfxDeviceW">40</tid>
+                <tid name="UnityChoreograp">3f</tid>
+                <tid name="Network Thread">3f</tid>
+                <tid name="Loading.Preload">3f</tid>
                 <tid name="Job.Worker">3c</tid>
                 <tid name="Thread-">3c</tid>
                 <tid name="GC">3c</tid>
@@ -443,22 +438,22 @@
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">9_5</item>
+                        <item type="freq" name="Gpu">12_5</item>
                     </TempLevel>
                     <TempLevel level="2" temp="37">
                         <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">9_5</item>
+                        <item type="freq" name="Gpu">12_5</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
                         <item type="freq" name="Gold">0_2</item>
                         <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">9_6</item>
+                        <item type="freq" name="Gpu">12_5</item>
                     </TempLevel>
                     <TempLevel level="4" temp="42">
                         <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">8_5</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -469,47 +464,49 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">2_3</item>
-                        <item type="freq" name="Prime">2_3</item>
-                        <item type="freq" name="Gpu">13_7</item>
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">1_4</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                     <TempLevel level="2" temp="37">
-                        <item type="freq" name="Gold">2_3</item>
-                        <item type="freq" name="Prime">2_3</item>
-                        <item type="freq" name="Gpu">13_7</item>
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">1_4</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">2_3</item>
-                        <item type="freq" name="Prime">2_3</item>
-                        <item type="freq" name="Gpu">13_7</item>
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">1_4</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                     <TempLevel level="4" temp="42">
                         <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_11</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
+                <FpsAdjustLevel>4,2,2</FpsAdjustLevel>
+                <FpsAdjustTime>2000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_9</item>
+                        <item type="freq" name="Prime">0_13</item>
+                        <item type="freq" name="Gpu">13_2</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="42">
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">0_12</item>
                         <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="44">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_9</item>
-                        <item type="freq" name="Gpu">13_4</item>
-                    </TempLevel>
-                    <TempLevel level="3" temp="46">
+                    <TempLevel level="3" temp="44">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_9</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Gpu">13_4</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -531,19 +528,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">11_8</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="2" temp="36">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">12_8</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="3" temp="39">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">12_9</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -554,12 +551,12 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">11_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="35">
-                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Gold">0_5</item>
                         <item type="freq" name="Prime">0_2</item>
                         <item type="freq" name="Gpu">12_8</item>
                     </TempLevel>
@@ -567,11 +564,6 @@
                         <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_1</item>
                         <item type="freq" name="Gpu">12_9</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="40">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">12_10</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -582,24 +574,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">0_6</item>
-                        <item type="freq" name="Gpu">11_8</item>
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="41">
-                        <item type="freq" name="Gold">0_7</item>
-                        <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">12_8</item>
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="3" temp="44">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">12_9</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="46">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">12_10</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_9</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -640,22 +627,17 @@
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_8</item>
                         <item type="freq" name="Prime">0_6</item>
-                        <item type="freq" name="Gpu">11_8</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="41">
                         <item type="freq" name="Gold">0_7</item>
                         <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">12_8</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="3" temp="44">
                         <item type="freq" name="Gold">0_6</item>
                         <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">12_9</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="46">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">12_10</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -689,7 +671,7 @@
             </Mode>
         </Game>
         <Game name="第五人格" pkg="com.netease.dwrg,com.netease.dwrg.lenovo,com.netease.dwrg,com.netease.dwrg.bilibili,com.netease.dwrg.huawei,com.netease.dwrg.xiaomi,com.netease.dwrg.oppo,com.netease.dwrg.vivo,com.netease.dwrg.tencent,com.netease.dwrg.9game,com.netease.dwrg.4399,com.netease.dwrg.360,com.netease.dwrg.guopan,com.netease.dwrg.baidu,com.netease.dwrg.meizu,com.netease.dwrg.samsung,com.netease.dwrg.wandoujia,com.netease.dwrg.anzhi,com.netease.dwrg.music,com.netease.dwrg.yiwan,com.netease.dwrg.yixin,com.netease.dwrg.sogou" param="0">
-            <FpsAdjustLevel>3,2,2</FpsAdjustLevel>
+            <FpsAdjustLevel>3,4,2</FpsAdjustLevel>
             <FpsAdjustTime>2000</FpsAdjustTime>
             <ThermalTempType>11</ThermalTempType>
             <Mode name="Balance" id="1">
@@ -701,12 +683,12 @@
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_10</item>
                         <item type="freq" name="Prime">0_9</item>
-                        <item type="freq" name="Gpu">11_6</item>
+                        <item type="freq" name="Gpu">-1_-1</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
                         <item type="freq" name="Gold">0_10</item>
                         <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">12_7</item>
+                        <item type="freq" name="Gpu">-1_-1</item>
                     </TempLevel>
                     <TempLevel level="3" temp="43">
                         <item type="freq" name="Gold">0_9</item>
@@ -775,7 +757,6 @@
         <Game name="燕云十六声" pkg="com.netease.yyslscn" param="0">
             <ThermalTempType>11</ThermalTempType>
             <BindCore>
-                <tid name="Thread-">c0</tid>
                 <tid name="NativeThread">3f</tid>
                 <tid name="Compute_w_">7e</tid>
                 <tid name="BelowIO_w_">1</tid>
@@ -787,24 +768,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_7</item>
-                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_13</item>
                         <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="33">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_3</item>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_12</item>
                         <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="38">
-                        <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_3</item>
+                    <TempLevel level="3" temp="43">
+                        <item type="freq" name="Gold">0_11</item>
+                        <item type="freq" name="Prime">0_10</item>
                         <item type="freq" name="Gpu">13_6</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="41">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_2</item>
-                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -838,29 +814,26 @@
             </Mode>
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
+                <FpsAdjustLevel>1,2,2</FpsAdjustLevel>
+                <FpsAdjustTime>2000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">100</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_9</item>
-                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gold">0_14</item>
+                        <item type="freq" name="Prime">0_14</item>
                         <item type="freq" name="Gpu">13_4</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="34">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_4</item>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_13</item>
                         <item type="freq" name="Gpu">13_4</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="39">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_4</item>
+                    <TempLevel level="3" temp="45">
+                        <item type="freq" name="Gold">0_11</item>
+                        <item type="freq" name="Prime">0_11</item>
                         <item type="freq" name="Gpu">13_4</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="41">
-                        <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -868,8 +841,8 @@
         <Game name="王者荣耀" pkg="com.tencent.tmgp.sgame,com.tencent.tmgp.sgamece" param="0">
             <ThermalTempType>11</ThermalTempType>
             <BindCore>
-                <tid name="UnityMain">80</tid>
-                <tid name="UnityGfxDeviceW">40</tid>
+                <tid name="UnityMain">40</tid>
+                <tid name="UnityGfxDeviceW">80</tid>
                 <tid name="CoreThread">C</tid>
                 <tid name="Thread-">C</tid>
                 <tid name="HeapTaskDaemon">C</tid>
@@ -877,24 +850,27 @@
             </BindCore>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
+                <FpsAdjustLevel>1,3,1</FpsAdjustLevel>
+                <FpsAdjustTime>2000</FpsAdjustTime>
                 <PerfHint>
-                    <opcode id="0x40CAC000" time="0">0</opcode>
+                    <opcode id="0x40CAC000" time="0">20</opcode>
+                    <opcode id="0x41000200" time="0">2</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">12_6</item>
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="39">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">12_6</item>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="42">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">12_6</item>
+                    <TempLevel level="3" temp="44">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -905,22 +881,22 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">1_4</item>
+                        <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="2" temp="36">
-                        <item type="freq" name="Gold">1_4</item>
+                        <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="3" temp="37">
-                        <item type="freq" name="Gold">1_4</item>
+                        <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="4" temp="44">
-                        <item type="freq" name="Gold">1_4</item>
+                        <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
@@ -929,24 +905,23 @@
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
                 <PerfHint>
-                    <opcode id="0x40CAC000" time="0">0</opcode>
+                    <opcode id="0x40CAC000" time="0">30</opcode>
+                    <opcode id="0x41000200" time="0">2</opcode>
                 </PerfHint>
-                <FpsAdjustLevel>2,2,2</FpsAdjustLevel>
-                <FpsAdjustTime>2000</FpsAdjustTime>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">2_9</item>
-                        <item type="freq" name="Prime">2_11</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_10</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="40">
-                        <item type="freq" name="Gold">2_9</item>
-                        <item type="freq" name="Prime">2_11</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_10</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="3" temp="44">
-                        <item type="freq" name="Gold">2_9</item>
-                        <item type="freq" name="Prime">2_11</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_10</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                 </Policy>
@@ -986,22 +961,20 @@
                 </BindCore>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
-                    <opcode id="0x41000000" time="0">6</opcode>
-                    <opcode id="0x41000200" time="0">2</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Gold">0_9</item>
                         <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="40">
-                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Gold">0_9</item>
                         <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="3" temp="44">
-                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Gold">0_8</item>
                         <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
@@ -1045,106 +1018,142 @@
             <ThermalTempType>11</ThermalTempType>
             <DelayTime>8000</DelayTime>
             <BindCore>
-                <tid name="RenderThread">c0</tid>
-                <tid name="RHIThread">3c</tid>
-                <tid name="Thread-">c0</tid>
-                <tid name="NativeThread">30</tid>
-                <tid name="MainThread-UE4">c0</tid>
-                <tid name="TaskGraphNP 0">3</tid>
-                <tid name="TaskGraphNP 1">3</tid>
-                <tid name="TaskGraphNP 2">3</tid>
-                <tid name="TaskGraphNP 3">3</tid>
-                <tid name="PooLThread 2">3</tid>
-                <tid name="PooLThread 3">3</tid>
-                <tid name="FAsyncLoading">c0</tid>
+                <tid name="RenderThread">C0</tid>
+                <tid name="RHIThread">0C</tid>
+                <tid name="Thread-">C0</tid>
+                <tid name="MainThread-UE4">3F</tid>
+                <tid name="PoolThread">3F</tid>
+                <tid name="TaskGraphNP">0F</tid>
+                <tid name="FAsyncLoading">3F</tid>
             </BindCore>
             <SceneOpt>
-                <Scene id="5" time="4000">
-                    <item type="freq" name="Gold">15_15</item>
-                    <item type="freq" name="Prime">15_15</item>
+                <Scene id="4" time="10000">
+                    <item type="freq" name="Gold">8_13</item>
+                    <item type="freq" name="Prime">4_12</item>
                     <item type="freq" name="Gpu">13_5</item>
                 </Scene>
-                <Scene id="501" time="4000">
-                    <item type="freq" name="Gold">8_15</item>
-                    <item type="freq" name="Prime">8_15</item>
+                <Scene id="103" time="10000">
+                    <item type="freq" name="Gold">8_13</item>
+                    <item type="freq" name="Prime">4_12</item>
                     <item type="freq" name="Gpu">13_5</item>
                 </Scene>
-                <Scene id="801" time="4000">
-                    <item type="freq" name="Gold">8_15</item>
-                    <item type="freq" name="Prime">8_15</item>
+                <Scene id="900" time="10000">
+                    <item type="freq" name="Gold">8_13</item>
+                    <item type="freq" name="Prime">4_12</item>
                     <item type="freq" name="Gpu">13_5</item>
                 </Scene>
-                <Scene id="902" time="4000">
-                    <item type="freq" name="Gold">7_15</item>
-                    <item type="freq" name="Prime">7_15</item>
+                <Scene id="902" time="10000">
+                    <item type="freq" name="Gold">8_13</item>
+                    <item type="freq" name="Prime">4_12</item>
+                    <item type="freq" name="Gpu">13_5</item>
+                </Scene>
+                <Scene id="201" time="1000">
+                    <item type="freq" name="Gold">8_11</item>
+                    <item type="freq" name="Prime">4_12</item>
+                    <item type="freq" name="Gpu">13_5</item>
+                </Scene>
+                <Scene id="401" time="1000">
+                    <item type="freq" name="Gold">8_11</item>
+                    <item type="freq" name="Prime">4_12</item>
+                    <item type="freq" name="Gpu">13_5</item>
+                </Scene>
+                <Scene id="501" time="1000">
+                    <item type="freq" name="Gold">8_11</item>
+                    <item type="freq" name="Prime">4_12</item>
+                    <item type="freq" name="Gpu">13_5</item>
+                </Scene>
+                <Scene id="701" time="1000">
+                    <item type="freq" name="Gold">8_11</item>
+                    <item type="freq" name="Prime">4_12</item>
+                    <item type="freq" name="Gpu">13_5</item>
+                </Scene>
+                <Scene id="801" time="1000">
+                    <item type="freq" name="Gold">8_11</item>
+                    <item type="freq" name="Prime">4_12</item>
                     <item type="freq" name="Gpu">13_5</item>
                 </Scene>
             </SceneOpt>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
+                <FpsAdjustLevel>1,2,0</FpsAdjustLevel>
+                <FpsAdjustTime>300</FpsAdjustTime>
+                <ThreadScheduler name="RHIThread" priority="99">1</ThreadScheduler>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
+                    <opcode id="0x41000000" time="0">6</opcode>
+                    <opcode id="0x41000200" time="0">2</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="20">
-                        <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">3_8</item>
-                        <item type="freq" name="Gpu">12_9</item>
+                        <item type="freq" name="Gold">3_8</item>
+                        <item type="freq" name="Prime">3_12</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="40">
-                        <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">3_7</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                    <TempLevel level="2" temp="41">
+                        <item type="freq" name="Gold">3_8</item>
+                        <item type="freq" name="Prime">3_12</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="45">
-                        <item type="freq" name="Gold">0_7</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                    <TempLevel level="3" temp="44">
+                        <item type="freq" name="Gold">3_8</item>
+                        <item type="freq" name="Prime">3_10</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="PowerSave" id="4">
                 <ThermalSceneCode>100</ThermalSceneCode>
+                <FpsAdjustLevel>2,2,0</FpsAdjustLevel>
+                <FpsAdjustTime>300</FpsAdjustTime>
+                <ThreadScheduler name="RHIThread" priority="99">1</ThreadScheduler>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
+                    <opcode id="0x41000000" time="0">6</opcode>
+                    <opcode id="0x41000200" time="0">2</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="20">
-                        <item type="freq" name="Gold">0_0</item>
-                        <item type="freq" name="Prime">0_0</item>
-                        <item type="freq" name="Gpu">13_13</item>
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="36">
-                        <item type="freq" name="Gold">0_0</item>
-                        <item type="freq" name="Prime">0_0</item>
-                        <item type="freq" name="Gpu">13_13</item>
+                    <TempLevel level="2" temp="41">
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">0_0</item>
-                        <item type="freq" name="Prime">0_0</item>
-                        <item type="freq" name="Gpu">13_13</item>
+                    <TempLevel level="3" temp="44">
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
-                <FpsAdjustLevel>1,1,2</FpsAdjustLevel>
-                <FpsAdjustTime>3000</FpsAdjustTime>
+                <FpsAdjustLevel>2,2,0</FpsAdjustLevel>
+                <FpsAdjustTime>300</FpsAdjustTime>
+                <ThreadScheduler name="RHIThread" priority="99">1</ThreadScheduler>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                    <opcode id="0x41000000" time="0">6</opcode>
+                    <opcode id="0x41000200" time="0">2</opcode>
+                </PerfHint>
                 <Policy>
-                     <TempLevel level="1" temp="20">
-                        <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">4_9</item>
-                        <item type="freq" name="Gpu">12_10</item>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">3_11</item>
+                        <item type="freq" name="Prime">3_13</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="42">
-                        <item type="freq" name="Gold">2_7</item>
-                        <item type="freq" name="Prime">4_8</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">3_11</item>
+                        <item type="freq" name="Prime">3_13</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="47">
-                        <item type="freq" name="Gold">2_6</item>
-                        <item type="freq" name="Prime">3_6</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                    <TempLevel level="3" temp="42">
+                        <item type="freq" name="Gold">2_10</item>
+                        <item type="freq" name="Prime">1_11</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1172,33 +1181,28 @@
             </Mode>
             <Mode name="FI" id="66">
                 <ThermalSceneCode>300</ThermalSceneCode>
-                <FpsAdjustLevel>1,1,2</FpsAdjustLevel>
-                <FpsAdjustTime>3000</FpsAdjustTime>
+                <FpsAdjustLevel>1,2,0</FpsAdjustLevel>
+                <FpsAdjustTime>300</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                     <opcode id="0x40C00000" time="0">3</opcode>
                     <opcode id="0x43C54000" time="0">10</opcode>
                 </PerfHint>
                 <Policy>
-                    <TempLevel level="1" temp="20">
-                        <item type="freq" name="Gold">11_15</item>
-                        <item type="freq" name="Prime">7_15</item>
-                        <item type="freq" name="Gpu">6_2</item>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">5_12</item>
+                        <item type="freq" name="Prime">5_14</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="2" temp="40">
-                        <item type="freq" name="Gold">10_14</item>
-                        <item type="freq" name="Prime">7_10</item>
-                        <item type="freq" name="Gpu">6_2</item>
+                        <item type="freq" name="Gold">5_12</item>
+                        <item type="freq" name="Prime">5_11</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="44">
-                        <item type="freq" name="Gold">10_14</item>
-                        <item type="freq" name="Prime">7_9</item>
-                        <item type="freq" name="Gpu">6_2</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="47">
-                        <item type="freq" name="Gold">0_11</item>
-                        <item type="freq" name="Prime">6_8</item>
-                        <item type="freq" name="Gpu">9_3</item>
+                    <TempLevel level="3" temp="42">
+                        <item type="freq" name="Gold">5_12</item>
+                        <item type="freq" name="Prime">5_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1255,28 +1259,23 @@
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
                 <PerfHint>
-                    <opcode id="0x40CAC000" time="0">50</opcode>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Gold">0_7</item>
                         <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="2" temp="36">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_2</item>
-                        <item type="freq" name="Gpu">13_11</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="39">
-                        <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_12</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="41">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_13</item>
+                    <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1287,24 +1286,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">0_2</item>
                         <item type="freq" name="Gpu">13_10</item>
                     </TempLevel>
                     <TempLevel level="2" temp="35">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_2</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                     <TempLevel level="3" temp="38">
-                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Gold">0_2</item>
                         <item type="freq" name="Prime">0_1</item>
                         <item type="freq" name="Gpu">13_12</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="40">
-                        <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_0</item>
-                        <item type="freq" name="Gpu">13_13</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1315,24 +1309,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_9</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="41">
-                        <item type="freq" name="Gold">0_9</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">13_11</item>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="44">
-                        <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">13_12</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="47">
-                        <item type="freq" name="Gold">0_7</item>
-                        <item type="freq" name="Prime">0_2</item>
-                        <item type="freq" name="Gpu">13_13</item>
+                    <TempLevel level="3" temp="42">
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1343,19 +1332,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_9</item>
+                        <item type="freq" name="Gold">0_10</item>
                         <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="44">
-                        <item type="freq" name="Gold">0_9</item>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_10</item>
                         <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">13_11</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="47">
-                        <item type="freq" name="Gold">0_8</item>
+                    <TempLevel level="3" temp="42">
+                        <item type="freq" name="Gold">0_10</item>
                         <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">13_12</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1427,7 +1416,7 @@
                     </TempLevel>
                     <TempLevel level="2" temp="30">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_12</item>
                     </TempLevel>
                     <TempLevel level="3" temp="36">
@@ -1449,8 +1438,8 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="20">
-                        <item type="freq" name="Gold">0_11</item>
-                        <item type="freq" name="Prime">0_11</item>
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">1_10</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
@@ -1466,19 +1455,22 @@
                 </Policy>
             </Mode>
             <Mode name="Savage" id="2">
-                <FpsAdjustLevel>2,1,2</FpsAdjustLevel>
+                <FpsAdjustLevel>2,1,4</FpsAdjustLevel>
                 <FpsAdjustTime>3000</FpsAdjustTime>
                 <ThermalSceneCode>300</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="10">
-                        <item type="freq" name="Gold">9_13</item>
-                        <item type="freq" name="Prime">11_15</item>
-                        <item type="freq" name="Gpu">9_7</item>
+                        <item type="freq" name="Gold">8_13</item>
+                        <item type="freq" name="Prime">10_15</item>
+                        <item type="freq" name="Gpu">9_3</item>
                     </TempLevel>
                     <TempLevel level="2" temp="40">
                         <item type="freq" name="Gold">8_12</item>
                         <item type="freq" name="Prime">10_14</item>
-                        <item type="freq" name="Gpu">10_8</item>
+                        <item type="freq" name="Gpu">10_5</item>
                     </TempLevel>
                     <TempLevel level="3" temp="47">
                         <item type="freq" name="Gold">6_10</item>
@@ -1532,7 +1524,7 @@
                 </Policy>
             </Mode>
         </Game>
-        <Game name="原神" pkg="com.miHoYo.Yuanshen,com.miHoYo.GenshinImpact,com.miHoYo.ys.bilibili" param="0">
+        <Game name="原神" pkg="com.miHoYo.Yuanshen,com.miHoYo.GenshinImpact" param="0">
             <ThermalTempType>11</ThermalTempType>
             <BindCore>
                 <tid name="UnityMain">c0</tid>
@@ -1552,24 +1544,24 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="36">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="38">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="46">
+                        <item type="freq" name="Gold">0_2</item>
                         <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_8</item>
-                    </TempLevel>
-                    <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_8</item>
-                    </TempLevel>
-                    <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_9</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="41">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">13_10</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1584,12 +1576,12 @@
                         <item type="freq" name="Prime">0_2</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="35">
+                    <TempLevel level="2" temp="34">
                         <item type="freq" name="Gold">0_2</item>
                         <item type="freq" name="Prime">0_2</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="37">
+                    <TempLevel level="3" temp="38">
                         <item type="freq" name="Gold">0_1</item>
                         <item type="freq" name="Prime">0_2</item>
                         <item type="freq" name="Gpu">13_12</item>
@@ -1609,22 +1601,22 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="39">
+                        <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_6</item>
                         <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="38">
+                    <TempLevel level="3" temp="41">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">13_8</item>
-                    </TempLevel>
-                    <TempLevel level="3" temp="42">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Prime">0_6</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="4" temp="46">
                         <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                 </Policy>
@@ -1691,17 +1683,198 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Gold">3_5</item>
                         <item type="freq" name="Prime">0_6</item>
                         <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Gold">3_5</item>
                         <item type="freq" name="Prime">0_6</item>
                         <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">2_4</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="42">
                         <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+        </Game>
+        <Game name="原神bilibili" pkg="com.miHoYo.ys.bilibili" param="0">
+            <ThermalTempType>11</ThermalTempType>
+            <BindCore>
+                <tid name="UnityMain">c0</tid>
+                <tid name="UnityGfxDeviceW">c0</tid>
+                <tid name="Thread-">e</tid>
+                <tid name="UnityMultiRende">e</tid>
+                <tid name="Noelle">ff</tid>
+                <tid name="Worker Thread">3</tid>
+                <tid name="MIHOYO_NETWORK">3</tid>
+                <tid name="UnityChoreograp">3f</tid>
+                <tid name="UnityPreload">3f</tid>
+            </BindCore>
+            <Mode name="Balance" id="1">
+                <ThermalSceneCode>200</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="36">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="38">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="46">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="PowerSave" id="4">
+                <ThermalSceneCode>100</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="34">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="38">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_12</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="39">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_12</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="Savage" id="2">
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">50</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="39">
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="41">
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="46">
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="SR" id="34">
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="42">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="46">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="FI" id="66">
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="42">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="SR_FI" id="98">
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">2_4</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">2_4</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">2_4</item>
                         <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
@@ -1732,19 +1905,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">2_12</item>
-                        <item type="freq" name="Prime">2_10</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Gold">1_9</item>
+                        <item type="freq" name="Prime">1_9</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                     <TempLevel level="2" temp="43">
-                        <item type="freq" name="Gold">2_12</item>
-                        <item type="freq" name="Prime">2_10</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Gold">1_9</item>
+                        <item type="freq" name="Prime">1_8</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                     <TempLevel level="3" temp="46">
-                        <item type="freq" name="Gold">2_12</item>
-                        <item type="freq" name="Prime">2_10</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Gold">1_9</item>
+                        <item type="freq" name="Prime">1_8</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1755,8 +1928,8 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gold">0_9</item>
+                        <item type="freq" name="Prime">0_9</item>
                         <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="2" temp="43">
@@ -1847,26 +2020,24 @@
             </BindCore>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
-                <FpsAdjustLevel>2,2,3</FpsAdjustLevel>
-                <FpsAdjustTime>2000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">3_6</item>
-                        <item type="freq" name="Prime">2_6</item>
-                        <item type="freq" name="Gpu">12_8</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">2_10</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">3_6</item>
-                        <item type="freq" name="Prime">2_6</item>
-                        <item type="freq" name="Gpu">12_8</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">2_10</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">3_6</item>
-                        <item type="freq" name="Prime">2_6</item>
-                        <item type="freq" name="Gpu">12_8</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">2_9</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -1878,17 +2049,17 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
                         <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
                         <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                 </Policy>
@@ -1898,22 +2069,22 @@
                 <FpsAdjustLevel>2,2,3</FpsAdjustLevel>
                 <FpsAdjustTime>2000</FpsAdjustTime>
                 <PerfHint>
-                    <opcode id="0x40CAC000" time="0">100</opcode>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">5_8</item>
-                        <item type="freq" name="Prime">3_8</item>
+                        <item type="freq" name="Gold">2_8</item>
+                        <item type="freq" name="Prime">4_9</item>
                         <item type="freq" name="Gpu">12_6</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
-                        <item type="freq" name="Gold">5_8</item>
-                        <item type="freq" name="Prime">3_8</item>
+                        <item type="freq" name="Gold">2_8</item>
+                        <item type="freq" name="Prime">3_9</item>
                         <item type="freq" name="Gpu">12_6</item>
                     </TempLevel>
                     <TempLevel level="3" temp="45">
-                        <item type="freq" name="Gold">5_8</item>
-                        <item type="freq" name="Prime">3_8</item>
+                        <item type="freq" name="Gold">2_8</item>
+                        <item type="freq" name="Prime">3_9</item>
                         <item type="freq" name="Gpu">12_6</item>
                     </TempLevel>
                 </Policy>
@@ -1959,7 +2130,7 @@
                 <tid name="AudioTrack">3C</tid>
             </BindCore>
             <Mode name="Balance" id="1">
-                <FpsAdjustLevel>1,1,1</FpsAdjustLevel>
+                <FpsAdjustLevel>1,2,1</FpsAdjustLevel>
                 <FpsAdjustTime>1000</FpsAdjustTime>
                 <ThermalSceneCode>200</ThermalSceneCode>
                 <PerfHint>
@@ -1967,13 +2138,13 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_6</item>
-                        <item type="freq" name="Gpu">13_8</item>
-                    </TempLevel>
-                    <TempLevel level="2" temp="41">
                         <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="42">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="45">
@@ -2017,27 +2188,25 @@
                 </Policy>
             </Mode>
             <Mode name="Savage" id="2">
-                <FpsAdjustLevel>1,1,1</FpsAdjustLevel>
-                <FpsAdjustTime>1000</FpsAdjustTime>
                 <ThermalSceneCode>300</ThermalSceneCode>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">100</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">1_5</item>
-                        <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">10_4</item>
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                     <TempLevel level="2" temp="44">
-                        <item type="freq" name="Gold">1_4</item>
-                        <item type="freq" name="Prime">0_6</item>
-                        <item type="freq" name="Gpu">11_5</item>
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="48">
                         <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">11_6</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -2090,7 +2259,8 @@
                 <tid name="UnityChoreograp">3c</tid>
                 <tid name="Thread-">78</tid>
                 <tid name="UnityMain">80</tid>
-                <tid name="UnityGfxRenderS">3c</tid>
+                <tid name="UnityGfxRenderS">3f</tid>
+                <tid name="Loading.AsyncRe">3f</tid>
             </BindCore>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
@@ -2099,19 +2269,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">1_6</item>
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">1_7</item>
                         <item type="freq" name="Gpu">12_6</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">1_5</item>
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_6</item>
                         <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="45">
+                    <TempLevel level="3" temp="43">
                         <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">13_8</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_10</item>
                     </TempLevel>
                     <TempLevel level="4" temp="48">
                         <item type="freq" name="Gold">0_1</item>
@@ -2128,12 +2298,12 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Prime">0_4</item>
                         <item type="freq" name="Gpu">13_13</item>
                     </TempLevel>
                     <TempLevel level="2" temp="39">
                         <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_13</item>
                     </TempLevel>
                     <TempLevel level="3" temp="41">
@@ -2150,23 +2320,25 @@
             </Mode>
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
+                <FpsAdjustLevel>1,4,1</FpsAdjustLevel>
+                <FpsAdjustTime>2000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">100</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_7</item>
-                        <item type="freq" name="Prime">1_7</item>
-                        <item type="freq" name="Gpu">13_9</item>
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                     <TempLevel level="2" temp="43">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">1_4</item>
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">0_6</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="3" temp="45">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_4</item>
                         <item type="freq" name="Gpu">13_10</item>
                     </TempLevel>
                     <TempLevel level="4" temp="48">
@@ -2378,7 +2550,7 @@
                     </TempLevel>
                     <TempLevel level="2" temp="37">
                         <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Prime">0_9</item>
                         <item type="freq" name="Gpu">11_4</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
@@ -2405,17 +2577,17 @@
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_7</item>
                         <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">13_3</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="2" temp="40">
                         <item type="freq" name="Gold">0_7</item>
                         <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">13_4</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="3" temp="42">
                         <item type="freq" name="Gold">0_7</item>
                         <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -2444,28 +2616,24 @@
             </Mode>
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
-                <FpsAdjustLevel>3,3,1</FpsAdjustLevel>
-                <FpsAdjustTime>100</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
-                    <opcode id="0x41000000" time="0">6</opcode>
-                    <opcode id="0x41000200" time="0">2</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">3_10</item>
-                        <item type="freq" name="Prime">1_12</item>
+                        <item type="freq" name="Gold">0_11</item>
+                        <item type="freq" name="Prime">0_13</item>
                         <item type="freq" name="Gpu">13_1</item>
                     </TempLevel>
                     <TempLevel level="2" temp="39">
-                        <item type="freq" name="Gold">3_10</item>
-                        <item type="freq" name="Prime">1_12</item>
-                        <item type="freq" name="Gpu">13_1</item>
+                        <item type="freq" name="Gold">0_11</item>
+                        <item type="freq" name="Prime">0_13</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="46">
-                        <item type="freq" name="Gold">3_9</item>
-                        <item type="freq" name="Prime">1_8</item>
-                        <item type="freq" name="Gpu">13_1</item>
+                    <TempLevel level="3" temp="44">
+                        <item type="freq" name="Gold">0_9</item>
+                        <item type="freq" name="Prime">0_11</item>
+                        <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -2487,22 +2655,17 @@
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_5</item>
                         <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_8</item>
+                        <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_1</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">0_1</item>
                         <item type="freq" name="Gpu">13_9</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="47">
-                        <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_10</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -2542,17 +2705,17 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">3_6</item>
-                        <item type="freq" name="Gpu">13_5</item>
-                    </TempLevel>
-                    <TempLevel level="2" temp="39">
-                        <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">3_5</item>
+                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="45">
+                    <TempLevel level="2" temp="38">
                         <item type="freq" name="Gold">0_7</item>
-                        <item type="freq" name="Prime">2_4</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="45">
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="4" temp="48">
@@ -2581,19 +2744,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">12_5</item>
-                    </TempLevel>
-                    <TempLevel level="2" temp="41">
-                        <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_4</item>
                         <item type="freq" name="Gpu">12_6</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="42">
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">12_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="45">
                         <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">13_6</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -2605,8 +2768,8 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">11_7</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">12_6</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
                         <item type="freq" name="Gold">0_4</item>
@@ -2636,17 +2799,17 @@
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_5</item>
                         <item type="freq" name="Prime">0_9</item>
-                        <item type="freq" name="Gpu">12_5</item>
+                        <item type="freq" name="Gpu">12_6</item>
                     </TempLevel>
                     <TempLevel level="2" temp="43">
                         <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">12_5</item>
+                        <item type="freq" name="Gpu">12_6</item>
                     </TempLevel>
                     <TempLevel level="3" temp="46">
                         <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -2677,14 +2840,9 @@
                         <item type="freq" name="Gpu">13_4</item>
                     </TempLevel>
                     <TempLevel level="3" temp="42">
-                        <item type="freq" name="Gold">2_3</item>
+                        <item type="freq" name="Gold">2_4</item>
                         <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_4</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="44">
-                        <item type="freq" name="Gold">2_2</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -2696,29 +2854,24 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="2" temp="37">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
                         <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_6</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="42">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_2</item>
-                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
-                <FpsAdjustLevel>1,3,0</FpsAdjustLevel>
+                <FpsAdjustLevel>2,2,0</FpsAdjustLevel>
                 <FpsAdjustTime>300</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
@@ -2726,53 +2879,43 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">2_9</item>
-                        <item type="freq" name="Prime">0_12</item>
-                        <item type="freq" name="Gpu">9_3</item>
+                        <item type="freq" name="Prime">0_14</item>
+                        <item type="freq" name="Gpu">11_1</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
                         <item type="freq" name="Gold">2_9</item>
-                        <item type="freq" name="Prime">0_12</item>
-                        <item type="freq" name="Gpu">9_3</item>
+                        <item type="freq" name="Prime">0_14</item>
+                        <item type="freq" name="Gpu">11_1</item>
                     </TempLevel>
                     <TempLevel level="3" temp="46">
                         <item type="freq" name="Gold">2_9</item>
-                        <item type="freq" name="Prime">0_11</item>
-                        <item type="freq" name="Gpu">9_4</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="48">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_11</item>
-                        <item type="freq" name="Gpu">9_5</item>
+                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Gpu">11_2</item>
                     </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="FI" id="66">
                 <ThermalSceneCode>300</ThermalSceneCode>
                 <FpsAdjustLevel>1,3,0</FpsAdjustLevel>
-                <FpsAdjustTime>300</FpsAdjustTime>
+                <FpsAdjustTime>100</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">2_9</item>
+                        <item type="freq" name="Gold">2_7</item>
                         <item type="freq" name="Prime">0_12</item>
-                        <item type="freq" name="Gpu">9_3</item>
+                        <item type="freq" name="Gpu">11_3</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
-                        <item type="freq" name="Gold">2_9</item>
+                        <item type="freq" name="Gold">2_7</item>
                         <item type="freq" name="Prime">0_12</item>
-                        <item type="freq" name="Gpu">9_3</item>
+                        <item type="freq" name="Gpu">11_3</item>
                     </TempLevel>
                     <TempLevel level="3" temp="46">
-                        <item type="freq" name="Gold">2_9</item>
+                        <item type="freq" name="Gold">2_7</item>
                         <item type="freq" name="Prime">0_11</item>
-                        <item type="freq" name="Gpu">9_4</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="48">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_11</item>
-                        <item type="freq" name="Gpu">9_5</item>
+                        <item type="freq" name="Gpu">11_3</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -2793,30 +2936,25 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_12</item>
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="2" temp="36">
-                        <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_12</item>
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="38">
-                        <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_12</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="40">
-                        <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_12</item>
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="PowerSave" id="4">
-                <FpsAdjustLevel>4,4,1</FpsAdjustLevel>
-                <FpsAdjustTime>3000</FpsAdjustTime>
+                <FpsAdjustLevel>1,2,1</FpsAdjustLevel>
+                <FpsAdjustTime>100</FpsAdjustTime>
                 <ThermalSceneCode>100</ThermalSceneCode>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
@@ -2837,11 +2975,6 @@
                         <item type="freq" name="Prime">0_0</item>
                         <item type="freq" name="Gpu">13_13</item>
                     </TempLevel>
-                    <TempLevel level="4" temp="44">
-                        <item type="freq" name="Gold">0_0</item>
-                        <item type="freq" name="Prime">0_0</item>
-                        <item type="freq" name="Gpu">13_13</item>
-                    </TempLevel>
                 </Policy>
             </Mode>
             <Mode name="Savage" id="2">
@@ -2851,23 +2984,18 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">6_10</item>
+                        <item type="freq" name="Gold">4_12</item>
+                        <item type="freq" name="Prime">4_12</item>
                         <item type="freq" name="Gpu">11_7</item>
                     </TempLevel>
                     <TempLevel level="2" temp="36">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">6_10</item>
+                        <item type="freq" name="Gold">4_12</item>
+                        <item type="freq" name="Prime">4_12</item>
                         <item type="freq" name="Gpu">11_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="38">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">6_10</item>
-                        <item type="freq" name="Gpu">11_7</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="42">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">6_10</item>
+                        <item type="freq" name="Gold">4_12</item>
+                        <item type="freq" name="Prime">4_12</item>
                         <item type="freq" name="Gpu">11_7</item>
                     </TempLevel>
                 </Policy>
@@ -2880,22 +3008,17 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">6_10</item>
+                        <item type="freq" name="Prime">2_9</item>
                         <item type="freq" name="Gpu">11_7</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="36">
+                    <TempLevel level="2" temp="38">
                         <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">6_10</item>
+                        <item type="freq" name="Prime">2_9</item>
                         <item type="freq" name="Gpu">11_7</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="38">
+                    <TempLevel level="3" temp="42">
                         <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">6_10</item>
-                        <item type="freq" name="Gpu">11_7</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="42">
-                        <item type="freq" name="Gold">0_2</item>
-                        <item type="freq" name="Prime">6_10</item>
+                        <item type="freq" name="Prime">2_9</item>
                         <item type="freq" name="Gpu">11_7</item>
                     </TempLevel>
                 </Policy>
@@ -2939,11 +3062,12 @@
                 <tid name="Loading.Preload">30</tid>
                 <tid name="Job.Worker">3f</tid>
                 <tid name="Thread-">3f</tid>
+                <tid name="TaskFileThread">3f</tid>
             </BindCore>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
-                <FpsAdjustLevel>5,10,5</FpsAdjustLevel>
-                <FpsAdjustTime>3000</FpsAdjustTime>
+                <FpsAdjustLevel>2,2,3</FpsAdjustLevel>
+                <FpsAdjustTime>2000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
@@ -2951,22 +3075,22 @@
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_5</item>
                         <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">11_9</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
                         <item type="freq" name="Gold">0_5</item>
                         <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">11_9</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
                         <item type="freq" name="Gold">0_5</item>
                         <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">11_9</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="4" temp="42">
-                        <item type="freq" name="Gold">0_10</item>
-                        <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">9_7</item>
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3052,27 +3176,25 @@
             </Mode>
             <Mode name="FI" id="66">
                 <ThermalSceneCode>300</ThermalSceneCode>
-                <FpsAdjustLevel>3,5,3</FpsAdjustLevel>
-                <FpsAdjustTime>3000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                     <opcode id="0x43C6C000" time="0">1</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_12</item>
-                        <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">10_4</item>
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_9</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="40">
-                        <item type="freq" name="Gold">0_12</item>
-                        <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">10_4</item>
+                    <TempLevel level="2" temp="42">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_9</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="42">
-                        <item type="freq" name="Gold">0_12</item>
-                        <item type="freq" name="Prime">0_7</item>
-                        <item type="freq" name="Gpu">10_4</item>
+                    <TempLevel level="3" temp="44">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_9</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3098,19 +3220,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_8</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="2" temp="39">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_8</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="3" temp="41">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_9</item>
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3122,23 +3244,18 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="35">
                         <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="3" temp="39">
                         <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_9</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="41">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_10</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3149,19 +3266,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Gold">0_9</item>
                         <item type="freq" name="Prime">0_12</item>
                         <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
-                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Gold">0_9</item>
                         <item type="freq" name="Prime">0_12</item>
-                        <item type="freq" name="Gpu">13_3</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="3" temp="46">
-                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Gold">0_9</item>
                         <item type="freq" name="Prime">0_12</item>
-                        <item type="freq" name="Gpu">13_4</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3174,29 +3291,31 @@
             </BindCore>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
+                <FpsAdjustLevel>1,2,0</FpsAdjustLevel>
+                <FpsAdjustTime>3000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">13_9</item>
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">2_13</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_5</item>
-                        <item type="freq" name="Gpu">13_9</item>
+                        <item type="freq" name="Gold">0_8</item>
+                        <item type="freq" name="Prime">1_12</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">1_11</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
-                    <TempLevel level="4" temp="41">
-                        <item type="freq" name="Gold">0_3</item>
-                        <item type="freq" name="Prime">0_3</item>
-                        <item type="freq" name="Gpu">13_10</item>
+                    <TempLevel level="4" temp="42">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_9</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3205,6 +3324,8 @@
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
+                <FpsAdjustLevel>0,1,0</FpsAdjustLevel>
+                <FpsAdjustTime>2000</FpsAdjustTime>
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_5</item>
@@ -3224,7 +3345,7 @@
                     <TempLevel level="4" temp="42">
                         <item type="freq" name="Gold">0_3</item>
                         <item type="freq" name="Prime">0_2</item>
-                        <item type="freq" name="Gpu">10_9</item>
+                        <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3235,24 +3356,24 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">7_12</item>
-                        <item type="freq" name="Prime">7_13</item>
-                        <item type="freq" name="Gpu">10_3</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">3_13</item>
+                        <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">6_11</item>
-                        <item type="freq" name="Prime">6_12</item>
-                        <item type="freq" name="Gpu">10_4</item>
+                        <item type="freq" name="Gold">0_11</item>
+                        <item type="freq" name="Prime">3_12</item>
+                        <item type="freq" name="Gpu">13_4</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">5_10</item>
-                        <item type="freq" name="Prime">5_11</item>
-                        <item type="freq" name="Gpu">11_5</item>
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">3_11</item>
+                        <item type="freq" name="Gpu">13_5</item>
                     </TempLevel>
                     <TempLevel level="4" temp="42">
-                        <item type="freq" name="Gold">4_8</item>
-                        <item type="freq" name="Prime">4_9</item>
-                        <item type="freq" name="Gpu">11_6</item>
+                        <item type="freq" name="Gold">0_8</item>
+                        <item type="freq" name="Prime">3_9</item>
+                        <item type="freq" name="Gpu">13_6</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3264,29 +3385,24 @@
                 <tid name="RenderThread">80</tid>
             </BindCore>
             <Mode name="Balance" id="1">
-            <ThermalSceneCode>200</ThermalSceneCode>
+                <ThermalSceneCode>200</ThermalSceneCode>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_10</item>
-                        <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">13_4</item>
-                    </TempLevel>
-                    <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_4</item>
                         <item type="freq" name="Gpu">13_6</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="39">
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_7</item>
                     </TempLevel>
                     <TempLevel level="3" temp="42">
                         <item type="freq" name="Gold">0_7</item>
                         <item type="freq" name="Prime">0_4</item>
-                        <item type="freq" name="Gpu">13_8</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="44">
-                        <item type="freq" name="Gold">0_8</item>
-                        <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                 </Policy>
@@ -3298,12 +3414,12 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Gold">0_6</item>
                         <item type="freq" name="Prime">0_5</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                     <TempLevel level="2" temp="36">
-                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Gold">0_5</item>
                         <item type="freq" name="Prime">0_4</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
@@ -3321,29 +3437,26 @@
             </Mode>
             <Mode name="Savage" id="2">
                 <ThermalSceneCode>300</ThermalSceneCode>
+                <FpsAdjustLevel>1,4,1</FpsAdjustLevel>
+                <FpsAdjustTime>1000</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">100</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">2_10</item>
-                        <item type="freq" name="Prime">3_9</item>
-                        <item type="freq" name="Gpu">9_4</item>
+                        <item type="freq" name="Prime">2_11</item>
+                        <item type="freq" name="Gpu">11_4</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
                         <item type="freq" name="Gold">2_10</item>
                         <item type="freq" name="Prime">3_8</item>
-                        <item type="freq" name="Gpu">9_5</item>
+                        <item type="freq" name="Gpu">11_5</item>
                     </TempLevel>
                     <TempLevel level="3" temp="46">
                         <item type="freq" name="Gold">2_9</item>
                         <item type="freq" name="Prime">3_7</item>
-                        <item type="freq" name="Gpu">9_6</item>
-                    </TempLevel>
-                    <TempLevel level="4" temp="48">
-                        <item type="freq" name="Gold">2_9</item>
-                        <item type="freq" name="Prime">3_7</item>
-                        <item type="freq" name="Gpu">9_6</item>
+                        <item type="freq" name="Gpu">11_6</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3355,25 +3468,25 @@
                 <tid name="RHIThread">80</tid>
             </BindCore>
             <Mode name="Balance" id="1">
-            <ThermalSceneCode>200</ThermalSceneCode>
+                <ThermalSceneCode>200</ThermalSceneCode>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">0</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_7</item>
-                        <item type="freq" name="Prime">0_10</item>
-                        <item type="freq" name="Gpu">10_7</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_15</item>
+                        <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
-                    <TempLevel level="2" temp="42">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_9</item>
-                        <item type="freq" name="Gpu">10_7</item>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_15</item>
+                        <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
-                    <TempLevel level="3" temp="44">
-                        <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_8</item>
-                        <item type="freq" name="Gpu">10_7</item>
+                    <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_15</item>
+                        <item type="freq" name="Gpu">13_3</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3408,19 +3521,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_13</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_15</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="2" temp="44">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_13</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_15</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                     <TempLevel level="3" temp="47">
-                        <item type="freq" name="Gold">0_6</item>
-                        <item type="freq" name="Prime">0_13</item>
-                        <item type="freq" name="Gpu">13_5</item>
+                        <item type="freq" name="Gold">0_12</item>
+                        <item type="freq" name="Prime">0_15</item>
+                        <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3435,18 +3548,18 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_12</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="2" temp="39">
                         <item type="freq" name="Gold">0_1</item>
-                        <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_12</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="3" temp="41">
                         <item type="freq" name="Gold">0_1</item>
                         <item type="freq" name="Prime">0_1</item>
-                        <item type="freq" name="Gpu">13_12</item>
+                        <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -3504,9 +3617,11 @@
         </Game>
         <Game name="开心消消乐" pkg="com.happyelements.AndroidAnimal" param="0">
             <ThermalTempType>11</ThermalTempType>
+            <DelayTime>5000</DelayTime>
             <BindCore>
-                <tid name="GLThread">a0</tid>
-                <tid name="binder">3c</tid>
+                <tid name="rust_ticker">7c</tid>
+                <tid name="GLThread">80</tid>
+                <tid name="binder">3f</tid>
             </BindCore>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
@@ -3516,12 +3631,12 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Prime">2_11</item>
                         <item type="freq" name="Gpu">5_2</item>
                     </TempLevel>
                     <TempLevel level="2" temp="40">
                         <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Prime">3_9</item>
                         <item type="freq" name="Gpu">6_2</item>
                     </TempLevel>
                     <TempLevel level="3" temp="42">
@@ -3543,18 +3658,18 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_0</item>
-                        <item type="freq" name="Prime">0_0</item>
-                        <item type="freq" name="Gpu">13_13</item>
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">1_5</item>
+                        <item type="freq" name="Gpu">13_8</item>
                     </TempLevel>
                     <TempLevel level="2" temp="38">
-                        <item type="freq" name="Gold">0_0</item>
-                        <item type="freq" name="Prime">0_0</item>
-                        <item type="freq" name="Gpu">13_13</item>
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="3" temp="40">
-                        <item type="freq" name="Gold">0_0</item>
-                        <item type="freq" name="Prime">0_0</item>
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_4</item>
                         <item type="freq" name="Gpu">13_13</item>
                     </TempLevel>
                     <TempLevel level="4" temp="44">
@@ -3597,7 +3712,7 @@
             <ThermalTempType>11</ThermalTempType>
             <BindCore>
                 <tid name="UnityMain">80</tid>
-                <tid name="Thread-">40</tid>
+                <tid name="Thread-">70</tid>
                 <tid name="Worker">3f</tid>
                 <tid name="UnityChoreograp">3f</tid>
             </BindCore>
@@ -3609,22 +3724,22 @@
                 <Policy>
                     <TempLevel level="1" temp="0">
                         <item type="freq" name="Gold">0_5</item>
-                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Prime">0_14</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                     <TempLevel level="2" temp="36">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Prime">0_13</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                     <TempLevel level="3" temp="39">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_11</item>
+                        <item type="freq" name="Prime">0_13</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                     <TempLevel level="4" temp="41">
                         <item type="freq" name="Gold">0_4</item>
-                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Prime">0_11</item>
                         <item type="freq" name="Gpu">13_11</item>
                     </TempLevel>
                 </Policy>
@@ -3664,17 +3779,17 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Gold">0_8</item>
                         <item type="freq" name="Prime">0_15</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="2" temp="41">
-                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Gold">0_8</item>
                         <item type="freq" name="Prime">0_15</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
                     <TempLevel level="3" temp="44">
-                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Gold">0_7</item>
                         <item type="freq" name="Prime">0_14</item>
                         <item type="freq" name="Gpu">13_9</item>
                     </TempLevel>
@@ -3922,34 +4037,37 @@
         </Game>
         <Game name="巅峰极速" pkg="com.netease.race" param="0">
             <ThermalTempType>11</ThermalTempType>
+            <DelayTime>60000</DelayTime>
             <BindCore>
                 <tid name="RHIThread">80</tid>
                 <tid name="GameThread">3F</tid>
             </BindCore>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
+                <FpsAdjustLevel>2,3,0</FpsAdjustLevel>
+                <FpsAdjustTime>300</FpsAdjustTime>
                 <PerfHint>
                     <opcode id="0x40CAC000" time="0">50</opcode>
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gold">2_12</item>
+                        <item type="freq" name="Prime">0_12</item>
                         <item type="freq" name="Gpu">6_3</item>
                     </TempLevel>
                     <TempLevel level="2" temp="40">
-                        <item type="freq" name="Gold">2_8</item>
-                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gold">2_12</item>
+                        <item type="freq" name="Prime">0_12</item>
                         <item type="freq" name="Gpu">7_3</item>
                     </TempLevel>
                     <TempLevel level="3" temp="42">
-                        <item type="freq" name="Gold">1_7</item>
-                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gold">2_12</item>
+                        <item type="freq" name="Prime">0_12</item>
                         <item type="freq" name="Gpu">7_4</item>
                     </TempLevel>
                     <TempLevel level="4" temp="44">
-                        <item type="freq" name="Gold">1_6</item>
-                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gold">2_12</item>
+                        <item type="freq" name="Prime">0_12</item>
                         <item type="freq" name="Gpu">8_4</item>
                     </TempLevel>
                 </Policy>
@@ -4203,19 +4321,19 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">4_15</item>
-                        <item type="freq" name="Prime">4_15</item>
+                        <item type="freq" name="Gold">5_15</item>
+                        <item type="freq" name="Prime">5_15</item>
                         <item type="freq" name="Gpu">4_0</item>
                     </TempLevel>
                     <TempLevel level="2" temp="42">
                         <item type="freq" name="Gold">3_14</item>
-                        <item type="freq" name="Prime">3_14</item>
+                        <item type="freq" name="Prime">4_14</item>
                         <item type="freq" name="Gpu">4_0</item>
                     </TempLevel>
                     <TempLevel level="3" temp="45">
                         <item type="freq" name="Gold">2_13</item>
                         <item type="freq" name="Prime">2_13</item>
-                        <item type="freq" name="Gpu">4_1</item>
+                        <item type="freq" name="Gpu">4_0</item>
                     </TempLevel>
                 </Policy>
             </Mode>
@@ -4313,7 +4431,7 @@
                 </PerfHint>
                 <Policy>
                     <TempLevel level="1" temp="0">
-                        <item type="freq" name="Gold">5_11</item>
+                        <item type="freq" name="Gold">4_12</item>
                         <item type="freq" name="Prime">5_15</item>
                         <item type="freq" name="Gpu">10_8</item>
                     </TempLevel>
@@ -4340,6 +4458,7 @@
             <BindCore>
                 <tid name="Compute_w_">3f</tid>
                 <tid name="IO_w_">3f</tid>
+                <tid name="Thread-">f0</tid>
             </BindCore>
             <Mode name="Balance" id="1">
                 <ThermalSceneCode>200</ThermalSceneCode>
@@ -4420,6 +4539,154 @@
                     </TempLevel>
                     <TempLevel level="4" temp="48">
                         <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_10</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="MI" id="256">
+                <FpsAdjustLevel>1,1,1</FpsAdjustLevel>
+                <FpsAdjustTime>1000</FpsAdjustTime>
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="45">
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+        </Game>
+        <Game name="梦幻西游互通" pkg="com.netease.mhxyhtb" param="0">
+            <ThermalTempType>11</ThermalTempType>
+            <BindCore>
+                <tid name="Compute_w_">3f</tid>
+                <tid name="IO_w_">3f</tid>
+                <tid name="Thread-">fc</tid>
+            </BindCore>
+            <Mode name="Balance" id="1">
+                <ThermalSceneCode>200</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_10</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_10</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_10</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="42">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gpu">13_10</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="PowerSave" id="4">
+                <ThermalSceneCode>100</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_10</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gpu">13_12</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="42">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gpu">13_13</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="Savage" id="2">
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">50</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_8</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_7</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="45">
+                        <item type="freq" name="Gold">0_8</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="48">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_10</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="MI" id="256">
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <FpsAdjustLevel>2,2,1</FpsAdjustLevel>
+                <FpsAdjustTime>2000</FpsAdjustTime>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                    <opcode id="0x40CE0000" time="0">99</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_5</item>
+                        <item type="freq" name="Prime">0_4</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="45">
+                        <item type="freq" name="Gold">0_4</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="48">
+                        <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_3</item>
                         <item type="freq" name="Gpu">13_10</item>
                     </TempLevel>
@@ -4872,6 +5139,302 @@
                     <TempLevel level="3" temp="42">
                         <item type="freq" name="Gold">0_4</item>
                         <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_2</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+        </Game>
+        <Game name="欢乐麻将" pkg="com.qqgame.happymj" param="0">
+            <ThermalTempType>11</ThermalTempType>
+            <Mode name="Balance" id="1">
+                <ThermalSceneCode>200</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gpu">13_12</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="42">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gpu">13_13</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="PowerSave" id="4">
+                <ThermalSceneCode>100</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_0</item>
+                        <item type="freq" name="Gpu">13_12</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="42">
+                        <item type="freq" name="Gold">0_0</item>
+                        <item type="freq" name="Prime">0_0</item>
+                        <item type="freq" name="Gpu">13_13</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="Savage" id="2">
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="42">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_2</item>
+                        <item type="freq" name="Gpu">13_10</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="45">
+                        <item type="freq" name="Gold">0_2</item>
+                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="47">
+                        <item type="freq" name="Gold">0_1</item>
+                        <item type="freq" name="Prime">0_1</item>
+                        <item type="freq" name="Gpu">13_13</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+        </Game>
+        <Game name="剑网3" pkg="com.seasun.jx3" param="0">
+            <ThermalTempType>11</ThermalTempType>
+            <Mode name="Balance" id="1">
+                <ThermalSceneCode>200</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="10">
+                        <item type="freq" name="Gold">0_11</item>
+                        <item type="freq" name="Prime">4_15</item>
+                        <item type="freq" name="Gpu">9_1</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="36">
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_13</item>
+                        <item type="freq" name="Gpu">13_3</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="41">
+                        <item type="freq" name="Gold">0_9</item>
+                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Gpu">13_5</item>
+                    </TempLevel>
+                    <TempLevel level="4" temp="45">
+                        <item type="freq" name="Gold">0_3</item>
+                        <item type="freq" name="Prime">0_3</item>
+                        <item type="freq" name="Gpu">13_11</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="PowerSave" id="4">
+                <ThermalSceneCode>100</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="20">
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">1_14</item>
+                        <item type="freq" name="Gpu">9_1</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">0_10</item>
+                        <item type="freq" name="Prime">0_10</item>
+                        <item type="freq" name="Gpu">13_5</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">0_9</item>
+                        <item type="freq" name="Prime">0_9</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="Savage" id="2">
+                <FpsAdjustLevel>2,1,4</FpsAdjustLevel>
+                <FpsAdjustTime>3000</FpsAdjustTime>
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <Policy>
+                    <TempLevel level="1" temp="10">
+                        <item type="freq" name="Gold">8_13</item>
+                        <item type="freq" name="Prime">10_15</item>
+                        <item type="freq" name="Gpu">9_5</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">8_12</item>
+                        <item type="freq" name="Prime">10_14</item>
+                        <item type="freq" name="Gpu">10_7</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="47">
+                        <item type="freq" name="Gold">6_10</item>
+                        <item type="freq" name="Prime">8_12</item>
+                        <item type="freq" name="Gpu">12_10</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+        </Game>
+        <Game name="我的世界" pkg="com.mojang.minecraftpe" param="0">
+            <ThermalTempType>11</ThermalTempType>
+            <Mode name="Balance" id="1">
+                <ThermalSceneCode>200</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="10">
+                        <item type="freq" name="Gold">-1_-1</item>
+                        <item type="freq" name="Prime">-1_-1</item>
+                        <item type="freq" name="Gpu">-1_-1</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="40">
+                        <item type="freq" name="Gold">0_8</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_3</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="42">
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_4</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="PowerSave" id="4">
+                <ThermalSceneCode>100</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="20">
+                        <item type="freq" name="Gold">-1_-1</item>
+                        <item type="freq" name="Prime">-1_-1</item>
+                        <item type="freq" name="Gpu">-1_-1</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="38">
+                        <item type="freq" name="Gold">0_8</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_5</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="40">
+                        <item type="freq" name="Gold">0_8</item>
+                        <item type="freq" name="Prime">0_6</item>
+                        <item type="freq" name="Gpu">13_6</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="Savage" id="2">
+                <FpsAdjustLevel>2,1,4</FpsAdjustLevel>
+                <FpsAdjustTime>3000</FpsAdjustTime>
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <Policy>
+                    <TempLevel level="1" temp="10">
+                        <item type="freq" name="Gold">-1_-1</item>
+                        <item type="freq" name="Prime">-1_-1</item>
+                        <item type="freq" name="Gpu">-1_-1</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="42">
+                        <item type="freq" name="Gold">0_14</item>
+                        <item type="freq" name="Prime">0_14</item>
+                        <item type="freq" name="Gpu">13_1</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="45">
+                        <item type="freq" name="Gold">0_13</item>
+                        <item type="freq" name="Prime">0_14</item>
+                        <item type="freq" name="Gpu">13_2</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+        </Game>
+        <Game name="绿梦：时空之声" pkg="com.zhuziplay.lvmengnew.op" param="0">
+            <ThermalTempType>11</ThermalTempType>
+            <Mode name="Balance" id="1">
+                <ThermalSceneCode>200</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_8</item>
+                        <item type="freq" name="Gpu">13_6</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="39">
+                        <item type="freq" name="Gold">0_7</item>
+                        <item type="freq" name="Prime">0_7</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="41">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="PowerSave" id="4">
+                <ThermalSceneCode>100</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="35">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_8</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="39">
+                        <item type="freq" name="Gold">0_6</item>
+                        <item type="freq" name="Prime">0_5</item>
+                        <item type="freq" name="Gpu">13_9</item>
+                    </TempLevel>
+                </Policy>
+            </Mode>
+            <Mode name="Savage" id="2">
+                <ThermalSceneCode>300</ThermalSceneCode>
+                <PerfHint>
+                    <opcode id="0x40CAC000" time="0">0</opcode>
+                </PerfHint>
+                <Policy>
+                    <TempLevel level="1" temp="0">
+                        <item type="freq" name="Gold">0_9</item>
+                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Gpu">13_2</item>
+                    </TempLevel>
+                    <TempLevel level="2" temp="42">
+                        <item type="freq" name="Gold">0_9</item>
+                        <item type="freq" name="Prime">0_12</item>
+                        <item type="freq" name="Gpu">13_2</item>
+                    </TempLevel>
+                    <TempLevel level="3" temp="46">
+                        <item type="freq" name="Gold">0_9</item>
+                        <item type="freq" name="Prime">0_12</item>
                         <item type="freq" name="Gpu">13_2</item>
                     </TempLevel>
                 </Policy>

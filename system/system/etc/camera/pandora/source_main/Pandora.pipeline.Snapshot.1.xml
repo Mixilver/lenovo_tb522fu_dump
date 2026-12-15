@@ -27,7 +27,15 @@
       <name>tabletsr</name>
       <author>morpho</author>
       <version>1</version>
-      <sequence>5</sequence>
+      <sequence>2</sequence>
+      <algorithm_type>algorithm</algorithm_type>
+    </algorithm>
+    <algorithm>
+      <enable>1</enable>
+      <name>tabletlowlightshot</name>
+      <author>arcsoft</author>
+      <version>1</version>
+      <sequence>3</sequence>
       <algorithm_type>algorithm</algorithm_type>
     </algorithm>
     <algorithm>
@@ -35,7 +43,7 @@
       <name>tabletaicapture</name>
       <author>bst</author>
       <version>1</version>
-      <sequence>7</sequence>
+      <sequence>4</sequence>
       <algorithm_type>algorithm</algorithm_type>
     </algorithm>
     <algorithm>
@@ -43,7 +51,7 @@
       <name>tabletdenoise</name>
       <author>morpho</author>
       <version>1</version>
-      <sequence>9</sequence>
+      <sequence>5</sequence>
       <algorithm_type>algorithm</algorithm_type>
     </algorithm>
     <algorithm>
@@ -51,7 +59,7 @@
       <name>tabletsinglebokeh</name>
       <author>bst</author>
       <version>1</version>
-      <sequence>10</sequence>
+      <sequence>6</sequence>
       <algorithm_type>algorithm</algorithm_type>
     </algorithm>
     <algorithm>
@@ -59,15 +67,7 @@
       <name>effect</name>
       <author>meishe</author>
       <version>1</version>
-      <sequence>11</sequence>
-      <algorithm_type>algorithm</algorithm_type>
-    </algorithm>
-    <algorithm>
-      <enable>1</enable>
-      <name>Watermark</name>
-      <author>lenovo</author>
-      <version>1</version>
-      <sequence>12</sequence>
+      <sequence>7</sequence>
       <algorithm_type>algorithm</algorithm_type>
     </algorithm>
     <algorithm>
@@ -75,7 +75,7 @@
       <name>filter</name>
       <author>bst</author>
       <version>1</version>
-      <sequence>13</sequence>
+      <sequence>8</sequence>
       <algorithm_type>algorithm</algorithm_type>
     </algorithm>
     <algorithm>
@@ -83,7 +83,23 @@
       <name>autoframing</name>
       <author>morpho</author>
       <version>1</version>
-      <sequence>14</sequence>
+      <sequence>9</sequence>
+      <algorithm_type>algorithm</algorithm_type>
+    </algorithm>
+    <algorithm>
+      <enable>1</enable>
+      <name>monodepthbokeh</name>
+      <author>bst</author>
+      <version>1</version>
+      <sequence>10</sequence>
+      <algorithm_type>algorithm</algorithm_type>
+    </algorithm>
+    <algorithm>
+      <enable>1</enable>
+      <name>Watermark</name>
+      <author>lenovo</author>
+      <version>1</version>
+      <sequence>11</sequence>
       <algorithm_type>algorithm</algorithm_type>
     </algorithm>
     <algorithm>

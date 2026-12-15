@@ -6149,6 +6149,7 @@ com.garbayecolketor.game
 com.garden.balls
 com.gardgames.undercave
 com.garena.game.lmjx
+com.garena.game.codm
 com.garfield.rush
 com.garfield.rush.lenovo
 com.gate.pass
@@ -13212,6 +13213,7 @@ com.netease.soulofhunter.aligames
 com.netease.soulofhunter.lenovo
 com.netease.sr101
 com.netease.stzb
+com.netease.stzb.netease
 com.netease.stzb.lenovo
 com.netease.stzb.uc
 com.netease.sword
@@ -17003,6 +17005,7 @@ com.tencent.ygmd
 com.tencent.yoozoo.got.wintercoming
 com.tencent.zgqyz
 com.tencent.zqry2018
+com.tencent.ig
 com.tenfrontier.sengoku3_st
 com.tengfei.hhh.gdccc.m4399
 com.tengle.miriay
