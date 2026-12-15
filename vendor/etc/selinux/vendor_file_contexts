@@ -481,7 +481,6 @@
 /sys/devices(/platform)?/soc/[a-f0-9]+.qcom,mdss_mdp/[a-f0-9]+.qcom,mdss_mdp:qcom,mdss_fb_primary/leds/lcd-backlight(/.*)?   u:object_r:vendor_sysfs_graphics:s0
 /dev/ramdump_.*                                 u:object_r:vendor_ramdump_device:s0
 /dev/sec_nvm_.*                       u:object_r:vendor_sec_nvm_device:s0
-/data/lrootfs(/.*)?                      u:object_r:pcsys_rootfs_file:s0
 /dev/block/sd[bc]1?                             u:object_r:vendor_xbl_block_device:s0
 /data/vendor/(qcc|qdma)(/.*)?                                       u:object_r:vendor_qccvendor_data_file:s0
 /data/vendor/(qcc-trd|qdmastats)(/.*)?                              u:object_r:vendor_qcc_trd_data_file:s0
@@ -542,6 +541,7 @@
 /dev/socket/qcc_trd(/.*)?                       u:object_r:vendor_qccvendor_socket:s0
 /data/vendor/gaming(/.*)?                                           u:object_r:vendor_qspmhal_data_file:s0
 /data/vendor/xrcomm(/.*)?                                           u:object_r:vendor_xrcommd_vndr_data_file:s0
+/data/vendor/lrootfs(/.*)?                      u:object_r:pcsys_rootfs_file:s0
 /dev/socket/location(/.*)?                      u:object_r:vendor_location_socket:s0
 /data/vendor/display(/.*)?             u:object_r:vendor_display_vendor_data_file:s0
 /data/vendor/ramdump(/.*)?             u:object_r:vendor_ramdump_vendor_data_file:s0
@@ -583,7 +583,6 @@
 /mnt/vendor/persist/qcc(/.*)?       u:object_r:vendor_persist_qcc_file:s0
 /mnt/vendor/persist/uwb(/.*)?    u:object_r:vendor_persist_uwb_file:s0
 /data/vendor/face3d_dir(/.*)?                                                      u:object_r:vendor_biometricsface_data_file:s0
-/vendor/bin/hw/motorola.hardware.pccsec-service  u:object_r:vendor_hal_pccsecd_mot_exec:s0
 /data/vendor/port_bridge(/.*)?         u:object_r:vendor_port_bridge_data_file:s0
 /mnt/vendor/persist/data(/.*)?       u:object_r:vendor_persist_data_file:s0
 /mnt/vendor/persist/time(/.*)?       u:object_r:vendor_persist_time_file:s0
@@ -612,7 +611,6 @@
 /sys/devices/platform/soc/[a-f0-9]+.qcom,mdss_mdp/drm/card([0-3])+/card([0-3])+-DSI-1/status u:object_r:vendor_sysfs_graphics:s0
 /dev/socket/vendor_wpa_wlan[0-9]                u:object_r:vendor_wifi_vendor_wpa_socket:s0
 /dev/socket/wigig/wpa_wigig[0-9]                u:object_r:vendor_wigig_vendor_wpa_socket:s0
-/data/lrootfs/mnt/pcsys/log(/.*)?        u:object_r:pcsys_log_file:s0
 /data/vendor/wifi/wlan_logs(/.*)?      u:object_r:vendor_wifi_vendor_log_data_file:s0
 /mnt/vendor/persist/display(/.*)?    u:object_r:vendor_persist_display_file:s0
 /mnt/vendor/persist/sensors(/.*)?    u:object_r:vendor_persist_sensors_file:s0
@@ -857,6 +855,7 @@
 /sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:6/block/sdg/queue/read_ahead_kb  u:object_r:vendor_sysfs_sd:s0
 /sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:7/block/sdh/queue/read_ahead_kb  u:object_r:vendor_sysfs_sd:s0
 /sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:8/block/sdi/queue/read_ahead_kb  u:object_r:vendor_sysfs_sd:s0
+/data/vendor/lrootfs/mnt/pcsys/log(/.*)?        u:object_r:pcsys_log_file:s0
 /sys/devices/platform/soc/b0000000.qcom,cnss-qca6490/subsys[0-9]+/name u:object_r:vendor_sysfs_ssr:s0
 /sys/devices/platform/soc/b0000000.qcom,cnss-qca6490/subsys[0-9]+/restart_level u:object_r:vendor_sysfs_ssr_toggle:s0
 /sys/devices/platform/soc/32300000.remoteproc-cdsp/remoteproc/remoteproc[0-9]+/name u:object_r:vendor_sysfs_ssr:s0
@@ -870,7 +869,6 @@
 /sys/devices/virtual/devcoredump/devcd[0-9]+/data       u:object_r:vendor_sysfs_devcd:s0
 /data/vendor/wifi/wigig_sockets/wpa_ctrl.*                          u:object_r:vendor_wifi_vendor_wpa_socket:s0
 /sys/devices/virtual/xt_idletimer/timers(/.*)?                      u:object_r:vendor_sysfs_data:s0
-/mnt/vendor/persist/security/slab/pcc_key.bin    u:object_r:persist_ai_key:s0
 /mnt/vendor/persist/feature_enabler_client(/.*)? u:object_r:vendor_persist_feature_enabler_file:s0
 /sys/module/msm_drm/parameters/dsi_display([0-1])                   u:object_r:vendor_sysfs_disp_boot_param:s0
 /vendor/bin/hw/android\.hardware\.usb\.gadget(\@1\.[0-2])?-service[.-]qti          u:object_r:vendor_hal_usb_qti_exec:s0

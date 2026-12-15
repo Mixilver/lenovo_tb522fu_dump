@@ -5,3 +5,5 @@ numPCRsBeforeStreamOn=1
 logCoreCfgMask=0x80
 chiLogCoreCfgMask=0
 disableFocusIndication=1
+enableDolbyVisionHDR=true
+enableHealthMonitor=false

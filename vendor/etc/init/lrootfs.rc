@@ -1,7 +1,7 @@
 on post-fs-data
-    mkdir /data/lrootfs 0777 root root
-    mkdir /data/lrootfs/opt 0771 root root
-    mkdir /data/lrootfs/opt/kingsoft 0771 root root
+    mkdir /data/vendor/lrootfs 0777 root root
+    mkdir /data/vendor/lrootfs/opt 0771 root root
+    mkdir /data/vendor/lrootfs/opt/kingsoft 0771 root root
     mkdir /dev/shm 1777 root 7200
     mkdir /dev/pcsys 0777 root 7200
     mkdir /dev/pcsys/rdp 0777 root 7200
@@ -83,23 +83,23 @@ service enable_channel /vendor/bin/lrootfs.sh "enable_channel"
 
 on property:vendor.zuxos.pcengine.container.start=1 && property:vendor.zuxos.pcengine.container.state=""
     chown 7200 7200 /dev/shm
-    mount none /dev /data/lrootfs/dev bind rec
-    mount none /dev/pts /data/lrootfs/dev/pts bind rec
-    mount none /sys /data/lrootfs/sys bind rec
-    mount none /proc /data/lrootfs/proc bind rec
+    mount none /dev /data/vendor/lrootfs/dev bind rec
+    mount none /dev/pts /data/vendor/lrootfs/dev/pts bind rec
+    mount none /sys /data/vendor/lrootfs/sys bind rec
+    mount none /proc /data/vendor/lrootfs/proc bind rec
     setprop vendor.zuxos.pcengine.container.state 1
 
 on property:vendor.zuxos.pcengine.container.start=1 && property:vendor.zuxos.pcengine.container.state=1
     mkdir /dev/shm 1777 root 7200
     mkdir /dev/pcsys 0777 root 7200
     mkdir /dev/pcsys/rdp 0777 root 7200
-    mkdir /data/lrootfs/tablet 0771 root root
-    restorecon /data/lrootfs/mnt/pcsys/log
-    restorecon /data/lrootfs/mnt/pcsys/log/lrootfs.log
+    mkdir /data/vendor/lrootfs/tablet 0771 root root
+    restorecon /data/vendor/lrootfs/mnt/pcsys/log
+    restorecon /data/vendor/lrootfs/mnt/pcsys/log/lrootfs.log
     restorecon /dev/shm
     restorecon /dev/pcsys/rdp
-    umount /data/lrootfs/tablet
-    mount none /storage/self/primary /data/lrootfs/tablet bind rec
+    umount /data/vendor/lrootfs/tablet
+    mount none /storage/self/primary /data/vendor/lrootfs/tablet bind rec
     start enable_channel
     start start_pcsys
 
@@ -135,6 +135,18 @@ on property:vendor.zuxos.pcengine.mount.start=1 && property:vendor.zuxos.pcengin
 on property:vendor.zuxos.pcengine.kingsoft.exists=1
     start reset_wps_files
     setprop vendor.zuxos.pcengine.kingsoft.exists 0
+
+on property:vendor.zuxos.pcengine.caj.exists=1
+    start reset_caj_files
+    setprop vendor.zuxos.pcengine.caj.exists 0
+
+on property:vendor.zuxos.pcengine.cad.exists=1
+    start reset_cad_files
+    setprop vendor.zuxos.pcengine.cad.exists 0
+
+on property:vendor.zuxos.pcengine.zwcad.exists=1
+    start reset_zwcad_files
+    setprop vendor.zuxos.pcengine.zwcad.exists 0
 
 on property:sys.boot_completed=1
     start check_if_config_base_env

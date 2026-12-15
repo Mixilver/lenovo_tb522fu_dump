@@ -3,5 +3,6 @@ service lenovo.hardware.ai-service /vendor/bin/lenovo.hardware.ai-service
         class hal
         user system
         group system
+        capabilities IPC_LOCK
         task_profiles HighPerformance
         priority -20

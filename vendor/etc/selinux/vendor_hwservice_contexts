@@ -9,7 +9,6 @@ vendor.lenovo.hardware.hyperschedule::IHyperschedule u:object_r:hal_lenovohypers
 lenovo.hardware.ai.IDevice/default u:object_r:hal_lenovo_ai_service:s0
 vendor.lenovo.hardware.ufs::IUfs u:object_r:hal_lenovoufs_hwservice:s0
 vendor.lenovo.hardware.led::ILed              u:object_r:hal_lenovoled_hwservice:s0
-motorola.hardware.pccsec::IPccSec                           u:object_r:vendor_hal_pccsecd_hwservice:s0
 com.qualcomm.qti.ant::IAntHci                                   u:object_r:hal_bluetooth_hwservice:s0
 com.dsi.ant::IAnt                                               u:object_r:hal_bluetooth_hwservice:s0
 vendor.qti.mstatservice::IMStatService                          u:object_r:vendor_hal_mstatservice_hwservice:s0
