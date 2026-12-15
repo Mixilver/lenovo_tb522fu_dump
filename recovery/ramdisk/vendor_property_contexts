@@ -67,10 +67,6 @@ vendor.hw.ai.          u:object_r:vendor_hw_ai_prop:s0
 
 #line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/mojito_prc_wifi/newline"
 
-#line 1 "lenovo/lgsi/drvonly/sepolicy/pccsec/vendor/property_contexts"
-persist.vendor.tianxikey_is_ready  u:object_r:vendor_tianxikey_persist_prop:s0
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/mojito_prc_wifi/newline"
-
 #line 1 "lenovo/lgsi/proprietary/project_modules/PCEngine/pcengine_selinux/vendor/property_contexts"
 vendor.zuxos.pcengine.              u:object_r:vendor_pcsys_prop:s0
 persist.vendor.zuxos.pcengine.      u:object_r:vendor_pcsys_prop:s0

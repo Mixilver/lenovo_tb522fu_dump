@@ -10,55 +10,56 @@ ro.product.system.name=TB522FU
 ro.system.product.cpu.abilist=arm64-v8a
 ro.system.product.cpu.abilist32=
 ro.system.product.cpu.abilist64=arm64-v8a
-ro.system.build.date=Sun May 24 00:31:19 CST 2026
-ro.system.build.date.utc=1779553879
-ro.system.build.fingerprint=qti/TB522FU/TB522FU:16/BQ2A.250831.001/12.015.260523C:user/release-keys
-ro.system.build.id=BQ2A.250831.001
+ro.system.build.date=Wed Nov  4 00:15:50 CST 2026
+ro.system.build.date.utc=1793722550
+ro.system.build.fingerprint=qti/TB522FU/TB522FU:17/CQ2A.260712.001/76:user/release-keys
+ro.system.build.id=CQ2A.260712.001
+ro.system.build.uuid=4St3sxWXbsZ37OXt03QI_6-9LLD8EtZpVyie2xP6GM8
 ro.system.build.tags=release-keys
 ro.system.build.type=user
-ro.system.build.version.incremental=15
-ro.system.build.version.release=16
-ro.system.build.version.release_or_codename=16
-ro.system.build.version.sdk=36
-ro.system.build.version.sdk_full=36.0
+ro.system.build.version.incremental=76
+ro.system.build.version.release=17
+ro.system.build.version.release_or_codename=17
+ro.system.build.version.sdk=37
+ro.system.build.version.sdk_full=37.0
 ####################################
 # from gen_build_prop.py:generate_build_info
 ####################################
 # begin build properties
-ro.build.id=BQ2A.250831.001
-ro.config.lgsi.sw.version=TB522FU_RF01_260523
-ro.config.lgsi.fp.incremental=12.015.260523C
-ro.build.display.id=TB522FU_CN_OPEN_USER_Q00012.0_A16_ZUXOS_2.0.12.015_ST_260523
-ro.build.version.incremental=TB522FU_CN_OPEN_USER_Q00012.0_A16_ZUXOS_2.0.12.015_ST_260523
-ro.build.version.sdk=36
-ro.build.version.sdk_full=36.0
+ro.build.id=CQ2A.260712.001
+ro.build.uuid=4St3sxWXbsZ37OXt03QI_6-9LLD8EtZpVyie2xP6GM8
+ro.config.lgsi.sw.version=TB522FU_RF01_261103
+ro.config.lgsi.fp.incremental=10.076.261103C
+ro.build.display.id=TB522FU_CN_OPEN_USER_Q32800.1_A17_ZUXOS_2.5.10.076_ST_261103
+ro.build.version.incremental=TB522FU_CN_OPEN_USER_Q32800.1_A17_ZUXOS_2.5.10.076_ST_261103
+ro.build.version.sdk=37
+ro.build.version.sdk_full=37.0
 ro.build.version.preview_sdk=0
 ro.build.version.preview_sdk_fingerprint=REL
 ro.build.version.codename=REL
 ro.build.version.all_codenames=REL
-ro.build.version.known_codenames=Base,Base11,Cupcake,Donut,Eclair,Eclair01,EclairMr1,Froyo,Gingerbread,GingerbreadMr1,Honeycomb,HoneycombMr1,HoneycombMr2,IceCreamSandwich,IceCreamSandwichMr1,JellyBean,JellyBeanMr1,JellyBeanMr2,Kitkat,KitkatWatch,Lollipop,LollipopMr1,M,N,NMr1,O,OMr1,P,Q,R,S,Sv2,Tiramisu,UpsideDownCake,VanillaIceCream,Baklava
-ro.build.version.release=16
-ro.build.version.release_or_codename=16
-ro.build.version.release_or_preview_display=16
-ro.build.version.security_patch=2026-03-05
+ro.build.version.known_codenames=Base,Base11,Cupcake,Donut,Eclair,Eclair01,EclairMr1,Froyo,Gingerbread,GingerbreadMr1,Honeycomb,HoneycombMr1,HoneycombMr2,IceCreamSandwich,IceCreamSandwichMr1,JellyBean,JellyBeanMr1,JellyBeanMr2,Kitkat,KitkatWatch,Lollipop,LollipopMr1,M,N,NMr1,O,OMr1,P,Q,R,S,Sv2,Tiramisu,UpsideDownCake,VanillaIceCream,Baklava,CANARY,CinnamonBun
+ro.build.version.release=17
+ro.build.version.release_or_codename=17
+ro.build.version.release_or_preview_display=17
+ro.build.version.security_patch=2026-09-05
+ro.build.version.display.security=2026-09-05
 ro.build.version.base_os=
 ro.build.version.min_supported_target_sdk=28
-ro.build.date=Sun May 24 00:31:19 CST 2026
-ro.build.date.utc=1779553879
+ro.build.date=Wed Nov  4 00:15:50 CST 2026
+ro.build.date.utc=1793722550
 ro.build.type=user
 ro.build.user=buildslave
-ro.build.host=slab-wh-slave-2-106
+ro.build.host=slab-wh-cicdslave-1-211
 ro.build.tags=release-keys
-ro.build.flavor=qssi_64-user
+ro.build.flavor=TB522FU-user
 # ro.product.cpu.abi and ro.product.cpu.abi2 are obsolete,
 # use ro.product.cpu.abilist instead.
 ro.product.cpu.abi=arm64-v8a
 ro.product.locale=en-US
 ro.wifi.channels=
-# ro.build.product is obsolete; use ro.product.device
-ro.build.product=qssi_64
 # Do not try to parse description or thumbprint
-ro.build.description=TB522FU-user 16 BQ2A.250831.001 15 release-keys
+ro.build.description=TB522FU-user 17 CQ2A.260712.001 76 release-keys
 # end build properties
 ####################################
 # from device/lenovo/mojito_prc_wifi/system.prop
@@ -108,6 +109,60 @@ persist.sys.sf.color_temperature.warm=1.0,0.984378,0.9638465
 persist.sys.sf.color_temperature.cold=0.976217181,0.9782637656,1.0
 persist.sys.sf.color_temperature.standard=1.0,1.0,1.0
 #END MOJITO-485
+#BEGIN LENOVO MOJITOX-6674, gongtong1, max texture size 200M
+ro.hwui.max_texture_allocation_size=209715200
+#END MOJITOx-6674
+####################################
+# from device/lenovo/mojito_prc_wifi/system.prop
+####################################
+#
+# system.prop
+#
+#DEVICE_PROVISIONED=1
+# Set network mode to (T/L/G/W/1X/EVDO, T/L/G/W/1X/EVDO) for 7+7 mode device on DSDS mode
+#ro.telephony.default_network=22,22
+#ro.vendor.use_data_netmgrd=true
+#persist.data.netmgrd.qos.enable=true
+# system property for maximum number of HFP client connections
+#bt.max.hfpclient.connections=1
+#system prop for Bluetooth SOC type
+#vendor.bluetooth.soc=hastings
+#persist.vendor.btstack.enable.splita2dp=true
+#persist.vendor.btstack.a2dp_offload_cap=sbc-aptx-aptxtws-aptxhd-aac-ldac
+#system prop for wipower support
+#ro.bluetooth.emb_wp_mode=true
+#ro.bluetooth.wipower=true
+#
+#snapdragon value add features
+#
+#ro.qc.sdk.audio.ssr=false
+##fluencetype can be "fluence" or "fluencepro" or "none"
+#ro.qc.sdk.audio.fluencetype=none
+#persist.audio.fluence.voicecall=true
+#persist.audio.fluence.voicerec=false
+#persist.audio.fluence.speaker=true
+#Buffer size in kbytes for compress offload playback
+#audio.offload.buffer.size.kb=32
+#Enable offload audio video playback by default
+#av.offload.enable=true
+# add for display cabl
+ro.qualcomm.cabl=2
+#enable dsp gapless mode by default
+#audio.offload.gapless.enabled=true
+#Enable ULMK properties
+#ro.lmk.kill_heaviest_task=true
+#ro.lmk.kill_timeout_ms=15
+#BEGIN LENOVO MOJITO-485, cuixh6, configure for colormode
+persist.sys.colormode_api=google
+persist.sys.colormode_modes=257:native;0:standard;300:p3
+persist.sys.sf.native_mode=257
+persist.sys.sf.color_temperature.warm=1.0,0.984378,0.9638465
+persist.sys.sf.color_temperature.cold=0.976217181,0.9782637656,1.0
+persist.sys.sf.color_temperature.standard=1.0,1.0,1.0
+#END MOJITO-485
+#BEGIN LENOVO MOJITOX-6674, gongtong1, max texture size 200M
+ro.hwui.max_texture_allocation_size=209715200
+#END MOJITOx-6674
 ####################################
 # from device/qcom/qssi_64/system.prop
 ####################################
@@ -201,6 +256,7 @@ tunnel.audio.encode=true
 use.voice.path.for.pcm.voip=true
 # system prop for NFC DT
 ro.nfc.port=I2C
+persist.nfc.secure_nfc=true
 #initialize QCA1530 detection
 sys.qca1530=detect
 #Enable stm events
@@ -225,7 +281,7 @@ persist.vendor.radio.atfwd.start=true
 ro.kernel.qemu.gles=0
 qemu.hw.mainkeys=0
 #Expose aux camera for below packages
-vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.yha.factory,com.motorola.motocit,com.zui.camera
+vendor.camera.aux.packagelist=org.codeaurora.snapcam
 #Add snapcam in privapp list
 persist.vendor.camera.privapp.list=org.codeaurora.snapcam
 #enable IZat OptInApp overlay
@@ -240,17 +296,16 @@ debug.stagefright.ccodec=1
 ro.media.recorder-max-base-layer-fps=60
 #Battery Property
 ro.charger.enable_suspend=1
-#Disable MTE Async for system server
-arm64.memtag.process.system_server=off
 # Disable blur on app launch
 ro.launcher.blur.appLaunch=0
 #System Enable QCOM enhanced feature
 ro.vendor.qti.va_aosp.support=1
+ro.camera.default_app_social_media_parity_enabled=true
 ####################################
 # from variable ADDITIONAL_SYSTEM_PROPERTIES
 ####################################
 ro.treble.enabled=true
-ro.llndk.api_level=202504
+ro.llndk.api_level=202604
 ro.actionable_compatible_property.enabled=true
 ro.postinstall.fstab.prefix=/system
 ro.secure=1
@@ -263,11 +318,18 @@ ro.force.debuggable=0
 ####################################
 # from variable PRODUCT_SYSTEM_PROPERTIES
 ####################################
+hwservicemanager.always_sets_disabled=true
 debug.atrace.tags.enableflags=0
 persist.traced.enable=1
 ro.surface_flinger.game_default_frame_rate_override=60
+persist.pcc.audit_mode.enabled=0
+persist.pcc.audit_mode.max_log_files=10
+persist.pcc.audit_mode.max_log_file_size_kb=10240
+persist.pcc.audit_mode.batching.enabled=1
+persist.pcc.audit_mode.batching.max_batch_size=100
+persist.pcc.audit_mode.batching.flush_time_ms=10000
 dalvik.vm.image-dex2oat-Xms=64m
-dalvik.vm.image-dex2oat-Xmx=64m
+dalvik.vm.image-dex2oat-Xmx=512m
 dalvik.vm.dex2oat-Xms=64m
 dalvik.vm.dex2oat-Xmx=512m
 dalvik.vm.usejit=true
@@ -306,32 +368,36 @@ dalvik.vm.enable_pr_dexopt=true
 ro.cp_system_other_odex=1
 ro.apex.updatable=true
 persist.device_config.runtime_native_boot.iorap_perfetto_enable=true
+apexd.config.compressed_apex=true
 ####################################
 # from variable PRODUCT_SYSTEM_DEFAULT_PROPERTIES
 ####################################
-ro.zui.software.safeurl=true
-ro.zui.software.weblimit=true
-persist.product.bt_conn_opt=true
-ro.product.wifi_indication=true
-ro.surface_flinger.supports_background_blur=0
+persist.zui.clone_allow_backup.on=false
+persist.zui.clone.writeSms.enable=true
+ro.sys.zui.enable_new381=true
+persist.debug.S381_count=30
 ro.config.lgsi.ovbase_enabled=true
 ro.config.lgsi.ov_split.default_no=4
 ro.config.lgsi.ov_split.lunch_xt=1
-ro.config.lgsi.DataMonitor_enabled=true
 ro.sys.zui.theme.list=mostbeautiful,magiccolortimemirror,softlighttransparency,interstellartravel,tabui,thin,lime,superhero,avengers,grace,golden,blue,pink,paintingr
 persist.sys.zui.theme=mostbeautiful
-ro.channel.com.newskyer.draw=LENOVO-PRELOAD
-ro.channel.com.canva.editor=LENOVO-PAD
-ro.sys.zui.enable_new381=true
-persist.debug.S381_count=30
-ro.com.google.lens.oem_camera_package=com.zui.camera
 ro.config.lgsi.graffitinotes.aicard=true
-persist.zui.clone_allow_backup.on=false
-persist.zui.clone.writeSms.enable=true
-persist.sysui.notification.ongoing_dismissal=false
+ro.surface_flinger.supports_background_blur=0
+persist.wm.zui_app_start_animation=1
+persist.debug.lenovo.windowless=1
+persist.sys.lgsi.zui_liquid_glass.enabled=0
 ro.config.zui.education=true
 ro.config.lgsi.education=true
-ro.com.zui.version=18.0
+persist.sysui.notification.ongoing_dismissal=false
+ro.config.lgsi.DataMonitor_enabled=true
+persist.product.wifi_sar_lock=false
+ro.product.wifi_indication=true
+ro.channel.com.newskyer.draw=LENOVO-PRELOAD
+ro.com.google.lens.oem_camera_package=com.zui.camera
+ro.zui.software.safeurl=true
+ro.zui.software.weblimit=true
+persist.product.bt_conn_opt=true
+ro.com.zui.version=18.5
 persist.logd.size.main=2M
 persist.logd.size.system=2M
 persist.logd.size.radio=2M
@@ -345,7 +411,7 @@ ro.surface_flinger.display_update_imminent_timeout_ms=1000
 ro.surface_flinger.set_touch_timer_ms=2000
 ro.surface_flinger.set_pen_timer_ms=10000
 ro.surface_flinger.set_refresh_timer_ms=200
-ro.surface_flinger.set_launcher_timer_ms=5000
+ro.surface_flinger.set_launcher_timer_ms=3000
 ro.surface_flinger.game_default_frame_rate_override=60
 ro.config.lgsi.input_fling.boost_velocity=100
 ro.config.lgsi.input_scroll.boost_distance=100
@@ -373,6 +439,7 @@ ro.com.google.clientidbase=android-lenovo
 ro.sf.lcd_density=400
 ro.audio.lgsi_aispeech_vow=true
 ro.config.media_vol_default=7
+ro.product.aon.algo.status=31
 ro.config.wallpaper=system/media/wallpapers/default_wallpaper.png
 ####################################
 # Adding footer from :applied_backported_fixes
@@ -381,5 +448,7 @@ ro.config.wallpaper=system/media/wallpapers/default_wallpaper.png
 # The following backported fixes have been applied
 # https://issuetracker.google.com/issues/350037023 with alias 1
 # https://issuetracker.google.com/issues/385124056 with alias 4
-ro.build.backported_fixes.alias_bitset.long_list=18
+# https://issuetracker.google.com/issues/398591036 with alias 5
+# https://issuetracker.google.com/issues/452390376 with alias 6
+ro.build.backported_fixes.alias_bitset.long_list=114
 # end of file

@@ -1,4 +1,4 @@
-# All blobs from TB522FU-user 16 BQ2A.250831.001 15 release-keys, unless pinned
+# All blobs from TB522FU-user 17 CQ2A.260712.001 76 release-keys, unless pinned
 
 # ADSP
 vendor/bin/adsprpcd
@@ -13,7 +13,7 @@ vendor/lib64/rfs/dsp/libfastcvdsp_skel.so
 
 # ADSP-Modules
 vendor/lib/rfsa/adsp/capi_dofg_nn.so.1
-vendor/lib/rfsa/adsp/capi_elevoc_ecns_v5.3.42_REL_VERSION_mojito.so
+vendor/lib/rfsa/adsp/capi_elevoc_ecns_v5.3.42_REL_VERSION_mojito.so.1
 vendor/lib/rfsa/adsp/libadsp_jpege_skel.so
 vendor/lib/rfsa/adsp/libarc_htp_driver_skel.so
 vendor/lib/rfsa/adsp/libDspIOProxy_skel.so
@@ -275,6 +275,8 @@ product/etc/permissions/vendor.qti.hardware.data.connectionaidl-V1-java.xml
 -system_ext/framework/vendor.qti.data.factoryservice-V1-java.jar.fsv_meta
 -system_ext/framework/vendor.qti.data.factoryservice-V2-java.jar
 -system_ext/framework/vendor.qti.data.factoryservice-V2-java.jar.fsv_meta
+-system_ext/framework/vendor.qti.data.factoryservice-V3-java.jar
+-system_ext/framework/vendor.qti.data.factoryservice-V3-java.jar.fsv_meta
 -system_ext/framework/vendor.qti.data.mwqem-V1.0-java.jar
 -system_ext/framework/vendor.qti.data.mwqem-V1.0-java.jar.fsv_meta
 -system_ext/framework/vendor.qti.data.mwqemaidlservice-V1-java.jar
@@ -297,6 +299,8 @@ product/etc/permissions/vendor.qti.hardware.data.connectionaidl-V1-java.xml
 -system_ext/framework/vendor.qti.hardware.data.cne.internal.server-V1.3-java.jar.fsv_meta
 -system_ext/framework/vendor.qti.hardware.data.cneaidlservice.internal.api-V1-java.jar
 -system_ext/framework/vendor.qti.hardware.data.cneaidlservice.internal.api-V1-java.jar.fsv_meta
+-system_ext/framework/vendor.qti.hardware.data.cneaidlservice.internal.api-V2-java.jar
+-system_ext/framework/vendor.qti.hardware.data.cneaidlservice.internal.api-V2-java.jar.fsv_meta
 -system_ext/framework/vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-java.jar
 -system_ext/framework/vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-java.jar.fsv_meta
 -system_ext/framework/vendor.qti.hardware.data.cneaidlservice.internal.server-V1-java.jar
@@ -362,6 +366,7 @@ system_ext/lib64/vendor.qti.data.factory@2.7.so
 system_ext/lib64/vendor.qti.data.factory@2.8.so
 system_ext/lib64/vendor.qti.data.factoryservice-V1-ndk.so
 system_ext/lib64/vendor.qti.data.factoryservice-V2-ndk.so
+system_ext/lib64/vendor.qti.data.factoryservice-V3-ndk.so
 system_ext/lib64/vendor.qti.data.mwqem@1.0.so
 system_ext/lib64/vendor.qti.data.mwqemaidlservice-V1-ndk.so
 system_ext/lib64/vendor.qti.data.slm@1.0.so
@@ -372,6 +377,7 @@ system_ext/lib64/vendor.qti.hardware.data.cne.internal.server@1.1.so
 system_ext/lib64/vendor.qti.hardware.data.cne.internal.server@1.2.so
 system_ext/lib64/vendor.qti.hardware.data.cne.internal.server@1.3.so
 system_ext/lib64/vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk.so
+system_ext/lib64/vendor.qti.hardware.data.cneaidlservice.internal.api-V2-ndk.so
 system_ext/lib64/vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk.so
 system_ext/lib64/vendor.qti.hardware.data.cneaidlservice.internal.server-V1-ndk.so
 system_ext/lib64/vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk.so
@@ -743,7 +749,6 @@ vendor/lib64/vendor.qti.hardware.camera.offlinecamera-V2-ndk.so
 vendor/lib64/libarcsoft_faceid.so
 vendor/lib64/libarcsoft_face_biometric.so
 vendor/lib64/libarcsoft_face_mink.so
-vendor/lib64/libarcsoft_face_test.so
 vendor/lib64/libarcsoft_qnnhtp.so
 vendor/lib64/libarcsoft_video_superportrait.so
 
@@ -888,9 +893,6 @@ vendor/lib64/vendor.qti.hardware.capabilityconfigstore-V1-ndk.so
 # DPM
 -framework/tcmclient.jar
 -framework/tcmclient.jar.fsv_meta
-system_ext/bin/dpmd
-system_ext/etc/dpm/dpm.conf
-system_ext/etc/init/dpmd.rc
 system_ext/etc/permissions/com.qti.dpmframework.xml
 system_ext/etc/permissions/dpmapi.xml
 -system_ext/framework/com.qti.dpmframework.jar
@@ -902,7 +904,6 @@ system_ext/lib64/libdpmctmgr.so
 system_ext/lib64/libdpmfdmgr.so
 system_ext/lib64/libdpmframework.so
 system_ext/lib64/libdpmtcm.so
--system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk
 vendor/lib64/com.qualcomm.qti.dpm.api@1.0.so
 vendor/lib64/vendor.libdpmctmgr.so
 vendor/lib64/vendor.libdpmfdmgr.so
@@ -965,6 +966,10 @@ system_ext/lib64/vendor.qti.hardware.display.config-V11-ndk.so
 system_ext/lib64/vendor.qti.hardware.display.config-V12-ndk.so
 system_ext/lib64/vendor.qti.hardware.display.config-V13-ndk.so
 system_ext/lib64/vendor.qti.hardware.display.config-V14-ndk.so
+system_ext/lib64/vendor.qti.hardware.display.config-V15-ndk.so
+system_ext/lib64/vendor.qti.hardware.display.config-V16-ndk.so
+system_ext/lib64/vendor.qti.hardware.display.config-V17-ndk.so
+system_ext/lib64/vendor.qti.hardware.display.config-V18-ndk.so
 system_ext/lib64/vendor.qti.hardware.display.config-V2-ndk.so
 system_ext/lib64/vendor.qti.hardware.display.config-V3-ndk.so
 system_ext/lib64/vendor.qti.hardware.display.config-V4-ndk.so
@@ -1087,17 +1092,23 @@ vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc
 vendor/etc/init/vendor.dolby.media.c2-service-vision.rc
 vendor/etc/media_codecs_dolby_audio.xml
 -vendor/etc/vintf/manifest/vendor.dolby.media.c2-default-service-dax.xml
+-vendor/etc/vintf/manifest/vendor.dolby.media.c2-service-vision.xml
 vendor/lib64/c2.dolby.client.so
-vendor/lib64/c2.dolby.hevc.dec.so
-vendor/lib64/c2.dolby.hevc.sec.dec.so
+vendor/lib64/c2.dolby.hevc.enc.so
 vendor/lib64/c2.dolby.store.so
+vendor/lib64/c2.dolby.vision.dec.so
+vendor/lib64/c2.dolby.vision.sec.dec.so
 vendor/lib64/libcodec2_store_dolby.so
+vendor/lib64/libdolbyclstc.so
 vendor/lib64/libdolbydecoderprocessor.so
 vendor/lib64/libdolbyeglcore.so
+vendor/lib64/libdolbyencoderprocessor.so
 vendor/lib64/libdolbyottcameracontrol.so
 vendor/lib64/libdolbyproxyandroid.so
+vendor/lib64/libdolbyui.so
 vendor/lib64/vendor.dolby.dms-V1-ndk.so
 vendor/lib64/vendor.dolby.hardware.dms@2.0.so
+vendor/persist/display/dolby_vision.cfg
 
 # ESE-Powermanager
 vendor/lib64/vendor.qti.esepowermanager@1.0.so
@@ -1118,7 +1129,6 @@ system_ext/lib64/vendor.qti.hardware.factory@1.0.so
 system_ext/lib64/vendor.qti.hardware.factory@1.1.so
 
 # Fingerprint
--vendor/app/QFingerprintService/QFingerprintService.apk
 vendor/bin/hw/android.hardware.biometrics.face@4.0-service.face
 vendor/etc/init/android.hardware.biometrics.face@4.0-service.face.rc
 vendor/etc/permissions/android.hardware.biometrics.face.xml
@@ -1353,11 +1363,6 @@ vendor/firmware/vpu35_4v_unsigned.mbn
 vendor/firmware/wigig.ini
 
 # GPS
-system_ext/etc/permissions/com.qti.location.sdk.xml
-system_ext/etc/permissions/com.qualcomm.location.xml
-system_ext/etc/permissions/privapp-permissions-com.qualcomm.location.xml
--system_ext/framework/com.qti.location.sdk.jar
--system_ext/framework/com.qti.location.sdk.jar.fsv_meta
 
 # GPS-Hardware
 
@@ -1496,12 +1501,6 @@ vendor/lib64/libOmxCore.so
 -vendor/lib64/libplatformconfig.so
 vendor/lib64/libstagefrighthw.so
 
-# Motorola
-vendor/bin/hw/motorola.hardware.pccsec-service
-vendor/etc/init/motorola.hardware.pccsec-service.rc
--vendor/etc/vintf/manifest/motorola.hardware.pccsec-service.xml
-vendor/lib64/motorola.hardware.pccsec-V1-ndk.so
-
 # NFC
 vendor/bin/nqnfcinfo
 vendor/etc/libnfc-mtp-SN100.conf
@@ -1523,6 +1522,7 @@ vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so
 vendor/lib64/vendor.qti.power.pasrmanager@1.0.so
 
 # Perf
+system_ext/etc/perf/scaler_params.pb
 system_ext/etc/perf/wlc_model.tflite
 system_ext/lib64/libqti-perfd-client_system.so
 system_ext/lib64/libqti_performance.so
@@ -1637,8 +1637,6 @@ vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
 # Radio
 etc/permissions/privapp-permissions-qti.xml
 etc/sysconfig/qti_whitelist.xml
-system_ext/lib64/android.hardware.radio@1.5.so
-system_ext/lib64/android.hardware.radio@1.6.so
 vendor/bin/port-bridge
 vendor/bin/qrtr-cfg
 vendor/bin/qrtr-lookup
@@ -1767,6 +1765,8 @@ system_ext/etc/permissions/com.qualcomm.qti.imscmservice-V2.2-java.xml
 -system_ext/framework/vendor.qti.ims.uceaidlservice-V1-java.jar.fsv_meta
 -system_ext/framework/vendor.qti.imsdatachannel.jar
 -system_ext/framework/vendor.qti.imsdatachannel.jar.fsv_meta
+-system_ext/framework/vendor.qti.ImsVtService-java.jar
+-system_ext/framework/vendor.qti.ImsVtService-java.jar.fsv_meta
 system_ext/lib64/com.qualcomm.qti.imscmservice@2.0.so
 system_ext/lib64/com.qualcomm.qti.imscmservice@2.1.so
 system_ext/lib64/com.qualcomm.qti.imscmservice@2.2.so
@@ -1779,7 +1779,6 @@ system_ext/lib64/lib-imsvt.so
 system_ext/lib64/lib-imsvtextutils.so
 system_ext/lib64/lib-imsvtutils.so
 system_ext/lib64/libdiag_system.so
-system_ext/lib64/libimscamera_jni.so
 system_ext/lib64/libimsmedia_jni.so
 system_ext/lib64/vendor.qti.ims.callcapability@1.0.so
 system_ext/lib64/vendor.qti.ims.callcapabilityaidlservice-V1-ndk.so
@@ -1816,6 +1815,7 @@ system_ext/lib64/vendor.qti.ImsRtpService-V1-ndk.so
 system_ext/lib64/vendor.qti.ImsRtpService-V2-ndk.so
 system_ext/lib64/vendor.qti.imsrtpservice@3.0.so
 system_ext/lib64/vendor.qti.imsrtpservice@3.1.so
+system_ext/lib64/vendor.qti.ImsVtService-ndk.so
 vendor/bin/ims_rtp_daemon
 -vendor/etc/vintf/manifest/ImsRtpService-aidl.xml
 -vendor/etc/vintf/manifest/vendor.qti.ims.factoryaidlservice.xml
@@ -2077,7 +2077,6 @@ vendor/etc/thermal-engine_cpu_1.conf
 vendor/etc/thermal-engine_cpu_2.conf
 vendor/etc/thermal-engine_cpu_3.conf
 vendor/etc/thermal-engine_cpu_4.conf
-vendor/etc/thermal-engine_cpu_7.conf
 vendor/etc/thermal-engine_fan_0.conf
 vendor/etc/thermal-engine_gpu_0.conf
 vendor/etc/thermal-engine_gpu_1.conf
@@ -2122,6 +2121,7 @@ system_ext/lib64/libwfdmminterface.so
 system_ext/lib64/libwfdmmsink.so
 system_ext/lib64/libwfdmmsrc_system.so
 system_ext/lib64/libwfdnative.so
+system_ext/lib64/libwfdparserlite.so
 system_ext/lib64/libwfdrtsp.so
 system_ext/lib64/libwfdservice.so
 system_ext/lib64/libwfdsinksm.so
@@ -2135,7 +2135,7 @@ system_ext/lib64/vendor.qti.hardware.sigma_miracast@1.0.so
 system_ext/lib64/vendor.qti.hardware.sigma_miracast_aidl-halimpl.so
 system_ext/lib64/vendor.qti.hardware.sigma_miracast_aidl-V1-ndk.so
 system_ext/lib64/vendor.qti.hardware.wifidisplaysession@1.0.so
-system_ext/lib64/vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk.so
+system_ext/lib64/vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk.so
 -system_ext/priv-app/WfdService/WfdService.apk
 vendor/bin/wifidisplayhalservice
 vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc
@@ -2195,7 +2195,7 @@ vendor/lib64/vendor.qti.hardware.wigig.netperftuner@1.0.so
 
 # Misc
 system_ext/apex/com.android.compos.apex
-system_ext/apex/com.android.vndk.v30.apex
+system_ext/apex/com.android.hardware.biometrics.fingerprint.virtual.apex
 system_ext/apex/com.android.vndk.v31.apex
 system_ext/apex/com.android.vndk.v32.apex
 system_ext/apex/com.android.vndk.v33.apex
@@ -2217,24 +2217,28 @@ system_ext/apex/com.android.vndk.v34.apex
 system_ext/bin/diag_callback_sample_system
 system_ext/bin/diag_dci_sample_system
 system_ext/bin/diag_mdlog_system
+system_ext/bin/frameworks_utils_service.sh
 system_ext/bin/fsck.ntfs
 system_ext/bin/hw/android.hidl.allocator@1.0-service
 system_ext/bin/hwservicemanager
+system_ext/bin/imsvtdaemon
 system_ext/bin/MemHalTest-system
+system_ext/bin/mkfs.ntfs
 system_ext/bin/mmi
 system_ext/bin/mmi_diag
 system_ext/bin/mount.ntfs
+system_ext/bin/nfc_cfg_service
 system_ext/bin/omservice
 system_ext/bin/perfservice
 system_ext/bin/qccsyshal@1.2-service
 system_ext/bin/qccsyshal_aidl-service
-system_ext/bin/qspmsvc
+system_ext/bin/qsguard
 system_ext/bin/qxrsplitauxservice
 system_ext/bin/sigma_miracasthalservice64
 system_ext/bin/sigma_miracasthalservice_aidl
 system_ext/bin/tcmd
 system_ext/bin/test_diag_system
-system_ext/bin/usbudev
+system_ext/bin/wificond
 system_ext/etc/aconfig/flag.info
 system_ext/etc/aconfig/flag.map
 system_ext/etc/aconfig/flag.val
@@ -2351,26 +2355,27 @@ system_ext/etc/hdr_config/wnr_on/wnr_params.txt
 system_ext/etc/init/android.hidl.allocator@1.0-service.rc
 system_ext/etc/init/com.qualcomm.qti.sigma_miracast@1.0-service.rc
 system_ext/etc/init/com.qualcomm.qti.sigma_miracast_aidl-service.rc
+system_ext/etc/init/frameworks_utils_service.rc
 system_ext/etc/init/hwservicemanager.rc
+system_ext/etc/init/imsvtdaemon.rc
+system_ext/etc/init/nfc_cfg_service.rc
 system_ext/etc/init/omservice.rc
 system_ext/etc/init/perfservice.rc
+system_ext/etc/init/qsguard.rc
 system_ext/etc/init/qspa_system.rc
-system_ext/etc/init/qspmsvc.rc
 system_ext/etc/init/sxrauxd_ext.rc
 system_ext/etc/init/tcmd.rc
-system_ext/etc/init/usbudev.rc
 system_ext/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc
 system_ext/etc/init/vendor.qti.qccsyshal_aidl-service.rc
+system_ext/etc/init/wificond.rc
 system_ext/etc/motorola/bgintents/com.android.systemui.bgintents.xml
 system_ext/etc/OVSplitscreen/OVRelaunchBlacklist.xml
 system_ext/etc/OVSplitscreen/OVSplitBlacklist.xml
 system_ext/etc/permissions/android.software.verified_boot.xml
 system_ext/etc/permissions/androidx.window.extensions.xml
 system_ext/etc/permissions/androidx.window.sidecar.xml
-system_ext/etc/permissions/appfunctions.extension.xml
 system_ext/etc/permissions/com.android.carrierconfig.xml
 system_ext/etc/permissions/com.android.emergency.xml
-system_ext/etc/permissions/com.android.extensions.appfunctions.xml
 system_ext/etc/permissions/com.android.storagemanager.xml
 system_ext/etc/permissions/com.android.systemui.xml
 system_ext/etc/permissions/com.dolby.daxservice.xml
@@ -2383,13 +2388,14 @@ system_ext/etc/permissions/com.qualcomm.qti.VENDORSSGTZD.xml
 system_ext/etc/permissions/datachannellib.xml
 system_ext/etc/permissions/embms-noship_product_privapp_permissions_qti.xml
 system_ext/etc/permissions/extphonelib.xml
-system_ext/etc/permissions/feature-com.motorola.actioncore3.xml
+system_ext/etc/permissions/feature-com.motorola.actioncore.xml
 system_ext/etc/permissions/privapp-permission-xpan.xml
 system_ext/etc/permissions/privapp-permissions-com.android.systemui.xml
 system_ext/etc/permissions/privapp-permissions-com.motorola.actioncore.xml
 system_ext/etc/permissions/privapp-permissions-com.motorola.mobiledesktop.core.xml
 system_ext/etc/permissions/privapp-permissions-google-system_ext.xml
 system_ext/etc/permissions/privapp-permissions-qti-system-ext.xml
+system_ext/etc/permissions/privapp-permissions-screen_understanding.xml
 system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml
 system_ext/etc/permissions/vendor.qti.hardware.c2pa-V1-java.xml
 system_ext/etc/permissions/vendor.qti.ims.rcsservice.xml
@@ -2398,6 +2404,7 @@ system_ext/etc/permissions/vendor.qti.imsdcservice.xml
 system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml
 system_ext/etc/public.libraries-qti.txt
 system_ext/etc/qspa/qspa_default.rc
+system_ext/etc/seccomp_policy/imsvtdaemon.policy
 system_ext/etc/seccomp_policy/perfservice.policy
 system_ext/etc/seccomp_policy/sxraux-arm.policy
 system_ext/etc/seccomp_policy/tcmd.policy
@@ -2407,12 +2414,16 @@ system_ext/etc/seccomp_policy/wfdservice64.policy
 system_ext/etc/sysconfig/android.telephony.satellite.xml
 system_ext/etc/sysconfig/com.motorola.mobiledesktop.core-powersave.xml
 system_ext/etc/sysconfig/hiddenapi-whitelist-com.motorola.actioncore.xml
+system_ext/etc/sysconfig/preinstalled-packages-gsi-system-ext.xml
+system_ext/etc/sysconfig/preinstalled-packages-handheld-system-ext.xml
+system_ext/etc/sysconfig/preinstalled-packages-media-system-ext.xml
+system_ext/etc/sysconfig/preinstalled-packages-platform-telephony-system-ext.xml
+system_ext/etc/sysconfig/preinstalled-packages-telephony-system-ext.xml
 system_ext/etc/sysconfig/qti-initial-package-stopped-states.xml
 system_ext/etc/sysconfig/qti_broadcast_whitelist.xml
 system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml
 system_ext/etc/sysconfig/qti_whitelist_system_ext.xml
 system_ext/etc/sysconfig/whitelist_com.qualcomm.qti.uceShimService.xml
-system_ext/etc/wmshell.protolog.json.gz
 system_ext/etc/wmshell.protolog.pb
 -system_ext/framework/ActivityExt.jar
 -system_ext/framework/ActivityExt.jar.fsv_meta
@@ -2420,8 +2431,6 @@ system_ext/etc/wmshell.protolog.pb
 -system_ext/framework/androidx.window.extensions.jar.fsv_meta
 -system_ext/framework/androidx.window.sidecar.jar
 -system_ext/framework/androidx.window.sidecar.jar.fsv_meta
--system_ext/framework/com.android.extensions.appfunctions.jar
--system_ext/framework/com.android.extensions.appfunctions.jar.fsv_meta
 -system_ext/framework/com.qti.media.secureprocessor.jar
 -system_ext/framework/com.qti.media.secureprocessor.jar.fsv_meta
 -system_ext/framework/datachannellib.jar
@@ -2450,8 +2459,6 @@ system_ext/etc/wmshell.protolog.pb
 -system_ext/framework/vendor.qti.hardware.mwqemadapteraidlservice-V1-java.jar.fsv_meta
 -system_ext/framework/vendor.qti.hardware.slmadapter-V1.0-java.jar
 -system_ext/framework/vendor.qti.hardware.slmadapter-V1.0-java.jar.fsv_meta
-system_ext/lib64/android.hardware.armory-V1-ndk.so
-system_ext/lib64/android.hidl.base@1.0.so
 system_ext/lib64/extractors/libmmparserextractor.so
 system_ext/lib64/libAdaptiveEQ_recpp.so
 system_ext/lib64/libAGC_recpp.so
@@ -2460,6 +2467,7 @@ system_ext/lib64/libaudiohalvendorextn.so
 system_ext/lib64/libavenhancements.so
 system_ext/lib64/libbeluga.so
 system_ext/lib64/libbinauralrenderer_wrapper.qti.so
+system_ext/lib64/libbitmapblur.so
 system_ext/lib64/libcomposerextn.qti.so
 system_ext/lib64/libCompressor_recpp.so
 system_ext/lib64/libcryptfs_hw.so
@@ -2467,11 +2475,11 @@ system_ext/lib64/libdiagatbparser_system.so
 system_ext/lib64/libdiag_system.qti.so
 system_ext/lib64/libdisplayconfig.system.qti.so
 system_ext/lib64/libdolphin.so
-system_ext/lib64/libdolphin_ext.so
 system_ext/lib64/libembmsmmosal.so
 system_ext/lib64/libembmsmmparser_lite.so
 system_ext/lib64/libembmstinyxml.so
 system_ext/lib64/libfuse-lite.so
+system_ext/lib64/libfwk_lazy_service.so
 system_ext/lib64/libGPMTEEC_system.qti.so
 system_ext/lib64/libGPQTEEC_system.qti.so
 system_ext/lib64/libGPTEE_system.qti.so
@@ -2491,7 +2499,6 @@ system_ext/lib64/liblsmclient.so
 system_ext/lib64/libmediasp_jni.so
 system_ext/lib64/libmink-sock-native-api.so
 system_ext/lib64/libminkipcbinder_system.so
-system_ext/lib64/libminksocket_system.so
 system_ext/lib64/libmiracastsystem.so
 system_ext/lib64/libmmhttpstack.so
 system_ext/lib64/libmmi.so
@@ -2508,7 +2515,6 @@ system_ext/lib64/libOpenCL_system.so
 system_ext/lib64/libovbundle.so
 system_ext/lib64/libpenguin.so
 system_ext/lib64/libpenguin_impl.so
-system_ext/lib64/libqape.qti.so
 system_ext/lib64/libqcc.so
 system_ext/lib64/libqccdme.so
 system_ext/lib64/libqccfileservice.so
@@ -2537,6 +2543,7 @@ system_ext/lib64/libsd_sdk_display.qti.so
 system_ext/lib64/libsigmautils.so
 system_ext/lib64/libskewknob_system.so
 system_ext/lib64/libsmomoconfig.qti.so
+system_ext/lib64/libSurfaceUtil_jni.so
 system_ext/lib64/libsystemhelper_jni.so
 system_ext/lib64/libthermalclient.qti.so
 system_ext/lib64/libtrigger-handler.so
@@ -2564,6 +2571,7 @@ system_ext/lib64/vendor.qti.hardware.ListenSoundModel@1.0.so
 system_ext/lib64/vendor.qti.hardware.minkipcbinder-V1-ndk.so
 system_ext/lib64/vendor.qti.hardware.mwqemadapter@1.0.so
 system_ext/lib64/vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk.so
+system_ext/lib64/vendor.qti.hardware.qacs.ambientdatacapture-V1-ndk.so
 system_ext/lib64/vendor.qti.hardware.qccsyshal@1.0.so
 system_ext/lib64/vendor.qti.hardware.qccsyshal@1.1.so
 system_ext/lib64/vendor.qti.hardware.qccsyshal@1.2-halimpl.so
@@ -2586,22 +2594,24 @@ system_ext/lib64/vendor.qti.mstatservice@1.0.so
 system_ext/lib64/vendor.qti.qccsyshal_aidl-halimpl.so
 system_ext/lib64/vendor.qti.qccsyshal_aidl-V1-ndk.so
 system_ext/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so
+system_ext/lib64/vendor.qti.qccvndhal_aidl-V2-ndk.so
 system_ext/lib64/vendor.qti.qesdhal@1.0.so
 system_ext/lib64/vendor.qti.qesdhal@1.1.so
 system_ext/lib64/vendor.qti.qesdhal@1.2.so
-system_ext/lib64/vendor.qti.qesdhalaidl-V2-ndk.so
+system_ext/lib64/vendor.qti.qesdhalaidl-V3-ndk.so
 system_ext/lib64/vendor.qti.qspmhal-V1-ndk.so
 system_ext/lib64/vendor.qti.qspmhal@1.0.so
+system_ext/lib64/vendor.qti.snapdragonServices-V2-ndk.so
 -system_ext/priv-app/ActionCore/ActionCore.apk
 -system_ext/priv-app/AvatarPicker/AvatarPicker.apk
 -system_ext/priv-app/CarrierConfig/CarrierConfig.apk
--system_ext/priv-app/com.qualcomm.location/com.qualcomm.location.apk
 -system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk
 -system_ext/priv-app/daxService/daxService.apk
 -system_ext/priv-app/dcf/dcf.apk
 -system_ext/priv-app/EmergencyInfo/EmergencyInfo.apk
 -system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk
 -system_ext/priv-app/MotorolaSettingsProvider/MotorolaSettingsProvider.apk
+-system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk
 -system_ext/priv-app/QtiWifiService/QtiWifiService.apk
 -system_ext/priv-app/ReadyForCore/ReadyForCore.apk
 -system_ext/priv-app/StorageManager/StorageManager.apk
@@ -2792,9 +2802,10 @@ vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs
 vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json
 vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs
 vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json
+vendor/etc/ai_sound_list.xml
 vendor/etc/ASR_binary/Whisper/libQnnHtpV79Skel.so
 vendor/etc/ASR_binary/Whisper/speech_float.eai
-vendor/etc/assets/lrootfs-20260409.tgz
+vendor/etc/assets/lrootfs-20261010.tgz
 vendor/etc/assets/usrimg
 vendor/etc/audio/audio_module_config_primary.xml
 vendor/etc/audio/sku_kera/audio_effects.conf
@@ -2852,8 +2863,8 @@ vendor/etc/build_flags.json
 vendor/etc/cablconfig.xml
 vendor/etc/card-defs.xml
 vendor/etc/charger_fw_fstab.qti
-vendor/etc/CHGPD.cfg
-vendor/etc/CHGPD_Baldur.cfg
+vendor/etc/CHG_ADSP.cfg
+vendor/etc/CHG_SOCCP.cfg
 vendor/etc/clstc_config_library.xml
 vendor/etc/configstore/wigig.xml
 vendor/etc/copy_aplog_dirs.xml
@@ -2925,9 +2936,17 @@ vendor/etc/display/vtdr6130_amoled_cmd_mode_dsi_visionox_panel_with_DSC.json
 vendor/etc/displayconfig/display_id_4630947039571902850.xml
 vendor/etc/displayconfig/display_id_4630947039571902851.xml
 vendor/etc/displayconfig/display_id_4630947075271898515.xml
+vendor/etc/DOFG_AQTW.pmd
 vendor/etc/DOFG_CYHX.pmd
+vendor/etc/DOFG_CZRXD.pmd
 vendor/etc/DOFG_HPJY.pmd
+vendor/etc/DOFG_PUBG.pmd
 vendor/etc/DOFG_SJZXD.pmd
+vendor/etc/DOFG_SMZH.pmd
+vendor/etc/DOFG_WWQY.pmd
+vendor/etc/DOFG_XCPD.pmd
+vendor/etc/DOFG_YHTJ.pmd
+vendor/etc/DOFG_YJWJ.pmd
 vendor/etc/dpm_vndr/vendor.dpm.conf
 vendor/etc/eva/facedetection/bias.dat
 vendor/etc/eva/facedetection/weight.dat
@@ -3093,7 +3112,6 @@ vendor/etc/models/acd/event.eai
 vendor/etc/models/acd/music.eai
 vendor/etc/models/acd/speech.eai
 vendor/etc/modem_configs.xml
-vendor/etc/pccsec.test.bin
 vendor/etc/pc_ss_config.json
 vendor/etc/permissions/features_com.android.virt.xml
 vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml
@@ -3142,7 +3160,6 @@ vendor/etc/qspa/nsp_disabled.rc
 vendor/etc/qvirtmgr-vndr.json
 vendor/etc/Record_playback.cfg
 vendor/etc/recovery-resource.dat
-vendor/etc/release_tianxi_pcc_encrypted_with_signature.bin
 vendor/etc/res/images/Lenovo_3840_2560/charger/battery_fail.png
 vendor/etc/res/images/Lenovo_3840_2560/charger/battery_scale.png
 vendor/etc/res/images/Lenovo_3840_2560/charger/Charging_0.png
@@ -3544,7 +3561,6 @@ vendor/lib64/libboot_control_qti.so
 vendor/lib64/libc++.so
 vendor/lib64/libcacertclient.so
 vendor/lib64/libcap.so
-vendor/lib64/libcenterface.so
 vendor/lib64/libcert_parse.wpa_s.so
 vendor/lib64/libchifeature2.so
 vendor/lib64/libchilog.so
@@ -3567,7 +3583,6 @@ vendor/lib64/libcodec2_soft_ddpdec.so
 vendor/lib64/libcodec2_vndk.so
 vendor/lib64/libcommonchiutils.so
 vendor/lib64/libcompiler_rt.so
-vendor/lib64/libcppbor_external.so
 vendor/lib64/libcrypto.so
 vendor/lib64/libcrypto_data.so
 vendor/lib64/libcurl.so
@@ -3650,7 +3665,6 @@ vendor/lib64/libjsoncpp.so
 vendor/lib64/libkcl.so
 vendor/lib64/libkcl_a730.so
 vendor/lib64/libkernelmanager.so
-vendor/lib64/liblenovokeymint_qti.so
 vendor/lib64/libLenovoNvram.so
 vendor/lib64/liblenovo_keyboard.so
 vendor/lib64/liblightninglaunches.so
@@ -3723,7 +3737,6 @@ vendor/lib64/libpaleventnotifier.so
 vendor/lib64/libpalipcservice.so
 vendor/lib64/libpasn.so
 vendor/lib64/libpasrutils.so
-vendor/lib64/libpat_uint8.so
 vendor/lib64/libperfdb.so
 vendor/lib64/libperfioctl.so
 vendor/lib64/libpng.so
@@ -3740,7 +3753,6 @@ vendor/lib64/libprotobuf-cpp-full-21.12.so
 vendor/lib64/libprotobuf-cpp-lite-21.12.so
 vendor/lib64/libpsi.so
 vendor/lib64/libpsmoptfeature.so
-vendor/lib64/libptq_uint8.so
 vendor/lib64/libq-perflog.so
 vendor/lib64/libqapesdk.so
 vendor/lib64/libqape_oem_ext.so
@@ -3831,6 +3843,7 @@ vendor/lib64/libqvr_cdsp_driver_stub.so
 vendor/lib64/libqvr_eyetracking_plugin.so
 vendor/lib64/libqwes.so
 vendor/lib64/librcmask.so
+vendor/lib64/libreal_esrgan_general_x4v3.so
 vendor/lib64/librecovery_updater.so
 vendor/lib64/libreffeature.so
 vendor/lib64/libRSCpuRef.so
@@ -4005,7 +4018,7 @@ vendor/lib64/vendor.lenovo.hardware.factory-V3-ndk.so
 vendor/lib64/vendor.lenovo.hardware.hyperschedule-V2-ndk.so
 vendor/lib64/vendor.lenovo.hardware.keyboard-V2-ndk_platform.so
 vendor/lib64/vendor.lenovo.hardware.led-V2-ndk.so
-vendor/lib64/vendor.lenovo.hardware.touchscreen-V5-ndk.so
+vendor/lib64/vendor.lenovo.hardware.touchscreen-V7-ndk.so
 vendor/lib64/vendor.lenovo.hardware.ufs-V1-ndk.so
 vendor/lib64/vendor.lenovo.hardware.usb-V1-ndk.so
 vendor/lib64/vendor.libmwqemiptablemgr.so

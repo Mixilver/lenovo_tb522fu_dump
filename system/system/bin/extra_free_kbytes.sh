@@ -145,5 +145,4 @@ do
     i=$((i+1))
 done
 
-#echo $max_watermark_scale > /proc/sys/vm/watermark_scale_factor
-echo 60 > /proc/sys/vm/watermark_scale_factor
+echo $max_watermark_scale > /proc/sys/vm/watermark_scale_factor
