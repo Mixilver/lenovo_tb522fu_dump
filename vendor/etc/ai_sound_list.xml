@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sound_game_list>
+    <!-- 和平精英 -->
+    <game_package name="com.tencent.tmgp.pubgmhd"/>
+    <!-- 三角洲 -->
+    <game_package name="com.tencent.tmgp.dfm"/>
+    <!-- 穿越火线 -->
+	<!--<game_package name="com.tencent.tmgp.cf"/> -->
+    <!-- 暗区突围 -->
+    <game_package name="com.tencent.mf.uam"/>
+    <!-- 使命召唤 -->
+	<!--<game_package name="com.tencent.tmgp.cod"/>-->
+    <!-- 无畏契约 -->
+    <game_package name="com.tencent.tmgp.codev"/>
+    <!-- 萤火突击 -->
+    <game_package name="com.netease.yhtj"/>
+    <!-- 永劫无间 -->
+	<!--<game_package name="com.netease.l22"/>-->
+    <!-- 超自然行动组 -->
+    <game_package name="com.pi.czrxdfirst"/>
+    <!-- 香肠派对 -->
+	<!--<game_package name="com.sofunny.Sausage"/>-->
+    <!-- PUBG和平精英海外版 -->
+    <game_package name="com.tencent.ig"/>
+     <!-- 高能英雄 -->
+ <!--   <game_package name="com.tencent.tmgp.gnyx"/> -->
+</sound_game_list>

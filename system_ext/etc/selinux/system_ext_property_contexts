@@ -1,26 +1,4 @@
-#line 1 "system/sepolicy/flagging/flagging_macros"
-####################################
-# is_flag_enabled(flag, rules)
-# SELinux rules which apply only if given feature is turned on
-
-
-####################################
-# is_flag_disabled(flag, rules)
-# SELinux rules which apply only if given feature is turned off
-
-
-####################################
-# starting_at_board_api(api_level, rules_if_api_level)
-#
-# This macro conditionally exposes SELinux rules ensuring they are available
-# only when the board API level is at or above the specified 'api_level'.
-
-
-####################################
-# until_board_api(api_level, rules_if_lower_api_level)
-#
-# This macro conditionally exposes SELinux rules ensuring they are available
-# only when the board API level is below the specified 'api_level'.
+#line 50 "system/sepolicy/flagging/flagging_macros"
 
 #line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
 
@@ -80,6 +58,7 @@ vendor.bt.pts.                             u:object_r:bluetooth_prop:s0
 vendor.bluetooth.                          u:object_r:bluetooth_prop:s0
 vendor.camera.aux.packagelist              u:object_r:camera2_extensions_prop:s0
 persist.vendor.camera.privapp.list         u:object_r:vendor_persist_camera_prop:s0
+persist.vendor.ai-director.                u:object_r:vendor_persist_camera_prop:s0
 
 #mm-parser
 vendor.mm.enable.qcom_parser       u:object_r:vendor_mm_parser_prop:s0
@@ -140,12 +119,64 @@ ro.vendor.bootreceiver.enable              u:object_r:vendor_bootreceiver_prop:s
 #Power Module
 ro.vendor.power.tuning.support             u:object_r:vendor_exported_system_prop:s0 exact bool
 
+#location
+vendor.sys.location.                       u:object_r:vendor_sys_location_prop:s0
+persist.vendor.sys.location.               u:object_r:vendor_sys_location_prop:s0
+
 #bugreport disable critical cpu info property
 vendor.sys.bugreport.cpuinfo.disable         u:object_r:vendor_sys_bugreport_cpuinfo_disable:s0
 
 vendor.sys.ims.                                  u:object_r:vendor_sys_ims_prop:s0
 persist.vendor.sys.ims.                          u:object_r:vendor_sys_ims_prop:s0
 persist.vendor.sys.qti.telephony.vt_cam_interface u:object_r:vendor_sys_ims_prop:s0
+persist.nfc_vendor_extn.lib_file_name u:object_r:nfc_prop:s0
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
+
+#line 1 "lenovo/lgsi/components/system/sepolicy/zuiclone/private/property_contexts"
+#zuiclone property
+persist.zui.clone_allow_backup.on                u:object_r:zui_clone_prop:s0
+
+
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
+
+#line 1 "lenovo/lgsi/components/system/sepolicy/property/private/property_contexts"
+
+ro.config.lgsi.             u:object_r:lgsi_common_prop:s0
+#persist.sys.lgsi.           u:object_r:lgsi_common_prop:s0
+
+persist.debug.binder.       u:object_r:lgsi_common_prop:s0
+persist.lgsi.               u:object_r:lgsi_common_prop:s0
+ro.appsflyer.preinstall.path               u:object_r:lgsi_common_prop:s0
+ro.channel.com.newskyer.draw               u:object_r:lgsi_common_prop:s0
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
+
+#line 1 "lenovo/lgsi/components/system/sepolicy/OVBase/private/property_contexts"
+##########################
+# property service keys
+#
+#
+ro.lenovo.onemode                     u:object_r:lenovo_onemode_prop:s0
+persist.lenovo.onemode                u:object_r:lenovo_onemode_prop:s0
+
+# // BEGIN Lenovo, yangzh6, 2026/03/03, LSSIC-14, OneVision-Common
+# @See "persist.ov.freeform.dcv_menu_show" in 'OVCommonDcvUtils.java'.
+persist.ov.                     u:object_r:system_prop:s0
+persist.wmcore.ov.              u:object_r:ov_wmcore_prop:s0
+persist.wmshell.ov.             u:object_r:ov_wmshell_prop:s0
+# // END LSSIC-14, OneVision-Common
+
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
+
+#line 1 "lenovo/lgsi/components/system/sepolicy/smartconnect/private/property_contexts"
+# BEGIN Lenovo, zhilx1, LGSIU-12947, Add selinux for smart connect
+mot.rdp.audio_output_activated u:object_r:moto_readyfor_prop:s0
+mot.hdmi.audio_allow u:object_r:moto_readyfor_prop:s0
+mot.audio.allow_recording_voip u:object_r:moto_readyfor_prop:s0
+persist.desktop. u:object_r:moto_readyfor_prop:s0
+ro.product.motodesktop u:object_r:build_prop:s0
+# END LGSIU-12947
+
+
 #line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
 
 #line 1 "lenovo/lgsi/components/system/sepolicy/zuicamerahal/private/property_contexts"
@@ -175,35 +206,6 @@ vendor.lenovocamera.autoframing.enable            u:object_r:vendor_zuisystem_ca
 vendor.lenovocamera.crop.enable                   u:object_r:vendor_zuisystem_camera_prop:s0 exact bool
 #line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
 
-#line 1 "lenovo/lgsi/components/system/sepolicy/property/private/property_contexts"
-
-ro.config.lgsi.             u:object_r:lgsi_common_prop:s0
-#persist.sys.lgsi.           u:object_r:lgsi_common_prop:s0
-
-persist.debug.binder.       u:object_r:lgsi_common_prop:s0
-persist.lgsi.               u:object_r:lgsi_common_prop:s0
-ro.appsflyer.preinstall.path               u:object_r:lgsi_common_prop:s0
-ro.channel.com.newskyer.draw               u:object_r:lgsi_common_prop:s0
-ro.channel.com.canva.editor                u:object_r:lgsi_common_prop:s0
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
-
-#line 1 "lenovo/lgsi/components/system/sepolicy/OVBase/private/property_contexts"
-##########################
-# property service keys
-#
-#
-ro.lenovo.onemode                     u:object_r:lenovo_onemode_prop:s0
-persist.lenovo.onemode                u:object_r:lenovo_onemode_prop:s0
-
-# // BEGIN Lenovo, yangzh6, 2025/03/07, LSSIB-91, OneVision-Common
-# @See "persist.ov.freeform.dcv_menu_show" in 'OVCommonDcvUtils.java'.
-persist.ov.                     u:object_r:system_prop:s0
-persist.wmcore.ov.              u:object_r:ov_wmcore_prop:s0
-persist.wmshell.ov.             u:object_r:ov_wmshell_prop:s0
-# // END LSSIB-91, OneVision-Common
-
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
-
 #line 1 "lenovo/lgsi/components/system/sepolicy/zuihandwriting/property_contexts"
 ##########################
 # property service keys
@@ -211,24 +213,5 @@ persist.wmshell.ov.             u:object_r:ov_wmshell_prop:s0
 #
 ro.lenovo.pen_info                     u:object_r:lenovo_pen_prop:s0
 ro.lenovo.pen.event.name               u:object_r:lenovo_pen_prop:s0
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
-
-#line 1 "lenovo/lgsi/components/system/sepolicy/smartconnect/private/property_contexts"
-# BEGIN Lenovo, zhilx1, LGSIU-12947, Add selinux for smart connect
-mot.rdp.audio_output_activated u:object_r:moto_readyfor_prop:s0
-mot.hdmi.audio_allow u:object_r:moto_readyfor_prop:s0
-mot.audio.allow_recording_voip u:object_r:moto_readyfor_prop:s0
-persist.desktop. u:object_r:moto_readyfor_prop:s0
-ro.product.motodesktop u:object_r:build_prop:s0
-# END LGSIU-12947
-
-
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
-
-#line 1 "lenovo/lgsi/components/system/sepolicy/zuiclone/private/property_contexts"
-#zuiclone property
-persist.zui.clone_allow_backup.on                u:object_r:zui_clone_prop:s0
-
-
 #line 1 "out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/qssi_64/newline"
 
